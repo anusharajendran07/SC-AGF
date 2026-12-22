@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intellifusionguard"
+version = "2.0.0"
+description = "Global, configuration-driven, calibrated smishing detection platform (SC-AGF)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "starlette>=0.36",
+    "itsdangerous>=2.1",
+    "pyyaml>=6.0",
+    "regex>=2023.12",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "torch>=2.2",
+    "sqlalchemy>=2.0",
+]
+
+[project.optional-dependencies]
+ml = [
+    "transformers>=4.40",
+    "pandas>=2.2",
+    "sentencepiece>=0.2",
+    "protobuf>=4.25",
+]
+global-parsers = [
+    "phonenumbers>=8.13",
+    "tldextract>=5.1",
+]
+ocr = [
+    "rapidocr-onnxruntime>=1.3",
+]
+prod = [
+    "psycopg[binary]>=3.1",
+    "redis>=5.0",
+    "prometheus-client>=0.20",
+]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+    "ruff>=0.4",
+    "mypy>=1.10",
+    "bandit>=1.7",
+]
+
+[project.scripts]
+ifg-api = "ifg.api.main:run"
+ifg-validate-data = "ifg.data.validate:main"
+ifg-audit-data = "ifg.data.audit:main"
+ifg-generate-extra = "ifg.data.generate_extra:main"
+ifg-train = "ifg.ml.train:main"
+ifg-compare = "ifg.ml.compare:main"
+ifg-external-eval = "ifg.ml.external_eval:main"
+ifg-robustness = "ifg.ml.robustness:main"
+ifg-promote-feedback = "ifg.ml.feedback_promote:main"
+ifg-drift = "ifg.ml.drift:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

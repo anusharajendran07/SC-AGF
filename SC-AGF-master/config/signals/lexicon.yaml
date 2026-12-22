@@ -1,0 +1,69 @@
+version: "2.0.0"
+# Generalizable, multilingual signal patterns (NOT copied verbatim from D_edge_starter.csv).
+# Terms from orphaned src/signals.py (karein, karo, bhejiye, deposit, transfer, bhai, etc.) migrated here.
+
+patterns:
+  action:
+    group: request
+    label: asks you to act
+    terms:
+      - "(?:click|tap|open|visit|follow|access|download|install)"
+      - "(?:reply|respond|call|contact)"
+      - "(?:text|message)\\s+(?:us|me|back|this|now|here|to|\\+?\\d|your)"
+      - "(?:verify|re-?verify|confirm|validate|authenticate|update|renew|reactivate|activate|unlock|submit|enter|provide|share|send|claim|collect|redeem|join|apply|grab|log\\s?in|sign\\s?in|register)"
+      - "(?:karein|karo|bhejiye|bhejo|dekhein|kholein|dabayein|sampark)"
+      - "(?:verifique|confirme|actualice|haga\\s+clic|vérifiez|confirmez|cliquez)"
+
+  secret_nouns:
+    group: request
+    label: secret or credential
+    terms:
+      - "(?:otp|one[-\\s]?time\\s+(?:password|code|pin)|pin|password|passcode|cvv|cvc|security\\s+code|verification\\s+code|auth(?:entication)?\\s+code|card\\s+(?:number|details)|bank\\s+(?:account|details)|routing\\s+number|iban|swift|ssn|aadhaa?r|pan\\s+(?:card|number)|kyc\\s+details|seed\\s+phrase|recovery\\s+code)"
+
+  ask_secret_verbs:
+    group: request
+    label: requests credential
+    terms:
+      - "(?:reply|respond|send|enter|share|give|submit|confirm|provide|verify|type|tell|forward|bhejiye|bhejo|batayein|chahiye)"
+
+  negation_guard:
+    # Suppresses legitimate security warnings like "Do not share your OTP" / "never share your PIN"
+    terms:
+      - "(?:do\\s+not|don'?t|never|should\\s+not|must\\s+not|kisi\\s+ke\\s+saath.*na|na\\s+karein|no\\s+comparta|ne\\s+partagez\\s+pas)"
+
+  money_words:
+    group: request
+    label: money or payment
+    terms:
+      - "(?:fee|payment|pay|charge|charged|bill|overdue|invoice|refund|cashback|bonus|reward|prize|lottery|jackpot|winnings|transfer|deposit|wire|recharge|balance|fine|penalty|duty|customs|tax|crypto|btc|usdt|eth|paisa|rupees?|dollars?|pounds?|euros?|lakh|crore)"
+
+  threat:
+    group: pressure
+    label: threat or urgency
+    terms:
+      - "(?:block(?:ed)?|suspend(?:ed)?|freez(?:e|ing)|frozen|disconnect(?:ed)?|expir(?:e|es|ed|ing)|deactivat(?:e|ed|ing)|terminat(?:e|ed)|cancel(?:led|ed)?|close[sd]?|locked|restricted|on\\s+hold|legal\\s+action|lawsuit|arrest(?:ed)?(?:\\s+warrant)?|criminal\\s+investigation|police\\s+department|tax\\s+fraud|court\\s+(?:notice|action|case)|warrant|penalty|final\\s+(?:notice|warning|reminder)|urgent(?:ly)?|immediate(?:ly)?|asap|within\\s+\\d+\\s*(?:min|mins|minutes?|hr|hrs|hours?|days?)|today\\s+only|last\\s+chance|zaruri|turant)"
+      # Context-scoped Hinglish "band" (avoids English "music band")
+      - "(?:(?:sim|account|wallet|card|service|kyc|number)\\s+band|band\\s+(?:ho\\s+jayega|kar\\s+diya|hoga))"
+
+  reassure:
+    group: tone
+    label: reassurance
+    terms:
+      - "(?:not\\s+a\\s+scam|no\\s+scam|never\\s+ask|we\\s+do\\s+not\\s+charge|legitimate|genuine|verified\\s+sender|official\\s+(?:notice|message|team|support)|no\\s+action\\s+needed|don'?t\\s+worry|rest\\s+assured|safe\\s+and\\s+secure|for\\s+your\\s+(?:safety|security|protection)|protect\\s+your\\s+account|to\\s+prove\\s+it'?s\\s+you|keep\\s+your\\s+account\\s+safe|this\\s+message\\s+is\\s+secure)"
+
+  casual:
+    group: tone
+    label: casual tone
+    terms:
+      - "(?:lol|lmao|haha+|hehe+|bro|sis|bestie|buddy|mate|hey+|hiya|hi\\s+there|yo|psst|btw|pls|plz|omg|tbh|fam|bhai|yaar|dost|na\\?)"
+
+  irony:
+    group: tone
+    label: irony cue
+    terms:
+      - "(?:oh\\s+(?:great|sure|wow|brilliant|lovely|wonderful|fantastic)|yeah\\s+right|thanks\\s+a\\s+lot|as\\s+if|nice\\s+try|congrat(?:s|ulations)?\\s+to\\s+me|so\\s+(?:lucky|kind|thrilled)|said\\s+no\\s+one\\s+ever|total(?:ly)?\\s+legit|sure,?\\s+let\\s+me|what\\s+a\\s+surprise)"
+
+  quoted_alert:
+    group: tone
+    label: quoted alert phrase
+    pattern: "['\"‘“][^'\"’”\\n]{3,60}(?:urgent|final\\s+(?:warning|notice)|suspended|blocked|verify|won|prize|alert|kyc|action\\s+required|limited\\s+time|exclusive\\s+offer|pre-?approved)[^'\"’”\\n]{0,30}['\"’”]"

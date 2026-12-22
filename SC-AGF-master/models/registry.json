@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "slot": "champion",
+      "run_id": "gated_xsmall_s42",
+      "checkpoint_path": "gated_xsmall_s42_best.pt",
+      "active": true,
+      "shadow": false
+    }
+  ],
+  "updated_at_utc": "2026-12-22T16:41:02.644027+00:00"
+}

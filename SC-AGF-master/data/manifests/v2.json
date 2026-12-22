@@ -1,0 +1,39 @@
+{
+  "version": "v2",
+  "created_at_utc": "2026-12-22T15:41:36.378052+00:00",
+  "source_counts": {
+    "train": 4631,
+    "val": 579,
+    "test": 579
+  },
+  "clean_total_rows": 5789,
+  "clusters_total": 5379,
+  "adjudicated_contradictory_clusters": 15,
+  "split_counts": {
+    "train": 4625,
+    "val": 584,
+    "test": 580
+  },
+  "split_label_counts": {
+    "train": {
+      "smishing": 428,
+      "spam": 334,
+      "ham": 3863
+    },
+    "val": {
+      "smishing": 59,
+      "spam": 42,
+      "ham": 483
+    },
+    "test": {
+      "smishing": 55,
+      "spam": 42,
+      "ham": 483
+    }
+  },
+  "checksums_sha256": {
+    "train": "9d061039bfb6d05d7c5a8cd6ccbca220c0d27908b111073ef49e61ed85701369",
+    "val": "11b7973ff6df367fab3df97c39cac22eac7eaf484ed97119d9230e644aba654c",
+    "test": "bbf4ed44e2d1e808a0bc9ccd4b6d4bee171c464003adbc76dcbe736cda79a9e2"
+  }
+}

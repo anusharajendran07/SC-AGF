@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0.0",
+  "datasets": {
+    "v2/train.csv": {
+      "role": "train_real",
+      "verified": true,
+      "classes": ["ham", "spam", "smishing"],
+      "notes": "Cluster-deduplicated split derived from SMS dataset; spam separated from ham in CLASS_ID."
+    },
+    "v2/val.csv": {
+      "role": "validation_and_calibration",
+      "verified": true,
+      "classes": ["ham", "spam", "smishing"],
+      "notes": "Zero near-duplicate cluster overlap with v2/train or v2/test. Used for checkpoint selection, temperature scaling, and cost-based threshold."
+    },
+    "v2/test.csv": {
+      "role": "heldout_test_real",
+      "verified": true,
+      "classes": ["ham", "spam", "smishing"],
+      "notes": "Zero near-duplicate cluster overlap with v2/train or v2/val. Mostly UK-style historical SMS; report ham_fpr and spam_fpr separately."
+    },
+    "train_extra.csv": {
+      "role": "train_synthetic_augmentation",
+      "verified": false,
+      "source": "synthetic-template",
+      "notes": "Tone-matched scam/ham pairs generated atomically per PAIR from config/synthetic_families.yaml. Never use for external validation claims."
+    },
+    "heldout_families.csv": {
+      "role": "dev_unseen_synthetic_families",
+      "verified": false,
+      "source": "synthetic-template",
+      "notes": "Unseen template families (passport, scholarship, investment, police_notice) to probe template generalization."
+    },
+    "D_edge_starter.csv": {
+      "role": "dev_synthetic_unverified",
+      "verified": false,
+      "source": "draft-synthetic",
+      "notes": "Informed initial heuristic design; treat strictly as a diagnostic development set, never an independent benchmark."
+    },
+    "sarcastic_hard.csv": {
+      "role": "dev_synthetic_unverified",
+      "verified": false,
+      "source": "draft-synthetic",
+      "notes": "Diagnostic sarcasm false-positive stress set (all non-smishing)."
+    },
+    "analysisdataset.csv": {
+      "role": "external_unlabeled",
+      "verified": false,
+      "notes": "External dataset whose Malicious/Phishing/Suspicious schema semantics remain unverified. Strictly report predicted-positive rates only, never recall."
+    }
+  }
+}

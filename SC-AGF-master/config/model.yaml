@@ -1,0 +1,51 @@
+backbone_name: microsoft/mdeberta-v3-base
+fallback_backbones:
+  - microsoft/deberta-v3-base
+  - xlm-roberta-base
+max_len: 256
+proj_dim: 256
+dropout: 0.1
+modes:
+  - text
+  - concat
+  - gated
+  - residual_film
+default_mode: gated
+default_num_classes: 2
+label_map_binary:
+  ham: 0
+  spam: 0
+  smishing: 1
+label_map_3class:
+  ham: 0
+  spam: 1
+  smishing: 2
+training:
+  epochs: 3
+  batch_size: 16
+  eval_batch_size: 32
+  lr: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  grad_clip: 1.0
+  seeds: [42, 123, 2026]
+  class_weight_power: 0.5
+  gate_balance_loss_weight: 0.1
+  aux_signal_loss_weight: 0.25
+  gate_conflict_loss_weight: 0.15
+  early_stop_metric: pr_auc
+calibration:
+  method: temperature
+  default_threshold: 0.5
+  cost_fp: 1.0
+  cost_fn: 5.0
+  ece_bins: 10
+  threshold_grid_steps: 91
+evaluation:
+  near_dup_prefix_len: 30
+  near_dup_similarity: 0.80
+  bootstrap_samples: 1000
+  bootstrap_seed: 42
+  drift_psi_warning: 0.10
+  drift_psi_alert: 0.25
+  gate_collapse_std_min: 0.03

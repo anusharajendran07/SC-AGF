@@ -1,0 +1,38 @@
+[
+  {
+    "label": "Friendly scam",
+    "lang": "en",
+    "synthetic": true,
+    "text": "Hey you! your courier is held at the depot, pay $2.50 to release it: parcel-help.example/r"
+  },
+  {
+    "label": "Reassuring scam",
+    "lang": "en",
+    "synthetic": true,
+    "text": "This is NOT a scam. To keep your account safe, reply with the verification code we just sent you."
+  },
+  {
+    "label": "Hinglish scam",
+    "lang": "hi-Latn",
+    "synthetic": true,
+    "text": "Aapka SIM band ho jayega aaj raat. Abhi Aadhaar verify karein: sim-check.example/in"
+  },
+  {
+    "label": "Real OTP",
+    "lang": "en",
+    "synthetic": true,
+    "text": "Your OTP for login is 305812. Do not share it with anyone. Valid for 10 minutes."
+  },
+  {
+    "label": "Sarcastic friend",
+    "lang": "en",
+    "synthetic": true,
+    "text": "Oh great, another 'URGENT' reminder from you to buy milk. Thanks a lot, I was about to panic."
+  },
+  {
+    "label": "Bank notice",
+    "lang": "en",
+    "synthetic": true,
+    "text": "Your card ending 4417 was used for Rs 2,300. If this was not you, block the card in the official app."
+  }
+]

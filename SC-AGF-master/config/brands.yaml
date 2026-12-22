@@ -1,0 +1,159 @@
+version: "1.0.0"
+# Global brand protection allowlist and confusable character folding map.
+# Zero hardcoded brand names or domains in Python code.
+
+confusables:
+  "0": "o"
+  "1": "l"
+  "3": "e"
+  "4": "a"
+  "5": "s"
+  "7": "t"
+  "@": "a"
+  "$": "s"
+  "а": "a"   # Cyrillic a
+  "е": "e"   # Cyrillic e
+  "о": "o"   # Cyrillic o
+  "р": "p"   # Cyrillic p
+  "с": "c"   # Cyrillic c
+  "у": "y"   # Cyrillic y
+  "і": "i"   # Cyrillic i
+  "α": "a"   # Greek alpha
+  "ο": "o"   # Greek omicron
+  "е": "e"
+
+subdomain_risk_keywords:
+  - verify
+  - login
+  - signin
+  - secure
+  - security
+  - update
+  - kyc
+  - bank
+  - wallet
+  - account
+  - refund
+  - alert
+  - billing
+  - support
+  - portal
+  - claim
+  - confirm
+  - unlock
+  - reactivate
+  - parcel
+  - track
+  - customs
+
+brands:
+  - name: Amazon
+    tokens: ["amazon", "amzn"]
+    official_domains: ["amazon.com", "amazon.in", "amazon.co.uk", "amazon.de", "amazon.ca", "amazon.com.au", "amazon.sg", "amzn.to"]
+  - name: PayPal
+    tokens: ["paypal"]
+    official_domains: ["paypal.com", "paypal.me"]
+  - name: Apple
+    tokens: ["apple", "icloud"]
+    official_domains: ["apple.com", "icloud.com"]
+  - name: Google
+    tokens: ["google", "gmail"]
+    official_domains: ["google.com", "google.co.in", "google.co.uk", "gmail.com"]
+  - name: Microsoft
+    tokens: ["microsoft", "outlook", "office365", "onedrive"]
+    official_domains: ["microsoft.com", "live.com", "outlook.com", "office.com"]
+  - name: Meta / WhatsApp
+    tokens: ["whatsapp", "facebook", "instagram"]
+    official_domains: ["whatsapp.com", "facebook.com", "instagram.com", "meta.com"]
+  - name: Netflix
+    tokens: ["netflix"]
+    official_domains: ["netflix.com"]
+  - name: DHL
+    tokens: ["dhl"]
+    official_domains: ["dhl.com", "dhl.de"]
+  - name: FedEx
+    tokens: ["fedex"]
+    official_domains: ["fedex.com"]
+  - name: USPS
+    tokens: ["usps"]
+    official_domains: ["usps.com"]
+  - name: UPS
+    tokens: ["ups"]
+    official_domains: ["ups.com"]
+  - name: Royal Mail
+    tokens: ["royalmail"]
+    official_domains: ["royalmail.com"]
+  - name: State Bank of India (SBI)
+    tokens: ["sbi", "onlinesbi", "yono"]
+    official_domains: ["sbi.co.in", "onlinesbi.sbi", "onlinesbi.com"]
+  - name: HDFC Bank
+    tokens: ["hdfc", "hdfcbank"]
+    official_domains: ["hdfcbank.com"]
+  - name: ICICI Bank
+    tokens: ["icici", "icicibank"]
+    official_domains: ["icicibank.com"]
+  - name: Axis Bank
+    tokens: ["axisbank"]
+    official_domains: ["axisbank.com"]
+  - name: Kotak Bank
+    tokens: ["kotak"]
+    official_domains: ["kotak.com"]
+  - name: Paytm
+    tokens: ["paytm"]
+    official_domains: ["paytm.com"]
+  - name: PhonePe
+    tokens: ["phonepe"]
+    official_domains: ["phonepe.com"]
+  - name: Chase
+    tokens: ["chase"]
+    official_domains: ["chase.com"]
+  - name: Bank of America
+    tokens: ["bankofamerica", "bofa"]
+    official_domains: ["bankofamerica.com"]
+  - name: Wells Fargo
+    tokens: ["wellsfargo"]
+    official_domains: ["wellsfargo.com"]
+  - name: Citibank
+    tokens: ["citibank", "citi"]
+    official_domains: ["citi.com", "citibank.com"]
+  - name: HSBC
+    tokens: ["hsbc"]
+    official_domains: ["hsbc.com", "hsbc.co.uk"]
+  - name: Barclays
+    tokens: ["barclays"]
+    official_domains: ["barclays.co.uk", "barclays.com"]
+  - name: Coinbase
+    tokens: ["coinbase"]
+    official_domains: ["coinbase.com"]
+  - name: Binance
+    tokens: ["binance"]
+    official_domains: ["binance.com"]
+  - name: India Post
+    tokens: ["indiapost"]
+    official_domains: ["indiapost.gov.in"]
+  - name: Income Tax India
+    tokens: ["incometax"]
+    official_domains: ["incometax.gov.in"]
+  - name: IRS
+    tokens: ["irs"]
+    official_domains: ["irs.gov"]
+  - name: HMRC
+    tokens: ["hmrc"]
+    official_domains: ["gov.uk"]
+
+# Thresholds for scoring & brand similarity
+scoring:
+  similarity_threshold: 0.80
+  rdap_base_url: "https://rdap.org/domain"
+  rdap_young_domain_days: 30
+  max_redirect_hops: 3
+  cache_ttl_seconds: 3600
+  weights:
+    lookalike_brand: 0.55
+    brand_link_mismatch: 0.45
+    punycode_idn: 0.35
+    raw_ip_host: 0.45
+    url_shortener: 0.25
+    suspicious_tld: 0.20
+    keyword_stuffed_domain: 0.20
+    young_domain: 0.40

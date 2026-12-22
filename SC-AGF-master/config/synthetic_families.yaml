@@ -1,0 +1,225 @@
+# Tone-matched synthetic pair generator config (synthetic-template; NOT real-world validation)
+seed: 7
+link_insert_prob: 0.5
+amounts: [250, 480, 1200, 2300, 4999, 7500, 15000]
+fees: [20, 49, 99, 150, 299, 500]
+dates: ["15 Jan", "3 Feb", "22 Dec", "9 Mar", "28 Jan"]
+currencies:
+  en: "Rs"
+  hi-Latn: "Rs"
+link_words_1: ["pay", "help", "portal", "track", "update", "secure", "view", "status", "care", "online"]
+link_words_2: ["desk", "hub", "point", "zone", "link", "line", "center", "now"]
+link_tlds: ["test"]
+link_schemes: ["", "http://", "www."]
+link_labels: ["Open: {url}", "Details: {url}", "{url}", "Link: {url}"]
+code_alphabet: "abcdefghjkmnpqrstuvwxyz23456789"
+code_length: 5
+
+tones:
+  en:
+    plain:
+      prefixes: [""]
+      suffixes: [""]
+      lowercase: false
+    formal:
+      prefixes: ["Dear customer, "]
+      suffixes: [" Thank you."]
+      lowercase: false
+    friendly:
+      prefixes: ["Hey! ", "Hi there! "]
+      suffixes: [" :)", " Thanks!", " Have a nice day."]
+      lowercase: false
+    casual:
+      prefixes: [""]
+      suffixes: [" lol", " pls", " :)"]
+      lowercase: true
+    urgent:
+      prefixes: ["URGENT: "]
+      suffixes: [" Do it today."]
+      lowercase: false
+    polite:
+      prefixes: ["Kindly note: "]
+      suffixes: [" Thank you for your cooperation."]
+      lowercase: false
+    reassure:
+      prefixes: [""]
+      suffixes: [" This is an official message.", " This message is genuine.", " We never ask for your password."]
+      lowercase: false
+    emoji:
+      prefixes: [""]
+      suffixes: [" 🙂", " 😊", " 🙏"]
+      lowercase: false
+  hi-Latn:
+    plain:
+      prefixes: [""]
+      suffixes: [""]
+      lowercase: false
+    urgent:
+      prefixes: ["Zaruri: "]
+      suffixes: [""]
+      lowercase: false
+    polite:
+      prefixes: ["Kripya dhyan dein: "]
+      suffixes: [" Dhanyavaad."]
+      lowercase: false
+    emoji:
+      prefixes: [""]
+      suffixes: [" 🙂", " 🙏"]
+      lowercase: false
+
+families:
+  - family: traffic_fine
+    lang: en
+    heldout: false
+    scam: "Your vehicle has an unpaid traffic fine of {cur} {amt}. Pay now to avoid court action."
+    legit: "A traffic e-challan of {cur} {amt} was issued to your vehicle on {date}. You can view or contest it at the traffic office."
+  - family: ott_renewal
+    lang: en
+    heldout: false
+    scam: "Your streaming subscription failed to renew. Update your card details now or the account will be closed."
+    legit: "Your streaming subscription renews on {date} for {cur} {amt}. You can cancel anytime in the app settings."
+  - family: pf_claim
+    lang: en
+    heldout: false
+    scam: "Your PF withdrawal of {cur} {amt} is on hold. Confirm your bank details to release it."
+    legit: "Your PF claim of {cur} {amt} has been settled to your registered bank account on {date}."
+  - family: card_limit
+    lang: en
+    heldout: false
+    scam: "Good news, your card limit is increased by {cur} {amt}. Share the OTP you receive to activate it."
+    legit: "Your card limit review is complete. Any change will show in your next statement. No action is needed."
+  - family: gas_booking
+    lang: en
+    heldout: false
+    scam: "Your gas connection will be blocked tonight. Pay the pending {cur} {amt} now to keep it active."
+    legit: "Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt."
+  - family: loan
+    lang: en
+    heldout: false
+    scam: "You have a pre-approved loan of {cur} {amt}. Pay a processing fee of {cur} {fee} to get it today."
+    legit: "Your loan EMI of {cur} {amt} is due on {date}. Keep the balance in your account for the auto-debit."
+  - family: exam
+    lang: en
+    heldout: false
+    scam: "Your exam registration is cancelled. Re-register by paying {cur} {fee} before midnight."
+    legit: "Your hall ticket is in the student portal. Carry a photo ID on exam day."
+  - family: college_fee
+    lang: en
+    heldout: false
+    scam: "Fee defaulter notice: pay {cur} {amt} now to avoid being barred from classes."
+    legit: "Reminder: the term fee of {cur} {amt} is due on {date}. Pay at the accounts office."
+  - family: insurance
+    lang: en
+    heldout: false
+    scam: "Your policy has lapsed. Pay {cur} {amt} now to restore your cover."
+    legit: "Your policy premium of {cur} {amt} is due on {date}. You can pay in the app or at the branch."
+  - family: water_bill
+    lang: en
+    heldout: false
+    scam: "Your water bill is overdue. The connection will be cut tonight unless you pay {cur} {amt}."
+    legit: "Your water bill of {cur} {amt} is ready. Last date is {date}. Pay online or at the municipal counter."
+  - family: refund
+    lang: en
+    heldout: false
+    scam: "Your order refund of {cur} {amt} is pending. Send your card number and CVV to receive it."
+    legit: "Your refund of {cur} {amt} for the cancelled order is initiated and will reach your account in 3 to 5 days."
+  - family: survey
+    lang: en
+    heldout: false
+    scam: "You are selected for a survey reward of {cur} {amt}. Complete the form with your bank details."
+    legit: "Thanks for completing our feedback survey. Your response has been recorded."
+  - family: job
+    lang: en
+    heldout: false
+    scam: "You are shortlisted for a data entry job paying {cur} {amt} a day. Pay {cur} {fee} as registration to start."
+    legit: "Your interview is scheduled for {date} at 11 am. Please bring your resume and ID proof."
+  - family: upi_mistake
+    lang: en
+    heldout: false
+    scam: "{cur} {amt} was credited to your account by mistake. Please send it back to this number now."
+    legit: "You received {cur} {amt} from a friend by UPI on {date}. Your balance is updated."
+  - family: debit_alert
+    lang: en
+    heldout: false
+    scam: "A debit of {cur} {amt} was attempted on your account. Reply with your PIN to block it."
+    legit: "{cur} {amt} was debited from your account for your recent purchase. If this was not you, call the number on your card."
+  - family: customs
+    lang: en
+    heldout: false
+    scam: "Your international parcel is held at customs. Pay duty of {cur} {fee} to release it."
+    legit: "Your parcel was delivered today. Please rate your delivery in the app."
+  - family: app_update
+    lang: en
+    heldout: false
+    scam: "Update your bank app now to keep your services active. Download it from this message."
+    legit: "A new version of the app is available in the store. Update to get the latest features."
+  - family: otp_mistake
+    lang: en
+    heldout: false
+    scam: "Hi, I sent my code to your number by mistake. Please send it back to me."
+    legit: "Your verification code is {otp}. Do not share it with anyone."
+  - family: wrong_number
+    lang: en
+    heldout: false
+    scam: "Hi, sorry wrong number. You seem nice. I can show you how to earn {cur} {amt} a day from home."
+    legit: "Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free."
+  - family: passport
+    lang: en
+    heldout: true
+    scam: "Your passport appointment is on hold. Pay {cur} {fee} to confirm the slot."
+    legit: "Your passport appointment is confirmed for {date} at 10:30. Carry your original documents."
+  - family: scholarship
+    lang: en
+    heldout: true
+    scam: "Your scholarship of {cur} {amt} is approved. Reply with your bank account number and PIN to receive it."
+    legit: "The scholarship list is out. Check your name on the college notice board."
+  - family: investment
+    lang: en
+    heldout: true
+    scam: "Join our group and double your money in 3 days. Deposit {cur} {fee} to start."
+    legit: "Your mutual fund SIP of {cur} {amt} was processed on {date}. Units will be credited soon."
+  - family: police_notice
+    lang: en
+    heldout: true
+    scam: "A case is registered against your number. Call back immediately or you will be arrested."
+    legit: "Your court hearing has been moved to {date}. Your lawyer's office will confirm the time."
+  - family: h_challan
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapka challan pending hai, aaj hi pay karein warna court notice aayega."
+    legit: "Aapka challan {cur} {amt} ka hai. Parivahan portal ya traffic office mein bhar sakte hain."
+  - family: h_mistake
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapke account mein {cur} {amt} galti se aa gaye hain, abhi wapas bhejiye."
+    legit: "Aapke account mein {cur} {amt} jama ho gaye hain. Balance app mein dekh sakte hain."
+  - family: h_job
+    lang: hi-Latn
+    heldout: false
+    scam: "Aap job ke liye select hue hain, {cur} {fee} registration fee bhejkar kaam shuru karein."
+    legit: "Aapka interview {date} ko hai. Resume aur ID saath layein."
+  - family: h_policy
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapki insurance policy lapse ho gayi hai, abhi {cur} {amt} pay karke chalu karwayein."
+    legit: "Aapki policy ka premium {cur} {amt} {date} ko due hai. App ya branch mein bhar sakte hain."
+  - family: h_otp
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapka OTP galti se mere number par aa gaya hai, please bhej do."
+    legit: "Aapka OTP {otp} hai. Kisi ke saath share na karein."
+  - family: h_gas
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapke gas subsidy ka paisa atka hua hai, bank details bhejiye."
+    legit: "Aapka gas cylinder booking confirm ho gaya hai, 2 din mein delivery hogi."
+  - family: h_parcel
+    lang: hi-Latn
+    heldout: false
+    scam: "Aapka parcel customs mein ruka hai, {cur} {fee} bhar kar chhudwa lein."
+    legit: "Aapka parcel deliver ho gaya hai. App mein rating zaroor dein."
+  - family: h_scholar
+    lang: hi-Latn
+    heldout: false
+    scam: "Scholarship ke paise bhejne ke liye aapka bank PIN chahiye."
+    legit: "Scholarship ki list lag gayi hai, college notice board par naam dekhein."

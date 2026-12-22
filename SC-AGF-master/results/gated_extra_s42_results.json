@@ -1,0 +1,50 @@
+{
+  "tag": "gated_extra_s42",
+  "mode": "gated",
+  "drop": "none",
+  "seed": 42,
+  "test": {
+    "precision": 0.9348,
+    "recall": 0.8113,
+    "f1": 0.8687,
+    "pr_auc": 0.9536
+  },
+  "d_edge_overall": {
+    "precision": 0.8519,
+    "recall": 0.6389,
+    "f1": 0.7302,
+    "pr_auc": 0.9049
+  },
+  "d_edge_by_type": {
+    "casual_smishing": {
+      "n": 12,
+      "metric": "recall",
+      "value": 0.25,
+      "mean_gate": 0.533
+    },
+    "indian_smishing": {
+      "n": 12,
+      "metric": "recall",
+      "value": 0.917,
+      "mean_gate": 0.511
+    },
+    "sarcastic_legit": {
+      "n": 12,
+      "metric": "false_positive_rate",
+      "value": 0.167,
+      "mean_gate": 0.549
+    },
+    "trap_legit": {
+      "n": 12,
+      "metric": "false_positive_rate",
+      "value": 0.167,
+      "mean_gate": 0.545
+    },
+    "trap_smishing": {
+      "n": 12,
+      "metric": "recall",
+      "value": 0.75,
+      "mean_gate": 0.518
+    }
+  }
+}

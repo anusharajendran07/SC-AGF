@@ -1,0 +1,63 @@
+LABEL,IS_SMISHING,TEXT,FAMILY,TONE,PAIR,LANG,SOURCE,VERIFIED
+ham,0,"Dear customer, your mutual fund SIP of Rs 250 was processed on 3 Feb. Units will be credited soon. Thank you.",investment,formal,investment|formal,en,synthetic-template,0
+smishing,1,URGENT: Join our group and double your money in 3 days. Deposit Rs 299 to start. Do it today.,investment,urgent,investment|urgent,en,synthetic-template,0
+smishing,1,join our group and double your money in 3 days. deposit rs 99 to start. :) track-center.test/yv64j,investment,casual,investment|casual,en,synthetic-template,0
+ham,0,Hi there! The scholarship list is out. Check your name on the college notice board. :),scholarship,friendly,scholarship|friendly,en,synthetic-template,0
+smishing,1,Your scholarship of Rs 7500 is approved. Reply with your bank account number and PIN to receive it. This is an official message.,scholarship,reassure,scholarship|reassure,en,synthetic-template,0
+ham,0,Your passport appointment is confirmed for 15 Jan at 10:30. Carry your original documents.,passport,plain,passport|plain,en,synthetic-template,0
+ham,0,URGENT: The scholarship list is out. Check your name on the college notice board. Do it today. Open: online-zone.test/zfb2z,scholarship,urgent,scholarship|urgent,en,synthetic-template,0
+ham,0,Your passport appointment is confirmed for 15 Jan at 10:30. Carry your original documents. We never ask for your password. Link: online-hub.test/bwwfx,passport,reassure,passport|reassure,en,synthetic-template,0
+ham,0,The scholarship list is out. Check your name on the college notice board. Link: http://online-desk.test/ubd4u,scholarship,plain,scholarship|plain,en,synthetic-template,0
+ham,0,URGENT: Your mutual fund SIP of Rs 15000 was processed on 3 Feb. Units will be credited soon. Do it today.,investment,urgent,investment|urgent,en,synthetic-template,0
+ham,0,Kindly note: The scholarship list is out. Check your name on the college notice board. Thank you for your cooperation.,scholarship,polite,scholarship|polite,en,synthetic-template,0
+smishing,1,A case is registered against your number. Call back immediately or you will be arrested. This is an official message.,police_notice,reassure,police_notice|reassure,en,synthetic-template,0
+ham,0,your mutual fund sip of rs 1200 was processed on 9 mar. units will be credited soon. :) track-center.test/yv64j,investment,casual,investment|casual,en,synthetic-template,0
+smishing,1,your passport appointment is on hold. pay rs 99 to confirm the slot. lol view-point.test/cxm3u,passport,casual,passport|casual,en,synthetic-template,0
+smishing,1,A case is registered against your number. Call back immediately or you will be arrested.,police_notice,plain,police_notice|plain,en,synthetic-template,0
+ham,0,Your mutual fund SIP of Rs 7500 was processed on 22 Dec. Units will be credited soon. This is an official message.,investment,reassure,investment|reassure,en,synthetic-template,0
+smishing,1,Join our group and double your money in 3 days. Deposit Rs 49 to start. This is an official message.,investment,reassure,investment|reassure,en,synthetic-template,0
+ham,0,The scholarship list is out. Check your name on the college notice board. This is an official message.,scholarship,reassure,scholarship|reassure,en,synthetic-template,0
+smishing,1,"Dear customer, your scholarship of Rs 4999 is approved. Reply with your bank account number and PIN to receive it. Thank you.",scholarship,formal,scholarship|formal,en,synthetic-template,0
+ham,0,the scholarship list is out. check your name on the college notice board. :),scholarship,casual,scholarship|casual,en,synthetic-template,0
+smishing,1,URGENT: Your scholarship of Rs 1200 is approved. Reply with your bank account number and PIN to receive it. Do it today. Open: online-zone.test/zfb2z,scholarship,urgent,scholarship|urgent,en,synthetic-template,0
+ham,0,URGENT: Your passport appointment is confirmed for 22 Dec at 10:30. Carry your original documents. Do it today. status-center.test/sjs9x,passport,urgent,passport|urgent,en,synthetic-template,0
+smishing,1,Kindly note: A case is registered against your number. Call back immediately or you will be arrested. Thank you for your cooperation. Link: www.pay-line.test/9nabn,police_notice,polite,police_notice|polite,en,synthetic-template,0
+smishing,1,Hi there! Your scholarship of Rs 7500 is approved. Reply with your bank account number and PIN to receive it. :),scholarship,friendly,scholarship|friendly,en,synthetic-template,0
+smishing,1,Hi there! Your passport appointment is on hold. Pay Rs 150 to confirm the slot. Thanks! Open: http://help-point.test/wavy7,passport,friendly,passport|friendly,en,synthetic-template,0
+smishing,1,Your passport appointment is on hold. Pay Rs 99 to confirm the slot. 😊,passport,emoji,passport|emoji,en,synthetic-template,0
+smishing,1,"Dear customer, join our group and double your money in 3 days. Deposit Rs 99 to start. Thank you.",investment,formal,investment|formal,en,synthetic-template,0
+ham,0,Your mutual fund SIP of Rs 4999 was processed on 22 Dec. Units will be credited soon. 🙏 Link: track-link.test/3rc42,investment,emoji,investment|emoji,en,synthetic-template,0
+smishing,1,Your passport appointment is on hold. Pay Rs 500 to confirm the slot.,passport,plain,passport|plain,en,synthetic-template,0
+ham,0,your passport appointment is confirmed for 9 mar at 10:30. carry your original documents. lol view-point.test/cxm3u,passport,casual,passport|casual,en,synthetic-template,0
+smishing,1,A case is registered against your number. Call back immediately or you will be arrested. 🙏 care-center.test/qe89g,police_notice,emoji,police_notice|emoji,en,synthetic-template,0
+ham,0,Kindly note: Your court hearing has been moved to 28 Jan. Your lawyer's office will confirm the time. Thank you for your cooperation. Link: www.pay-line.test/9nabn,police_notice,polite,police_notice|polite,en,synthetic-template,0
+smishing,1,Join our group and double your money in 3 days. Deposit Rs 150 to start.,investment,plain,investment|plain,en,synthetic-template,0
+ham,0,Your court hearing has been moved to 28 Jan. Your lawyer's office will confirm the time. 🙏 care-center.test/qe89g,police_notice,emoji,police_notice|emoji,en,synthetic-template,0
+smishing,1,URGENT: A case is registered against your number. Call back immediately or you will be arrested. Do it today. Details: http://pay-line.test/tab95,police_notice,urgent,police_notice|urgent,en,synthetic-template,0
+smishing,1,URGENT: Your passport appointment is on hold. Pay Rs 99 to confirm the slot. Do it today. status-center.test/sjs9x,passport,urgent,passport|urgent,en,synthetic-template,0
+ham,0,"Dear customer, the scholarship list is out. Check your name on the college notice board. Thank you.",scholarship,formal,scholarship|formal,en,synthetic-template,0
+ham,0,Your court hearing has been moved to 22 Dec. Your lawyer's office will confirm the time. This is an official message.,police_notice,reassure,police_notice|reassure,en,synthetic-template,0
+ham,0,Hi there! Your passport appointment is confirmed for 9 Mar at 10:30. Carry your original documents. Thanks! Open: http://help-point.test/wavy7,passport,friendly,passport|friendly,en,synthetic-template,0
+smishing,1,Kindly note: Your scholarship of Rs 1200 is approved. Reply with your bank account number and PIN to receive it. Thank you for your cooperation.,scholarship,polite,scholarship|polite,en,synthetic-template,0
+ham,0,Kindly note: Your mutual fund SIP of Rs 4999 was processed on 9 Mar. Units will be credited soon. Thank you for your cooperation.,investment,polite,investment|polite,en,synthetic-template,0
+smishing,1,your scholarship of rs 15000 is approved. reply with your bank account number and pin to receive it. :),scholarship,casual,scholarship|casual,en,synthetic-template,0
+smishing,1,Hi there! A case is registered against your number. Call back immediately or you will be arrested. Thanks!,police_notice,friendly,police_notice|friendly,en,synthetic-template,0
+ham,0,"Dear customer, your passport appointment is confirmed for 22 Dec at 10:30. Carry your original documents. Thank you.",passport,formal,passport|formal,en,synthetic-template,0
+ham,0,Your court hearing has been moved to 3 Feb. Your lawyer's office will confirm the time.,police_notice,plain,police_notice|plain,en,synthetic-template,0
+ham,0,your court hearing has been moved to 9 mar. your lawyer's office will confirm the time. pls,police_notice,casual,police_notice|casual,en,synthetic-template,0
+ham,0,URGENT: Your court hearing has been moved to 9 Mar. Your lawyer's office will confirm the time. Do it today. Details: http://pay-line.test/tab95,police_notice,urgent,police_notice|urgent,en,synthetic-template,0
+ham,0,Your passport appointment is confirmed for 3 Feb at 10:30. Carry your original documents. 😊,passport,emoji,passport|emoji,en,synthetic-template,0
+smishing,1,Kindly note: Join our group and double your money in 3 days. Deposit Rs 299 to start. Thank you for your cooperation.,investment,polite,investment|polite,en,synthetic-template,0
+ham,0,"Dear customer, your court hearing has been moved to 28 Jan. Your lawyer's office will confirm the time. Thank you.",police_notice,formal,police_notice|formal,en,synthetic-template,0
+smishing,1,Kindly note: Your passport appointment is on hold. Pay Rs 299 to confirm the slot. Thank you for your cooperation. Open: www.care-center.test/pdb4r,passport,polite,passport|polite,en,synthetic-template,0
+smishing,1,Hi there! Join our group and double your money in 3 days. Deposit Rs 49 to start. Thanks! Open: http://status-link.test/kb9y4,investment,friendly,investment|friendly,en,synthetic-template,0
+ham,0,Kindly note: Your passport appointment is confirmed for 28 Jan at 10:30. Carry your original documents. Thank you for your cooperation. Open: www.care-center.test/pdb4r,passport,polite,passport|polite,en,synthetic-template,0
+smishing,1,Your scholarship of Rs 250 is approved. Reply with your bank account number and PIN to receive it. Link: http://online-desk.test/ubd4u,scholarship,plain,scholarship|plain,en,synthetic-template,0
+ham,0,Hi there! Your mutual fund SIP of Rs 15000 was processed on 28 Jan. Units will be credited soon. Thanks! Open: http://status-link.test/kb9y4,investment,friendly,investment|friendly,en,synthetic-template,0
+ham,0,Hi there! Your court hearing has been moved to 3 Feb. Your lawyer's office will confirm the time. Thanks!,police_notice,friendly,police_notice|friendly,en,synthetic-template,0
+smishing,1,a case is registered against your number. call back immediately or you will be arrested. pls,police_notice,casual,police_notice|casual,en,synthetic-template,0
+smishing,1,Join our group and double your money in 3 days. Deposit Rs 299 to start. 🙏 Link: track-link.test/3rc42,investment,emoji,investment|emoji,en,synthetic-template,0
+smishing,1,"Dear customer, your passport appointment is on hold. Pay Rs 500 to confirm the slot. Thank you.",passport,formal,passport|formal,en,synthetic-template,0
+smishing,1,Your passport appointment is on hold. Pay Rs 20 to confirm the slot. We never ask for your password. Link: online-hub.test/bwwfx,passport,reassure,passport|reassure,en,synthetic-template,0
+smishing,1,"Dear customer, a case is registered against your number. Call back immediately or you will be arrested. Thank you.",police_notice,formal,police_notice|formal,en,synthetic-template,0
+ham,0,Your mutual fund SIP of Rs 7500 was processed on 9 Mar. Units will be credited soon.,investment,plain,investment|plain,en,synthetic-template,0

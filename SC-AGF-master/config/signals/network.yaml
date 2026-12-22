@@ -1,0 +1,137 @@
+# Global network/entity parser configuration (zero hardcoded lists in Python)
+url_shorteners:
+  - bit.ly
+  - tinyurl.com
+  - t.co
+  - goo.gl
+  - ow.ly
+  - is.gd
+  - buff.ly
+  - rb.gy
+  - cutt.ly
+  - rebrand.ly
+  - shorturl.at
+  - lnkd.in
+  - tiny.cc
+  - short.ly
+
+# High-value/reserved/commonly abused TLDs used purely as an additive heuristic signal
+# (structural URL parsing supports ALL public suffixes + .test/.example/.localhost)
+suspicious_tlds:
+  - xyz
+  - top
+  - click
+  - link
+  - zip
+  - mov
+  - buzz
+  - gq
+  - ml
+  - cf
+  - tk
+  - ga
+  - work
+  - support
+  - rest
+  - sbs
+  - icu
+  - cyou
+
+known_extra_tlds:
+  - test
+  - example
+  - localhost
+  - invalid
+  - com
+  - net
+  - org
+  - info
+  - biz
+  - io
+  - app
+  - dev
+  - me
+  - co
+  - uk
+  - in
+  - us
+  - ca
+  - au
+  - de
+  - fr
+  - es
+  - sg
+  - ae
+  - ly
+  - xyz
+  - top
+  - link
+  - click
+  - site
+  - online
+  - live
+  - shop
+  - club
+  - vip
+  - tech
+  - cc
+  - tv
+
+# Words that look like "word.tld" in prose/code but are commonly NOT URLs
+non_url_dotted_false_positives:
+  - code.in
+  - e.g
+  - i.e
+  - rs.in
+  - dr.in
+  - mr.in
+  - ms.in
+
+# ISO-4217 codes + localized currency abbreviations for global money cues
+currency_codes:
+  - USD
+  - EUR
+  - GBP
+  - INR
+  - AUD
+  - CAD
+  - SGD
+  - AED
+  - JPY
+  - CNY
+  - CHF
+  - NZD
+  - ZAR
+  - BRL
+  - MXN
+  - IDR
+  - MYR
+  - PHP
+  - THB
+  - VND
+  - NGN
+  - KES
+  - PKR
+  - BDT
+  - SAR
+  - QAR
+  - HKD
+  - KRW
+  - TRY
+  - PLN
+  - SEK
+  - NOK
+  - DKK
+  - RS
+  - INR
+
+default_phone_regions:
+  - US
+  - GB
+  - IN
+  - AU
+  - CA
+  - SG
+  - AE
+  - DE
+  - FR

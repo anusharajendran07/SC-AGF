@@ -1,0 +1,37 @@
+# Architecture-to-Code Gap Analysis
+
+**Date:** 2026-12-14  
+**Purpose:** Compare `updated-archi.jpeg` with the current project implementation. This document records analysis only; no application code was changed.
+
+## Summary
+
+The current code implements the core two-stream classifier and a local dashboard. After the first-sprint changes, generated-data destinations and the shared trim/blank-input contract are implemented, and unlabeled external data is no longer scored as recall. Counterfactual explanations, a user-feedback path, and feedback-driven model updates remain unimplemented; external label semantics still need verification.
+
+## Gap table
+
+| Architecture stage | Status | What the code currently does | Gap, impact, and evidence |
+|---|---|---|---|
+| **1. Input preprocessing** | **Partial; shared trim contract implemented** | `src/text_processing.py` trims outer whitespace and rejects blank/non-string inputs. Training, feature extraction, model serving, and external-data preparation use the helper. | No broader Unicode or semantic normalization is performed; this is intentional to avoid altering message content without evidence. The tokenizer still truncates to 128 tokens. See `src/text_processing.py`, `src/app.py`, and `src/train_scagf.py`. |
+| **2. Semantic stream** | **Implemented** | DeBERTa-v3 encodes the message; masked mean pooling and a projection produce the text representation. | This is present in the training and serving model architectures. The model truncates inputs to 128 tokens, so content beyond that limit is not considered. See `src/train_scagf.py` and `src/app.py`. |
+| **2. Tone and intent stream** | **Implemented, heuristic** | `src/features.py` extracts 17 rule-based features, including link, phone, action, secret, money, threat, tone, irony, and trap signals; a projection produces the signal representation. | These are hand-authored keyword/rule features, not a separately learned tone-and-intent model. Rule coverage and language/domain generalization are limited. |
+| **3. SC-AGF adaptive gate and fusion** | **Implemented** | The gate combines the text and signal representations and fuses them using a learned, element-wise weight. | The fusion mechanism is implemented. Its presence does not itself show that the gate improves performance; saved single-run results do not consistently show an advantage over text-only models. See `results/baseline_results.json`, `results/gated_s42_results.json`, and `results/text_extra_s42_results.json`. |
+| **4. Classification and decision** | **Implemented, with calibration gap** | The classifier returns two classes, smishing and non-smishing, and the UI presents a score and verdict at a 0.5 threshold. | No probability-calibration step or calibration evaluation was found. The displayed softmax score should not be interpreted as a calibrated real-world probability. The threshold is fixed rather than selected against a documented operating cost. See `src/app.py`, `src/train_scagf.py`, and `src/static/index.html`. |
+| **5. Word attribution** | **Partial** | The authenticated dashboard removes one word at a time and shows score changes. | This is a perturbation probe, not a faithful attribution method. It uses at most the first 40 whitespace-separated words, so the explanation may not correspond to the entire message. The UI does disclose that this is a probe. See `src/server.py` and `src/dashboard.html`. |
+| **5. Counterfactual explanation** | **Missing** | No code was found that proposes a minimal text change that flips the model decision. | The diagram presents this as a capability, but the current word-removal explanation does not implement it. Avoid presenting counterfactual explanations as currently available. |
+| **5. Signal and gate evidence** | **Partial** | The standalone interface highlights regex-matched spans and shows irony/trap values and the mean gate value. | The authenticated dashboard exposes the gate value but not the same span/signal details. These rule matches are useful cues, but are not a complete explanation of the neural model's decision. See `src/app.py`, `src/server.py`, `src/static/index.html`, and `src/dashboard.html`. |
+| **Training data: labelled SMS dataset** | **Implemented** | Training scripts load labelled train, validation, and test CSV files. | The standard split has no normalized-text overlap in the inspected data summary, but the evaluation evidence remains limited: one run per saved result and only 53 positive examples in the standard test set. |
+| **Training data: tone-matched pairs** | **Partial; output path fixed** | A script generates synthetic scam/legitimate examples across tone categories and now writes by default to the project `data/` directory. | Wrappers and link insertion are still sampled independently per message, so individual scam/legitimate pairs are not guaranteed to be exactly matched. The generated examples remain synthetic and are not real-world external validation. See `src/generate_train_extra.py`, `src/train_scagf.py`, and `src/compare_runs.py`. |
+| **6. User dashboard and history** | **Implemented, partial scope** | Users can sign in, check messages, view history, and inspect results. | Stored history is not a user-reported error or verified label. It does not feed a model-review or retraining process. The project also has a standalone, unauthenticated local demo alongside the account-based server. See `src/auth.py`, `src/server.py`, and `src/app.py`. |
+| **6. Feedback and validation** | **Missing as a connected workflow** | Offline training/evaluation scripts and saved results exist. | No feedback submission, adjudication, or feedback-to-validation pipeline was found. The drawn loop from dashboard to feedback to validation/model update is not implemented. |
+| **6. Model update / continual improvement** | **Missing as an automated or governed loop** | Training can be launched manually from scripts. | There is no automatic update path, model promotion/rollback process, drift monitoring, or documented human approval loop connecting feedback to a release. |
+| **External validation evidence** | **Recall guard implemented; labels still unverified** | `src/external_eval.py` and `src/compare_runs.py` treat the external cohort as unlabeled and report predicted-positive rates only. | The source dataset contains zero and missing values in its `Malicious` column and includes categories such as Advertisement and Other. Resolve source label semantics and define an eligible cohort before adding recall or other ground-truth metrics. |
+
+## Recommended representation
+
+If the diagram describes **current functionality**, label preprocessing, word attribution, signal evidence, and tone-matched data as partial; mark counterfactual explanations, feedback-driven validation, and model updates as planned/not implemented.
+
+If it describes the **target architecture**, retain the full diagram but label it clearly as proposed and add a separate “implemented today” view. In either case, treat model scores as uncalibrated until calibration is tested, and do not claim external recall until the external labels are validated.
+
+## Evidence and scope
+
+This analysis is based on the project-owned Python/HTML sources, dataset schemas and aggregate metadata, and saved evaluation JSON. The virtual environment and third-party package sources were not assessed. The related broader findings are recorded in `AUDIT.md`.

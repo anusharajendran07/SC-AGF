@@ -1,0 +1,138 @@
+version: "1.0.0"
+# Config-driven social-engineering attack playbook taxonomy and safe-action advisor.
+# Higher priority numbers are evaluated first; all matching playbooks are returned sorted by confidence.
+
+playbooks:
+  - id: false_reassurance_trap
+    title: "False Reassurance Trap"
+    severity: high
+    kind: risk
+    priority: 100
+    all_signals: ["s_trap"]
+    any_signals: []
+    summary: "Uses reassuring language (e.g. 'not a scam', 'for your safety', 'never ask') to lower your guard while actively requesting sensitive data, payment, or a link click."
+    actions:
+      - "Do not reply with any OTP, PIN, password, or verification code."
+      - "Close this message and open the official app or website directly (never via the link inside)."
+      - "Report and block the sender if the request was unexpected."
+
+  - id: credential_otp_harvest
+    title: "Credential / OTP Harvesting"
+    severity: high
+    kind: risk
+    priority: 95
+    all_signals: ["ask_secret"]
+    any_signals: []
+    summary: "Actively solicits a one-time password, PIN, password, CVV, card detail, or identity number."
+    actions:
+      - "Legitimate banks and services never ask you to send back an OTP, PIN, or password over SMS."
+      - "If you already shared a code, change your password and contact your bank immediately."
+
+  - id: gov_legal_extortion
+    title: "Government / Legal / Arrest Threat"
+    severity: high
+    kind: risk
+    priority: 92
+    all_signals: []
+    any_keywords: ["arrest", "warrant", "lawsuit", "criminal investigation", "investigation division", "police", "i.r.s", "irs ", "hmrc", "tax fraud", "court notice", "social benefits", "social benifits", "willbefrozen", "frozen by government", "accounts will be frozen"]
+    any_signals: ["has_phone", "has_link", "asks_action", "threat"]
+    summary: "Impersonates law enforcement, a tax authority, or a court threatening lawsuits, arrest warrants, or frozen accounts to force an urgent callback or payment."
+    actions:
+      - "Real government, tax, and police agencies never threaten arrest or frozen accounts over SMS."
+      - "Do not call the phone number or tap any link inside the message."
+      - "Verify independently using the agency's official website or published helpline."
+
+  - id: account_suspension_threat
+    title: "Urgency / Account-Freeze Threat"
+    severity: high
+    kind: risk
+    priority: 85
+    all_signals: ["threat"]
+    any_signals: ["has_link", "asks_action", "has_phone"]
+    summary: "Creates panic with threats of suspension, blocking, legal action, or expiry to force a rushed click or call."
+    actions:
+      - "Pause — urgency is a classic social-engineering pressure tactic."
+      - "Verify account status independently using the official app or the phone number on your card/statement."
+
+  - id: delivery_customs_lure
+    title: "Delivery / Customs Fee Lure"
+    severity: medium
+    kind: risk
+    priority: 75
+    all_signals: []
+    any_keywords: ["parcel", "courier", "delivery", "customs", "package", "depot", "challan", "shipment"]
+    any_signals: ["has_link", "asks_money"]
+    summary: "Impersonates a courier or authority demanding a small fee or address update to release a parcel."
+    actions:
+      - "Do not pay release fees through SMS links."
+      - "Track your package directly on the official courier or merchant app."
+
+  - id: financial_refund_prize_lure
+    title: "Fake Refund / Prize / Job Lure"
+    severity: medium
+    kind: risk
+    priority: 70
+    all_signals: []
+    any_keywords: ["refund", "cashback", "prize", "lottery", "winner", "won", "reward", "bonus", "salary", "shortlisted", "earn"]
+    any_signals: ["has_link", "asks_money", "asks_action"]
+    summary: "Promises unexpected money, refunds, rewards, or easy income to trick you into paying a fee or opening a phishing link."
+    actions:
+      - "Unexpected prizes or refunds requiring an upfront fee or card entry are almost always scams."
+      - "Check your real bank or shopping account directly before taking action."
+
+  - id: casual_impersonation_lure
+    title: "Casual / Friendly Tone Mismatch"
+    severity: medium
+    kind: risk
+    priority: 65
+    all_signals: ["tone_intent_mismatch"]
+    any_signals: []
+    summary: "Pairs overly friendly or casual phrasing (greetings, emojis, 'lol', 'bro') with a transactional demand for action, payment, or credentials."
+    actions:
+      - "Verify the sender's identity through a separate trusted channel before clicking or paying."
+
+  - id: suspicious_link_request
+    title: "Unsolicited Action Link"
+    severity: medium
+    kind: risk
+    priority: 55
+    all_signals: ["has_link", "asks_action"]
+    any_signals: []
+    summary: "Directs you to open a link and perform an account or verification action."
+    actions:
+      - "Inspect the domain carefully in Link Forensics before trusting the sender."
+      - "Navigate manually to the official website instead of tapping SMS links."
+
+  - id: ironic_benign_context
+    title: "Sarcasm / Quoted Alert Context"
+    severity: low
+    kind: benign
+    priority: 50
+    all_signals: ["s_irony"]
+    any_signals: []
+    summary: "Contains irony cues or a quoted alert phrase (common when friends joke about spam or complaints)."
+    actions:
+      - "Check whether the sender is a known contact referencing an alert rather than sending one."
+
+  - id: legit_defensive_notice
+    title: "Defensive Security Warning"
+    severity: low
+    kind: benign
+    priority: 45
+    all_signals: []
+    any_keywords: ["do not share", "never share", "official app", "if this was not you", "valid for"]
+    any_signals: []
+    summary: "Includes protective wording instructing you not to share codes or to use an official app."
+    actions:
+      - "Even on legitimate-looking alerts, never tap unfamiliar links — open the official app directly."
+
+  - id: general_clean
+    title: "No Specific Attack Playbook Matched"
+    severity: low
+    kind: info
+    priority: 0
+    all_signals: []
+    any_signals: []
+    summary: "No distinct social-engineering playbook pattern fired on the heuristic signal layer."
+    actions:
+      - "Continue exercising caution if the sender is unknown or asks for money or personal info."

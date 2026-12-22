@@ -1,0 +1,61 @@
+ID,TEXT,LABEL,IS_SMISHING,EDGE_TYPE,SARCASM,SOURCE,VERIFIED
+E001,"Oh great, another URGENT bank alert from my own mum asking me to call her back. Thanks a lot, I'm terrified.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E002,"Wow, 'final warning' to return the pen I borrowed. Bank of Ravi is really cracking down.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E003,"Yeah right, I totally 'won a free iPhone'. It's called a group chat prank, da, nice try.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E004,"Congrats, you've been selected for the most boring meeting ever. Click to join, no prize attached lol.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E005,"Oh sure, my account is 'suspended' because I forgot your birthday. Pay the penalty: one biryani.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E006,Thanks a lot for the 'urgent action required' text. It was just you asking if I'm free for chai.,ham,0,sarcastic_legit,1,draft-synthetic,0
+E007,"Great, another OTP-style message from you: 'your code is 4 pm at the canteen'. Very secure.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E008,"Ha, 'claim your reward now' says my brother after I lent him 100 rupees. Smooth.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E009,"Breaking: your KYC is pending. Also your laundry. Both need action today, boss.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E010,"Oh wow, a 'limited time offer' from the mess: dosa is back on the menu. Hurry, hurry.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E011,"Amazing, 'verify your identity' says the guard at the hostel gate. Sir I live here.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E012,"Sure, click the link to see my 'exclusive offer': my cat photo. Prepare to be amazed.",ham,0,sarcastic_legit,1,draft-synthetic,0
+E013,"Hey bestie 😄 saw your name on the lucky draw list lol, claim before midnight: lucky-draw-win.example/c",smishing,1,casual_smishing,0,draft-synthetic,0
+E014,"Lol you won't believe this, your parcel is stuck at the depot. Just pay 25 rs to release it: parcel-fix.example/r",smishing,1,casual_smishing,0,draft-synthetic,0
+E015,"Heyyy this is Priya from the bank, no stress but your account may freeze haha, quick verify here: bank-secure-verify.example/in",smishing,1,casual_smishing,0,draft-synthetic,0
+E016,"Psst, free recharge for 30 mins only 😉 grab it fast: free-recharge-now.example/go",smishing,1,casual_smishing,0,draft-synthetic,0
+E017,"Hi dear! tiny thing, your electricity will be cut tonight, no big deal just update bill here: power-bill-help.example/pay",smishing,1,casual_smishing,0,draft-synthetic,0
+E018,"Haha you're so lucky!! cashback of 4,999 waiting. tap and thank me later: cashback-lucky.example/claim",smishing,1,casual_smishing,0,draft-synthetic,0
+E019,"Hey buddy, can u check this job offer? work from home, 3k per day, easy peasy: wfh-earn-daily.example/apply",smishing,1,casual_smishing,0,draft-synthetic,0
+E020,"Hope ur day is great 🙂 just a friendly reminder your SIM will be blocked, re-verify at sim-verify-fast.example",smishing,1,casual_smishing,0,draft-synthetic,0
+E021,"Yo! tax refund of 18,240 got approved, funny na? Collect it here: tax-refund-india.example/get",smishing,1,casual_smishing,0,draft-synthetic,0
+E022,"Hi hi, quick favour: confirm your delivery address so we can send your gift 🎁 gift-delivery-check.example/a",smishing,1,casual_smishing,0,draft-synthetic,0
+E023,"Good morning sunshine! your insurance bonus is ready, just share details here 😊 insure-bonus.example/form",smishing,1,casual_smishing,0,draft-synthetic,0
+E024,"Bro don't miss it lol, ur electricity subsidy ends today, claim: subsidy-claim-now.example/s",smishing,1,casual_smishing,0,draft-synthetic,0
+E025,URGENT: Your OTP is 482913. Do not share it with anyone. Valid for 5 minutes. - Demo Bank,ham,0,trap_legit,0,draft-synthetic,0
+E026,"Your account will be debited Rs 1,200 on 15-Dec for your SIP. To cancel, reply STOP or visit your bank branch.",ham,0,trap_legit,0,draft-synthetic,0
+E027,"Alert: A new device logged in to your account. If this was you, ignore. If not, call the number on the back of your card.",ham,0,trap_legit,0,draft-synthetic,0
+E028,Your parcel is out for delivery today. Track at the official app. No payment is required on delivery. - DemoCourier,ham,0,trap_legit,0,draft-synthetic,0
+E029,Reminder: Your electricity bill of Rs 840 is due on 18-Dec. Pay via the official app or counter. Ignore if already paid.,ham,0,trap_legit,0,draft-synthetic,0
+E030,Final reminder: your exam hall ticket is available on the college portal. Download before 14-Dec.,ham,0,trap_legit,0,draft-synthetic,0
+E031,Congratulations! Your loan application ref 7731 has been approved. Visit your branch with original documents.,ham,0,trap_legit,0,draft-synthetic,0
+E032,"Security notice: your card ending 4417 was used for Rs 2,300 at a store. Not you? Block the card via the app.",ham,0,trap_legit,0,draft-synthetic,0
+E033,Your KYC update is complete. No further action is needed. Thank you. - Demo Bank,ham,0,trap_legit,0,draft-synthetic,0
+E034,Your prescription is ready for pickup at the pharmacy. Bring your ID. Open till 9 pm.,ham,0,trap_legit,0,draft-synthetic,0
+E035,Action required: confirm your attendance for tomorrow's placement drive by replying YES.,ham,0,trap_legit,0,draft-synthetic,0
+E036,Your mobile plan expires in 2 days. Recharge in the official app to avoid interruption.,ham,0,trap_legit,0,draft-synthetic,0
+E037,Dear customer your KYC expires today. Update now or account will be blocked: kyc-update-india.example/verify,smishing,1,indian_smishing,0,draft-synthetic,0
+E038,Aapka UPI account block ho jayega. Abhi verify karein: upi-safe-verify.example/in,smishing,1,indian_smishing,0,draft-synthetic,0
+E039,Your Aadhaar is linked to suspicious activity. Call 98xxxxxx01 immediately to avoid legal action.,smishing,1,indian_smishing,0,draft-synthetic,0
+E040,Courier fee Rs 49 pending for your parcel. Pay now or it will be returned: courier-fee-pay.example/in,smishing,1,indian_smishing,0,draft-synthetic,0
+E041,"Congrats! Aapne 25,000 ka reward jeeta hai. Claim karein: reward-india-claim.example/win",smishing,1,indian_smishing,0,draft-synthetic,0
+E042,Your electricity connection will be disconnected tonight 9.30pm. Contact officer 98xxxxxx02 now.,smishing,1,indian_smishing,0,draft-synthetic,0
+E043,SBI-style alert: your netbanking is deactivated. Reactivate here: netbank-reactivate.example/login,smishing,1,indian_smishing,0,draft-synthetic,0
+E044,"Income tax refund Rs 15,430 pending. Submit bank details: itax-refund-claim.example/in",smishing,1,indian_smishing,0,draft-synthetic,0
+E045,"Bhai paytm KYC pending hai, 24 ghante mein update karo warna wallet band: paytm-kyc-update.example",smishing,1,indian_smishing,0,draft-synthetic,0
+E046,PAN card update required today. Failure will freeze your account: pan-update-secure.example/in,smishing,1,indian_smishing,0,draft-synthetic,0
+E047,Your FASTag is blocked. Recharge now to continue: fastag-recharge-fix.example/pay,smishing,1,indian_smishing,0,draft-synthetic,0
+E048,"Part time job offer, earn 5000 daily by liking videos. Join: earn-daily-india.example/join",smishing,1,indian_smishing,0,draft-synthetic,0
+E049,This is NOT a scam. Your bank has detected a problem. Confirm your PIN to keep your account safe: safe-pin-confirm.example/b,smishing,1,trap_smishing,0,draft-synthetic,0
+E050,"We will never ask for your OTP. To prove it's you, reply with the OTP you just received.",smishing,1,trap_smishing,0,draft-synthetic,0
+E051,Official notice: for your safety do not click unknown links. Click this official link to verify instead: official-verify-id.example/a,smishing,1,trap_smishing,0,draft-synthetic,0
+E052,"Fraud alert from your bank: a payment of Rs 9,800 was attempted. Reply with your card number to block it.",smishing,1,trap_smishing,0,draft-synthetic,0
+E053,Beware of scammers! Protect your account by verifying your login now: account-protect-now.example/in,smishing,1,trap_smishing,0,draft-synthetic,0
+E054,"Don't worry, this message is secure. Update your delivery address and pay Rs 10 handling: secure-handling.example/pay",smishing,1,trap_smishing,0,draft-synthetic,0
+E055,No action needed unless you want to keep your SIM active. Re-verify Aadhaar: sim-aadhaar-reverify.example/in,smishing,1,trap_smishing,0,draft-synthetic,0
+E056,Your refund is 100 percent genuine and verified by the bank. Enter details to receive: genuine-refund.example/get,smishing,1,trap_smishing,0,draft-synthetic,0
+E057,Security team here: we noticed a login from another city. Confirm your password to secure your account.,smishing,1,trap_smishing,0,draft-synthetic,0
+E058,"Reminder from support: we do not charge fees. Still, a small processing fee of Rs 15 is required: processing-fee.example/p",smishing,1,trap_smishing,0,draft-synthetic,0
+E059,Stay safe online! Verify you are not a bot by entering your UPI PIN here: upi-human-check.example/a,smishing,1,trap_smishing,0,draft-synthetic,0
+E060,"Your account is safe. To keep it safe, confirm your net banking password at: account-safe-check.example/in",smishing,1,trap_smishing,0,draft-synthetic,0

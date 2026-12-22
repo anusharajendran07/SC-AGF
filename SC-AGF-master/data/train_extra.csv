@@ -1,0 +1,359 @@
+LABEL,IS_SMISHING,TEXT,FAMILY,TONE,PAIR,LANG,SOURCE,VERIFIED
+smishing,1,Hi there! Your vehicle has an unpaid traffic fine of Rs 250. Pay now to avoid court action. :),traffic_fine,friendly,traffic_fine|friendly,en,synthetic-template,0
+ham,0,URGENT: A traffic e-challan of Rs 7500 was issued to your vehicle on 22 Dec. You can view or contest it at the traffic office. Do it today.,traffic_fine,urgent,traffic_fine|urgent,en,synthetic-template,0
+ham,0,"Kindly note: Rs 250 was debited from your account for your recent purchase. If this was not you, call the number on your card. Thank you for your cooperation.",debit_alert,polite,debit_alert|polite,en,synthetic-template,0
+ham,0,your loan emi of rs 7500 is due on 9 mar. keep the balance in your account for the auto-debit. pls Open: http://pay-link.test/azufr,loan,casual,loan|casual,en,synthetic-template,0
+ham,0,"Dear customer, your policy premium of Rs 480 is due on 3 Feb. You can pay in the app or at the branch. Thank you. Link: http://portal-hub.test/s4urm",insurance,formal,insurance|formal,en,synthetic-template,0
+ham,0,Thanks for completing our feedback survey. Your response has been recorded.,survey,plain,survey|plain,en,synthetic-template,0
+ham,0,Your policy premium of Rs 1200 is due on 28 Jan. You can pay in the app or at the branch.,insurance,plain,insurance|plain,en,synthetic-template,0
+smishing,1,Your international parcel is held at customs. Pay duty of Rs 150 to release it. 😊 Open: pay-zone.test/ujqtj,customs,emoji,customs|emoji,en,synthetic-template,0
+ham,0,Aapke account mein Rs 480 jama ho gaye hain. Balance app mein dekh sakte hain. 🙏,h_mistake,hi-Latn_emoji,h_mistake|emoji,hi-Latn,synthetic-template,0
+smishing,1,you have a pre-approved loan of rs 7500. pay a processing fee of rs 500 to get it today. pls Open: http://pay-link.test/azufr,loan,casual,loan|casual,en,synthetic-template,0
+smishing,1,Kindly note: Your vehicle has an unpaid traffic fine of Rs 2300. Pay now to avoid court action. Thank you for your cooperation.,traffic_fine,polite,traffic_fine|polite,en,synthetic-template,0
+smishing,1,"Zaruri: Aapke account mein Rs 1200 galti se aa gaye hain, abhi wapas bhejiye.",h_mistake,hi-Latn_urgent,h_mistake|urgent,hi-Latn,synthetic-template,0
+ham,0,Aapka interview 9 Mar ko hai. Resume aur ID saath layein. www.update-point.test/qssq3,h_job,hi-Latn_plain,h_job|plain,hi-Latn,synthetic-template,0
+smishing,1,your gas connection will be blocked tonight. pay the pending rs 7500 now to keep it active. pls Details: help-center.test/kxqgk,gas_booking,casual,gas_booking|casual,en,synthetic-template,0
+smishing,1,Your policy has lapsed. Pay Rs 250 now to restore your cover. This is an official message.,insurance,reassure,insurance|reassure,en,synthetic-template,0
+ham,0,"Dear customer, your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt. Thank you.",gas_booking,formal,gas_booking|formal,en,synthetic-template,0
+ham,0,Zaruri: Aapki policy ka premium Rs 4999 3 Feb ko due hai. App ya branch mein bhar sakte hain. Open: http://track-line.test/u6kdz,h_policy,hi-Latn_urgent,h_policy|urgent,hi-Latn,synthetic-template,0
+smishing,1,Kindly note: Your streaming subscription failed to renew. Update your card details now or the account will be closed. Thank you for your cooperation. Details: http://update-point.test/p7sfp,ott_renewal,polite,ott_renewal|polite,en,synthetic-template,0
+ham,0,your parcel was delivered today. please rate your delivery in the app. :),customs,casual,customs|casual,en,synthetic-template,0
+smishing,1,Your exam registration is cancelled. Re-register by paying Rs 299 before midnight. This message is genuine. Details: www.track-zone.test/snry2,exam,reassure,exam|reassure,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapka parcel deliver ho gaya hai. App mein rating zaroor dein. Dhanyavaad.,h_parcel,hi-Latn_polite,h_parcel|polite,hi-Latn,synthetic-template,0
+ham,0,your water bill of rs 2300 is ready. last date is 22 dec. pay online or at the municipal counter. pls Details: pay-line.test/npak5,water_bill,casual,water_bill|casual,en,synthetic-template,0
+smishing,1,"Zaruri: Aapke gas subsidy ka paisa atka hua hai, bank details bhejiye.",h_gas,hi-Latn_urgent,h_gas|urgent,hi-Latn,synthetic-template,0
+smishing,1,Hi there! You are shortlisted for a data entry job paying Rs 15000 a day. Pay Rs 49 as registration to start. Thanks!,job,friendly,job|friendly,en,synthetic-template,0
+ham,0,Aapka parcel deliver ho gaya hai. App mein rating zaroor dein. 🙏 Details: www.track-link.test/z22r3,h_parcel,hi-Latn_emoji,h_parcel|emoji,hi-Latn,synthetic-template,0
+smishing,1,"Dear customer, hi, I sent my code to your number by mistake. Please send it back to me. Thank you. Link: http://view-zone.test/revpz",otp_mistake,formal,otp_mistake|formal,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapke account mein Rs 250 galti se aa gaye hain, abhi wapas bhejiye. Dhanyavaad. http://status-hub.test/9b6xg",h_mistake,hi-Latn_polite,h_mistake|polite,hi-Latn,synthetic-template,0
+ham,0,Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt. We never ask for your password. Link: view-zone.test/kzauq,gas_booking,reassure,gas_booking|reassure,en,synthetic-template,0
+ham,0,your refund of rs 15000 for the cancelled order is initiated and will reach your account in 3 to 5 days. pls,refund,casual,refund|casual,en,synthetic-template,0
+ham,0,"Scholarship ki list lag gayi hai, college notice board par naam dekhein. Link: www.online-point.test/5jwd5",h_scholar,hi-Latn_plain,h_scholar|plain,hi-Latn,synthetic-template,0
+smishing,1,"Aapke account mein Rs 480 galti se aa gaye hain, abhi wapas bhejiye. 🙏",h_mistake,hi-Latn_emoji,h_mistake|emoji,hi-Latn,synthetic-template,0
+smishing,1,your order refund of rs 15000 is pending. send your card number and cvv to receive it. pls,refund,casual,refund|casual,en,synthetic-template,0
+ham,0,Hi there! Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt. Have a nice day.,gas_booking,friendly,gas_booking|friendly,en,synthetic-template,0
+smishing,1,Fee defaulter notice: pay Rs 15000 now to avoid being barred from classes. This is an official message. Open: http://pay-link.test/hjsfn,college_fee,reassure,college_fee|reassure,en,synthetic-template,0
+smishing,1,Rs 250 was credited to your account by mistake. Please send it back to this number now. This is an official message.,upi_mistake,reassure,upi_mistake|reassure,en,synthetic-template,0
+ham,0,Aapka parcel deliver ho gaya hai. App mein rating zaroor dein. Details: http://update-desk.test/mft9p,h_parcel,hi-Latn_plain,h_parcel|plain,hi-Latn,synthetic-template,0
+ham,0,Hi there! Your loan EMI of Rs 1200 is due on 28 Jan. Keep the balance in your account for the auto-debit. Have a nice day. Details: www.care-zone.test/9jf7w,loan,friendly,loan|friendly,en,synthetic-template,0
+smishing,1,You are shortlisted for a data entry job paying Rs 15000 a day. Pay Rs 150 as registration to start. We never ask for your password. Details: http://care-now.test/awsh2,job,reassure,job|reassure,en,synthetic-template,0
+smishing,1,you are selected for a survey reward of rs 250. complete the form with your bank details. lol Details: www.track-now.test/bkdf9,survey,casual,survey|casual,en,synthetic-template,0
+smishing,1,"Dear customer, your streaming subscription failed to renew. Update your card details now or the account will be closed. Thank you.",ott_renewal,formal,ott_renewal|formal,en,synthetic-template,0
+smishing,1,your policy has lapsed. pay rs 2300 now to restore your cover. pls,insurance,casual,insurance|casual,en,synthetic-template,0
+smishing,1,Your vehicle has an unpaid traffic fine of Rs 250. Pay now to avoid court action. Details: pay-hub.test/nbsbq,traffic_fine,plain,traffic_fine|plain,en,synthetic-template,0
+ham,0,You received Rs 15000 from a friend by UPI on 22 Dec. Your balance is updated. 🙏,upi_mistake,emoji,upi_mistake|emoji,en,synthetic-template,0
+ham,0,URGENT: Your refund of Rs 7500 for the cancelled order is initiated and will reach your account in 3 to 5 days. Do it today.,refund,urgent,refund|urgent,en,synthetic-template,0
+smishing,1,"Zaruri: Aapka challan pending hai, aaj hi pay karein warna court notice aayega. Open: http://pay-zone.test/vqxrn",h_challan,hi-Latn_urgent,h_challan|urgent,hi-Latn,synthetic-template,0
+smishing,1,Kindly note: Your PF withdrawal of Rs 4999 is on hold. Confirm your bank details to release it. Thank you for your cooperation.,pf_claim,polite,pf_claim|polite,en,synthetic-template,0
+ham,0,Kindly note: Your streaming subscription renews on 28 Jan for Rs 15000. You can cancel anytime in the app settings. Thank you for your cooperation. Details: http://update-point.test/p7sfp,ott_renewal,polite,ott_renewal|polite,en,synthetic-template,0
+smishing,1,You are selected for a survey reward of Rs 480. Complete the form with your bank details. 🙏 Link: http://pay-link.test/pa23w,survey,emoji,survey|emoji,en,synthetic-template,0
+smishing,1,Kindly note: You are shortlisted for a data entry job paying Rs 1200 a day. Pay Rs 299 as registration to start. Thank you for your cooperation.,job,polite,job|polite,en,synthetic-template,0
+smishing,1,URGENT: A debit of Rs 480 was attempted on your account. Reply with your PIN to block it. Do it today. Details: pay-desk.test/tphb3,debit_alert,urgent,debit_alert|urgent,en,synthetic-template,0
+smishing,1,Kindly note: Rs 1200 was credited to your account by mistake. Please send it back to this number now. Thank you for your cooperation.,upi_mistake,polite,upi_mistake|polite,en,synthetic-template,0
+ham,0,Your policy premium of Rs 250 is due on 22 Dec. You can pay in the app or at the branch. This is an official message.,insurance,reassure,insurance|reassure,en,synthetic-template,0
+ham,0,"Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. Link: http://pay-hub.test/7wxud",wrong_number,plain,wrong_number|plain,en,synthetic-template,0
+ham,0,Your parcel was delivered today. Please rate your delivery in the app. Details: http://track-hub.test/f75ge,customs,plain,customs|plain,en,synthetic-template,0
+ham,0,"Dear customer, your hall ticket is in the student portal. Carry a photo ID on exam day. Thank you. Link: www.update-zone.test/vt2xz",exam,formal,exam|formal,en,synthetic-template,0
+ham,0,Kindly note: Your interview is scheduled for 3 Feb at 11 am. Please bring your resume and ID proof. Thank you for your cooperation.,job,polite,job|polite,en,synthetic-template,0
+smishing,1,Hey! Your international parcel is held at customs. Pay duty of Rs 299 to release it. :) Open: portal-line.test/yaewb,customs,friendly,customs|friendly,en,synthetic-template,0
+ham,0,"Aapka gas cylinder booking confirm ho gaya hai, 2 din mein delivery hogi. Link: online-link.test/w3bdd",h_gas,hi-Latn_plain,h_gas|plain,hi-Latn,synthetic-template,0
+smishing,1,Your water bill is overdue. The connection will be cut tonight unless you pay Rs 4999. Link: track-desk.test/t9jk5,water_bill,plain,water_bill|plain,en,synthetic-template,0
+ham,0,Your water bill of Rs 7500 is ready. Last date is 9 Mar. Pay online or at the municipal counter. This is an official message. secure-hub.test/7mf82,water_bill,reassure,water_bill|reassure,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapka challan pending hai, aaj hi pay karein warna court notice aayega. Dhanyavaad.",h_challan,hi-Latn_polite,h_challan|polite,hi-Latn,synthetic-template,0
+smishing,1,You are shortlisted for a data entry job paying Rs 250 a day. Pay Rs 299 as registration to start. 🙂 Open: http://secure-hub.test/sxbe7,job,emoji,job|emoji,en,synthetic-template,0
+ham,0,Kindly note: You received Rs 1200 from a friend by UPI on 15 Jan. Your balance is updated. Thank you for your cooperation.,upi_mistake,polite,upi_mistake|polite,en,synthetic-template,0
+ham,0,"Dear customer, your streaming subscription renews on 9 Mar for Rs 480. You can cancel anytime in the app settings. Thank you.",ott_renewal,formal,ott_renewal|formal,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aap job ke liye select hue hain, Rs 20 registration fee bhejkar kaam shuru karein. Dhanyavaad.",h_job,hi-Latn_polite,h_job|polite,hi-Latn,synthetic-template,0
+ham,0,URGENT: Your streaming subscription renews on 28 Jan for Rs 1200. You can cancel anytime in the app settings. Do it today.,ott_renewal,urgent,ott_renewal|urgent,en,synthetic-template,0
+smishing,1,a debit of rs 2300 was attempted on your account. reply with your pin to block it. :),debit_alert,casual,debit_alert|casual,en,synthetic-template,0
+smishing,1,Hey! Your streaming subscription failed to renew. Update your card details now or the account will be closed. Have a nice day.,ott_renewal,friendly,ott_renewal|friendly,en,synthetic-template,0
+smishing,1,URGENT: Your gas connection will be blocked tonight. Pay the pending Rs 480 now to keep it active. Do it today.,gas_booking,urgent,gas_booking|urgent,en,synthetic-template,0
+smishing,1,"Aapka parcel customs mein ruka hai, Rs 49 bhar kar chhudwa lein. Details: http://update-desk.test/mft9p",h_parcel,hi-Latn_plain,h_parcel|plain,hi-Latn,synthetic-template,0
+smishing,1,Kindly note: A debit of Rs 250 was attempted on your account. Reply with your PIN to block it. Thank you for your cooperation.,debit_alert,polite,debit_alert|polite,en,synthetic-template,0
+smishing,1,"Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 2300 a day from home. 🙏 Link: help-now.test/ujhes",wrong_number,emoji,wrong_number|emoji,en,synthetic-template,0
+ham,0,"Zaruri: Scholarship ki list lag gayi hai, college notice board par naam dekhein.",h_scholar,hi-Latn_urgent,h_scholar|urgent,hi-Latn,synthetic-template,0
+smishing,1,"Hi, I sent my code to your number by mistake. Please send it back to me. We never ask for your password.",otp_mistake,reassure,otp_mistake|reassure,en,synthetic-template,0
+ham,0,Hey! Your policy premium of Rs 7500 is due on 3 Feb. You can pay in the app or at the branch. :) Link: http://help-line.test/n4ga5,insurance,friendly,insurance|friendly,en,synthetic-template,0
+smishing,1,Kindly note: Your policy has lapsed. Pay Rs 250 now to restore your cover. Thank you for your cooperation. Link: www.care-now.test/hdety,insurance,polite,insurance|polite,en,synthetic-template,0
+smishing,1,Your vehicle has an unpaid traffic fine of Rs 2300. Pay now to avoid court action. This message is genuine.,traffic_fine,reassure,traffic_fine|reassure,en,synthetic-template,0
+smishing,1,"Dear customer, your water bill is overdue. The connection will be cut tonight unless you pay Rs 1200. Thank you.",water_bill,formal,water_bill|formal,en,synthetic-template,0
+smishing,1,"Aap job ke liye select hue hain, Rs 99 registration fee bhejkar kaam shuru karein. www.update-point.test/qssq3",h_job,hi-Latn_plain,h_job|plain,hi-Latn,synthetic-template,0
+ham,0,Kindly note: Your policy premium of Rs 250 is due on 15 Jan. You can pay in the app or at the branch. Thank you for your cooperation. Link: www.care-now.test/hdety,insurance,polite,insurance|polite,en,synthetic-template,0
+ham,0,Kindly note: Your parcel was delivered today. Please rate your delivery in the app. Thank you for your cooperation.,customs,polite,customs|polite,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapka interview 15 Jan ko hai. Resume aur ID saath layein. Dhanyavaad.,h_job,hi-Latn_polite,h_job|polite,hi-Latn,synthetic-template,0
+smishing,1,URGENT: Your water bill is overdue. The connection will be cut tonight unless you pay Rs 4999. Do it today. Open: www.update-link.test/8sfgp,water_bill,urgent,water_bill|urgent,en,synthetic-template,0
+smishing,1,"Dear customer, rs 1200 was credited to your account by mistake. Please send it back to this number now. Thank you. Details: http://portal-zone.test/4vhmw",upi_mistake,formal,upi_mistake|formal,en,synthetic-template,0
+smishing,1,URGENT: Fee defaulter notice: pay Rs 1200 now to avoid being barred from classes. Do it today.,college_fee,urgent,college_fee|urgent,en,synthetic-template,0
+smishing,1,Hi there! Fee defaulter notice: pay Rs 480 now to avoid being barred from classes. :),college_fee,friendly,college_fee|friendly,en,synthetic-template,0
+ham,0,"Dear customer, a traffic e-challan of Rs 4999 was issued to your vehicle on 28 Jan. You can view or contest it at the traffic office. Thank you.",traffic_fine,formal,traffic_fine|formal,en,synthetic-template,0
+smishing,1,Fee defaulter notice: pay Rs 1200 now to avoid being barred from classes. 🙏 Link: http://view-now.test/wjb7d,college_fee,emoji,college_fee|emoji,en,synthetic-template,0
+ham,0,"Dear customer, your PF claim of Rs 4999 has been settled to your registered bank account on 28 Jan. Thank you. Open: status-center.test/f9qdv",pf_claim,formal,pf_claim|formal,en,synthetic-template,0
+ham,0,URGENT: Your water bill of Rs 4999 is ready. Last date is 9 Mar. Pay online or at the municipal counter. Do it today. Open: www.update-link.test/8sfgp,water_bill,urgent,water_bill|urgent,en,synthetic-template,0
+ham,0,"Zaruri: Aapka gas cylinder booking confirm ho gaya hai, 2 din mein delivery hogi.",h_gas,hi-Latn_urgent,h_gas|urgent,hi-Latn,synthetic-template,0
+smishing,1,A debit of Rs 1200 was attempted on your account. Reply with your PIN to block it. 🙂 Open: http://help-link.test/wd678,debit_alert,emoji,debit_alert|emoji,en,synthetic-template,0
+ham,0,Kindly note: Your card limit review is complete. Any change will show in your next statement. No action is needed. Thank you for your cooperation. Details: http://secure-now.test/46ees,card_limit,polite,card_limit|polite,en,synthetic-template,0
+smishing,1,Your water bill is overdue. The connection will be cut tonight unless you pay Rs 1200. 😊 Link: help-desk.test/jm8d8,water_bill,emoji,water_bill|emoji,en,synthetic-template,0
+ham,0,Your PF claim of Rs 480 has been settled to your registered bank account on 9 Mar. We never ask for your password.,pf_claim,reassure,pf_claim|reassure,en,synthetic-template,0
+ham,0,"Dear customer, a new version of the app is available in the store. Update to get the latest features. Thank you.",app_update,formal,app_update|formal,en,synthetic-template,0
+ham,0,Kindly note: Your verification code is 459506. Do not share it with anyone. Thank you for your cooperation.,otp_mistake,polite,otp_mistake|polite,en,synthetic-template,0
+ham,0,"Dear customer, reminder: the term fee of Rs 1200 is due on 28 Jan. Pay at the accounts office. Thank you. www.care-now.test/n77cc",college_fee,formal,college_fee|formal,en,synthetic-template,0
+smishing,1,"Zaruri: Aapka OTP galti se mere number par aa gaya hai, please bhej do.",h_otp,hi-Latn_urgent,h_otp|urgent,hi-Latn,synthetic-template,0
+smishing,1,Hi there! Your PF withdrawal of Rs 2300 is on hold. Confirm your bank details to release it. Have a nice day. Link: http://track-center.test/w8vrd,pf_claim,friendly,pf_claim|friendly,en,synthetic-template,0
+smishing,1,Your streaming subscription failed to renew. Update your card details now or the account will be closed. This message is genuine.,ott_renewal,reassure,ott_renewal|reassure,en,synthetic-template,0
+smishing,1,Your policy has lapsed. Pay Rs 1200 now to restore your cover.,insurance,plain,insurance|plain,en,synthetic-template,0
+smishing,1,Hey! A debit of Rs 2300 was attempted on your account. Reply with your PIN to block it. :) status-point.test/a3yqb,debit_alert,friendly,debit_alert|friendly,en,synthetic-template,0
+ham,0,Hi there! You received Rs 1200 from a friend by UPI on 15 Jan. Your balance is updated. Have a nice day.,upi_mistake,friendly,upi_mistake|friendly,en,synthetic-template,0
+smishing,1,Rs 15000 was credited to your account by mistake. Please send it back to this number now. 🙏,upi_mistake,emoji,upi_mistake|emoji,en,synthetic-template,0
+smishing,1,your water bill is overdue. the connection will be cut tonight unless you pay rs 2300. pls Details: pay-line.test/npak5,water_bill,casual,water_bill|casual,en,synthetic-template,0
+smishing,1,"Kindly note: Hi, I sent my code to your number by mistake. Please send it back to me. Thank you for your cooperation.",otp_mistake,polite,otp_mistake|polite,en,synthetic-template,0
+ham,0,Your interview is scheduled for 9 Mar at 11 am. Please bring your resume and ID proof. 🙂 Open: http://secure-hub.test/sxbe7,job,emoji,job|emoji,en,synthetic-template,0
+ham,0,"Hey! Rs 2300 was debited from your account for your recent purchase. If this was not you, call the number on your card. :) status-point.test/a3yqb",debit_alert,friendly,debit_alert|friendly,en,synthetic-template,0
+ham,0,Your policy premium of Rs 7500 is due on 15 Jan. You can pay in the app or at the branch. 🙏,insurance,emoji,insurance|emoji,en,synthetic-template,0
+smishing,1,Your PF withdrawal of Rs 2300 is on hold. Confirm your bank details to release it. 🙂,pf_claim,emoji,pf_claim|emoji,en,synthetic-template,0
+ham,0,"Rs 250 was debited from your account for your recent purchase. If this was not you, call the number on your card. Open: update-center.test/s6ehx",debit_alert,plain,debit_alert|plain,en,synthetic-template,0
+smishing,1,Hi there! You are selected for a survey reward of Rs 7500. Complete the form with your bank details. :) Details: portal-zone.test/e6ump,survey,friendly,survey|friendly,en,synthetic-template,0
+smishing,1,URGENT: Your international parcel is held at customs. Pay duty of Rs 99 to release it. Do it today. http://help-link.test/dd2gk,customs,urgent,customs|urgent,en,synthetic-template,0
+smishing,1,URGENT: You have a pre-approved loan of Rs 1200. Pay a processing fee of Rs 500 to get it today. Do it today.,loan,urgent,loan|urgent,en,synthetic-template,0
+smishing,1,URGENT: Your streaming subscription failed to renew. Update your card details now or the account will be closed. Do it today.,ott_renewal,urgent,ott_renewal|urgent,en,synthetic-template,0
+ham,0,URGENT: Your PF claim of Rs 4999 has been settled to your registered bank account on 3 Feb. Do it today. care-line.test/y72kw,pf_claim,urgent,pf_claim|urgent,en,synthetic-template,0
+smishing,1,URGENT: You are shortlisted for a data entry job paying Rs 7500 a day. Pay Rs 99 as registration to start. Do it today. Open: www.care-point.test/ne94f,job,urgent,job|urgent,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapka OTP galti se mere number par aa gaya hai, please bhej do. Dhanyavaad. Link: http://pay-line.test/p4z5u",h_otp,hi-Latn_polite,h_otp|polite,hi-Latn,synthetic-template,0
+smishing,1,"URGENT: Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 15000 a day from home. Do it today. www.status-center.test/xn75b",wrong_number,urgent,wrong_number|urgent,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapke gas subsidy ka paisa atka hua hai, bank details bhejiye. Dhanyavaad. Open: care-point.test/dekpj",h_gas,hi-Latn_polite,h_gas|polite,hi-Latn,synthetic-template,0
+ham,0,thanks for completing our feedback survey. your response has been recorded. lol Details: www.track-now.test/bkdf9,survey,casual,survey|casual,en,synthetic-template,0
+ham,0,"Dear customer, your parcel was delivered today. Please rate your delivery in the app. Thank you. Open: www.care-desk.test/qzukg",customs,formal,customs|formal,en,synthetic-template,0
+ham,0,Zaruri: Aapka challan Rs 1200 ka hai. Parivahan portal ya traffic office mein bhar sakte hain. Open: http://pay-zone.test/vqxrn,h_challan,hi-Latn_urgent,h_challan|urgent,hi-Latn,synthetic-template,0
+ham,0,Your card limit review is complete. Any change will show in your next statement. No action is needed.,card_limit,plain,card_limit|plain,en,synthetic-template,0
+ham,0,Your interview is scheduled for 9 Mar at 11 am. Please bring your resume and ID proof. We never ask for your password. Details: http://care-now.test/awsh2,job,reassure,job|reassure,en,synthetic-template,0
+ham,0,Your refund of Rs 1200 for the cancelled order is initiated and will reach your account in 3 to 5 days. 😊,refund,emoji,refund|emoji,en,synthetic-template,0
+ham,0,Hi there! Your PF claim of Rs 2300 has been settled to your registered bank account on 22 Dec. Have a nice day. Link: http://track-center.test/w8vrd,pf_claim,friendly,pf_claim|friendly,en,synthetic-template,0
+smishing,1,"Aapka challan pending hai, aaj hi pay karein warna court notice aayega.",h_challan,hi-Latn_plain,h_challan|plain,hi-Latn,synthetic-template,0
+smishing,1,"Aapka parcel customs mein ruka hai, Rs 20 bhar kar chhudwa lein. 🙏 Details: www.track-link.test/z22r3",h_parcel,hi-Latn_emoji,h_parcel|emoji,hi-Latn,synthetic-template,0
+smishing,1,Kindly note: Your order refund of Rs 2300 is pending. Send your card number and CVV to receive it. Thank you for your cooperation.,refund,polite,refund|polite,en,synthetic-template,0
+smishing,1,"Dear customer, you are shortlisted for a data entry job paying Rs 4999 a day. Pay Rs 49 as registration to start. Thank you. Details: http://care-point.test/cwnse",job,formal,job|formal,en,synthetic-template,0
+ham,0,URGENT: Your policy premium of Rs 2300 is due on 9 Mar. You can pay in the app or at the branch. Do it today. Open: track-center.test/xqk49,insurance,urgent,insurance|urgent,en,synthetic-template,0
+smishing,1,You are shortlisted for a data entry job paying Rs 2300 a day. Pay Rs 299 as registration to start.,job,plain,job|plain,en,synthetic-template,0
+ham,0,Zaruri: Aapka OTP 827574 hai. Kisi ke saath share na karein.,h_otp,hi-Latn_urgent,h_otp|urgent,hi-Latn,synthetic-template,0
+ham,0,Your verification code is 511558. Do not share it with anyone. We never ask for your password.,otp_mistake,reassure,otp_mistake|reassure,en,synthetic-template,0
+smishing,1,URGENT: Your policy has lapsed. Pay Rs 2300 now to restore your cover. Do it today. Open: track-center.test/xqk49,insurance,urgent,insurance|urgent,en,synthetic-template,0
+ham,0,Your water bill of Rs 1200 is ready. Last date is 9 Mar. Pay online or at the municipal counter. 😊 Link: help-desk.test/jm8d8,water_bill,emoji,water_bill|emoji,en,synthetic-template,0
+smishing,1,"hi, i sent my code to your number by mistake. please send it back to me. :)",otp_mistake,casual,otp_mistake|casual,en,synthetic-template,0
+smishing,1,you are shortlisted for a data entry job paying rs 4999 a day. pay rs 49 as registration to start. pls Link: online-center.test/7w4e3,job,casual,job|casual,en,synthetic-template,0
+smishing,1,"Dear customer, your order refund of Rs 1200 is pending. Send your card number and CVV to receive it. Thank you. http://help-line.test/j8wjz",refund,formal,refund|formal,en,synthetic-template,0
+ham,0,URGENT: Your parcel was delivered today. Please rate your delivery in the app. Do it today. http://help-link.test/dd2gk,customs,urgent,customs|urgent,en,synthetic-template,0
+smishing,1,Hi there! Your gas connection will be blocked tonight. Pay the pending Rs 7500 now to keep it active. Have a nice day.,gas_booking,friendly,gas_booking|friendly,en,synthetic-template,0
+ham,0,Your refund of Rs 480 for the cancelled order is initiated and will reach your account in 3 to 5 days. This message is genuine.,refund,reassure,refund|reassure,en,synthetic-template,0
+smishing,1,"Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 7500 a day from home. We never ask for your password. Open: www.track-point.test/me73f",wrong_number,reassure,wrong_number|reassure,en,synthetic-template,0
+smishing,1,"Kindly note: Good news, your card limit is increased by Rs 4999. Share the OTP you receive to activate it. Thank you for your cooperation. Details: http://secure-now.test/46ees",card_limit,polite,card_limit|polite,en,synthetic-template,0
+smishing,1,"Hey! Good news, your card limit is increased by Rs 2300. Share the OTP you receive to activate it. Thanks!",card_limit,friendly,card_limit|friendly,en,synthetic-template,0
+ham,0,your policy premium of rs 2300 is due on 28 jan. you can pay in the app or at the branch. pls,insurance,casual,insurance|casual,en,synthetic-template,0
+smishing,1,"Hi, I sent my code to your number by mistake. Please send it back to me. Open: help-zone.test/eekkj",otp_mistake,plain,otp_mistake|plain,en,synthetic-template,0
+smishing,1,You have a pre-approved loan of Rs 7500. Pay a processing fee of Rs 99 to get it today. Link: www.portal-link.test/45x8p,loan,plain,loan|plain,en,synthetic-template,0
+ham,0,Hey! Your card limit review is complete. Any change will show in your next statement. No action is needed. Thanks!,card_limit,friendly,card_limit|friendly,en,synthetic-template,0
+smishing,1,"Aap job ke liye select hue hain, Rs 99 registration fee bhejkar kaam shuru karein. 🙂",h_job,hi-Latn_emoji,h_job|emoji,hi-Latn,synthetic-template,0
+smishing,1,"Zaruri: Aap job ke liye select hue hain, Rs 99 registration fee bhejkar kaam shuru karein. Link: www.portal-point.test/thfv4",h_job,hi-Latn_urgent,h_job|urgent,hi-Latn,synthetic-template,0
+ham,0,"Dear customer, your interview is scheduled for 15 Jan at 11 am. Please bring your resume and ID proof. Thank you. Details: http://care-point.test/cwnse",job,formal,job|formal,en,synthetic-template,0
+ham,0,your card limit review is complete. any change will show in your next statement. no action is needed. pls Link: www.help-point.test/9avrx,card_limit,casual,card_limit|casual,en,synthetic-template,0
+smishing,1,You have a pre-approved loan of Rs 4999. Pay a processing fee of Rs 99 to get it today. 🙂 http://view-link.test/ybfja,loan,emoji,loan|emoji,en,synthetic-template,0
+smishing,1,"Dear customer, your exam registration is cancelled. Re-register by paying Rs 99 before midnight. Thank you. Link: www.update-zone.test/vt2xz",exam,formal,exam|formal,en,synthetic-template,0
+smishing,1,"Dear customer, your international parcel is held at customs. Pay duty of Rs 49 to release it. Thank you. Open: www.care-desk.test/qzukg",customs,formal,customs|formal,en,synthetic-template,0
+smishing,1,Your order refund of Rs 1200 is pending. Send your card number and CVV to receive it. 😊,refund,emoji,refund|emoji,en,synthetic-template,0
+ham,0,"Scholarship ki list lag gayi hai, college notice board par naam dekhein. 🙂 Link: http://status-link.test/t9tty",h_scholar,hi-Latn_emoji,h_scholar|emoji,hi-Latn,synthetic-template,0
+ham,0,reminder: the term fee of rs 15000 is due on 9 mar. pay at the accounts office. lol status-now.test/kemk5,college_fee,casual,college_fee|casual,en,synthetic-template,0
+smishing,1,Hi there! Your water bill is overdue. The connection will be cut tonight unless you pay Rs 250. Have a nice day.,water_bill,friendly,water_bill|friendly,en,synthetic-template,0
+ham,0,a new version of the app is available in the store. update to get the latest features. :) http://help-center.test/62qxn,app_update,casual,app_update|casual,en,synthetic-template,0
+ham,0,Your water bill of Rs 4999 is ready. Last date is 28 Jan. Pay online or at the municipal counter. Link: track-desk.test/t9jk5,water_bill,plain,water_bill|plain,en,synthetic-template,0
+ham,0,your gas cylinder booking is confirmed and will be delivered within 2 days. pay only the amount on your receipt. pls Details: help-center.test/kxqgk,gas_booking,casual,gas_booking|casual,en,synthetic-template,0
+ham,0,Zaruri: Aapka interview 3 Feb ko hai. Resume aur ID saath layein. Link: www.portal-point.test/thfv4,h_job,hi-Latn_urgent,h_job|urgent,hi-Latn,synthetic-template,0
+ham,0,your streaming subscription renews on 9 mar for rs 1200. you can cancel anytime in the app settings. :) Link: www.status-hub.test/8rxby,ott_renewal,casual,ott_renewal|casual,en,synthetic-template,0
+ham,0,Your PF claim of Rs 15000 has been settled to your registered bank account on 28 Jan.,pf_claim,plain,pf_claim|plain,en,synthetic-template,0
+smishing,1,your international parcel is held at customs. pay duty of rs 49 to release it. :),customs,casual,customs|casual,en,synthetic-template,0
+ham,0,your pf claim of rs 7500 has been settled to your registered bank account on 9 mar. lol,pf_claim,casual,pf_claim|casual,en,synthetic-template,0
+ham,0,URGENT: Your verification code is 667316. Do not share it with anyone. Do it today. Open: http://status-hub.test/hgz8g,otp_mistake,urgent,otp_mistake|urgent,en,synthetic-template,0
+smishing,1,"Zaruri: Aapka parcel customs mein ruka hai, Rs 150 bhar kar chhudwa lein. Link: track-link.test/2ec6q",h_parcel,hi-Latn_urgent,h_parcel|urgent,hi-Latn,synthetic-template,0
+smishing,1,You are selected for a survey reward of Rs 480. Complete the form with your bank details.,survey,plain,survey|plain,en,synthetic-template,0
+ham,0,URGENT: Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt. Do it today.,gas_booking,urgent,gas_booking|urgent,en,synthetic-template,0
+smishing,1,URGENT: Your vehicle has an unpaid traffic fine of Rs 7500. Pay now to avoid court action. Do it today.,traffic_fine,urgent,traffic_fine|urgent,en,synthetic-template,0
+ham,0,Hi there! Reminder: the term fee of Rs 480 is due on 9 Mar. Pay at the accounts office. :),college_fee,friendly,college_fee|friendly,en,synthetic-template,0
+smishing,1,"Good news, your card limit is increased by Rs 250. Share the OTP you receive to activate it. This message is genuine.",card_limit,reassure,card_limit|reassure,en,synthetic-template,0
+smishing,1,You have a pre-approved loan of Rs 250. Pay a processing fee of Rs 20 to get it today. This is an official message.,loan,reassure,loan|reassure,en,synthetic-template,0
+smishing,1,Kindly note: Your gas connection will be blocked tonight. Pay the pending Rs 15000 now to keep it active. Thank you for your cooperation.,gas_booking,polite,gas_booking|polite,en,synthetic-template,0
+ham,0,Reminder: the term fee of Rs 15000 is due on 9 Mar. Pay at the accounts office. This is an official message. Open: http://pay-link.test/hjsfn,college_fee,reassure,college_fee|reassure,en,synthetic-template,0
+smishing,1,"Good news, your card limit is increased by Rs 7500. Share the OTP you receive to activate it.",card_limit,plain,card_limit|plain,en,synthetic-template,0
+smishing,1,Your international parcel is held at customs. Pay duty of Rs 99 to release it. Details: http://track-hub.test/f75ge,customs,plain,customs|plain,en,synthetic-template,0
+smishing,1,Hi there! Rs 1200 was credited to your account by mistake. Please send it back to this number now. Have a nice day.,upi_mistake,friendly,upi_mistake|friendly,en,synthetic-template,0
+ham,0,Aapki policy ka premium Rs 250 15 Jan ko due hai. App ya branch mein bhar sakte hain. 🙂,h_policy,hi-Latn_emoji,h_policy|emoji,hi-Latn,synthetic-template,0
+ham,0,Zaruri: Aapke account mein Rs 1200 jama ho gaye hain. Balance app mein dekh sakte hain.,h_mistake,hi-Latn_urgent,h_mistake|urgent,hi-Latn,synthetic-template,0
+smishing,1,"Dear customer, fee defaulter notice: pay Rs 1200 now to avoid being barred from classes. Thank you. www.care-now.test/n77cc",college_fee,formal,college_fee|formal,en,synthetic-template,0
+ham,0,Aapka interview 22 Dec ko hai. Resume aur ID saath layein. 🙂,h_job,hi-Latn_emoji,h_job|emoji,hi-Latn,synthetic-template,0
+smishing,1,"Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 4999 a day from home. Link: http://pay-hub.test/7wxud",wrong_number,plain,wrong_number|plain,en,synthetic-template,0
+smishing,1,Your order refund of Rs 480 is pending. Send your card number and CVV to receive it. This message is genuine.,refund,reassure,refund|reassure,en,synthetic-template,0
+ham,0,Kindly note: Your hall ticket is in the student portal. Carry a photo ID on exam day. Thank you for your cooperation.,exam,polite,exam|polite,en,synthetic-template,0
+ham,0,your interview is scheduled for 9 mar at 11 am. please bring your resume and id proof. pls Link: online-center.test/7w4e3,job,casual,job|casual,en,synthetic-template,0
+smishing,1,"Dear customer, update your bank app now to keep your services active. Download it from this message. Thank you.",app_update,formal,app_update|formal,en,synthetic-template,0
+ham,0,URGENT: A new version of the app is available in the store. Update to get the latest features. Do it today.,app_update,urgent,app_update|urgent,en,synthetic-template,0
+ham,0,URGENT: Your loan EMI of Rs 1200 is due on 3 Feb. Keep the balance in your account for the auto-debit. Do it today.,loan,urgent,loan|urgent,en,synthetic-template,0
+ham,0,Your streaming subscription renews on 3 Feb for Rs 2300. You can cancel anytime in the app settings. This message is genuine.,ott_renewal,reassure,ott_renewal|reassure,en,synthetic-template,0
+smishing,1,Your exam registration is cancelled. Re-register by paying Rs 20 before midnight. pay-line.test/cjxh3,exam,plain,exam|plain,en,synthetic-template,0
+ham,0,Hi there! Your water bill of Rs 250 is ready. Last date is 3 Feb. Pay online or at the municipal counter. Have a nice day.,water_bill,friendly,water_bill|friendly,en,synthetic-template,0
+ham,0,Your parcel was delivered today. Please rate your delivery in the app. We never ask for your password.,customs,reassure,customs|reassure,en,synthetic-template,0
+ham,0,"Dear customer, hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. Thank you. Link: http://help-zone.test/wz4ex",wrong_number,formal,wrong_number|formal,en,synthetic-template,0
+smishing,1,Scholarship ke paise bhejne ke liye aapka bank PIN chahiye. 🙂 Link: http://status-link.test/t9tty,h_scholar,hi-Latn_emoji,h_scholar|emoji,hi-Latn,synthetic-template,0
+ham,0,Zaruri: Aapka parcel deliver ho gaya hai. App mein rating zaroor dein. Link: track-link.test/2ec6q,h_parcel,hi-Latn_urgent,h_parcel|urgent,hi-Latn,synthetic-template,0
+ham,0,Hi there! Your hall ticket is in the student portal. Carry a photo ID on exam day. Have a nice day.,exam,friendly,exam|friendly,en,synthetic-template,0
+ham,0,Your loan EMI of Rs 4999 is due on 3 Feb. Keep the balance in your account for the auto-debit. 🙂 http://view-link.test/ybfja,loan,emoji,loan|emoji,en,synthetic-template,0
+ham,0,Kindly note: Your PF claim of Rs 4999 has been settled to your registered bank account on 3 Feb. Thank you for your cooperation.,pf_claim,polite,pf_claim|polite,en,synthetic-template,0
+ham,0,"Rs 1200 was debited from your account for your recent purchase. If this was not you, call the number on your card. 🙂 Open: http://help-link.test/wd678",debit_alert,emoji,debit_alert|emoji,en,synthetic-template,0
+smishing,1,your streaming subscription failed to renew. update your card details now or the account will be closed. :) Link: www.status-hub.test/8rxby,ott_renewal,casual,ott_renewal|casual,en,synthetic-template,0
+ham,0,Hey! Your verification code is 577306. Do not share it with anyone. Have a nice day. Details: www.help-now.test/kwdq3,otp_mistake,friendly,otp_mistake|friendly,en,synthetic-template,0
+smishing,1,Rs 4999 was credited to your account by mistake. Please send it back to this number now.,upi_mistake,plain,upi_mistake|plain,en,synthetic-template,0
+ham,0,Aapka OTP 763970 hai. Kisi ke saath share na karein. 🙏 Details: view-desk.test/dfmgx,h_otp,hi-Latn_emoji,h_otp|emoji,hi-Latn,synthetic-template,0
+smishing,1,"Dear customer, your policy has lapsed. Pay Rs 480 now to restore your cover. Thank you. Link: http://portal-hub.test/s4urm",insurance,formal,insurance|formal,en,synthetic-template,0
+smishing,1,You are selected for a survey reward of Rs 2300. Complete the form with your bank details. This is an official message. Details: www.status-now.test/p3xet,survey,reassure,survey|reassure,en,synthetic-template,0
+smishing,1,Kindly note: Your exam registration is cancelled. Re-register by paying Rs 500 before midnight. Thank you for your cooperation.,exam,polite,exam|polite,en,synthetic-template,0
+ham,0,"Dear customer, your loan EMI of Rs 250 is due on 28 Jan. Keep the balance in your account for the auto-debit. Thank you. Link: help-link.test/w3c5c",loan,formal,loan|formal,en,synthetic-template,0
+ham,0,Your hall ticket is in the student portal. Carry a photo ID on exam day. This message is genuine. Details: www.track-zone.test/snry2,exam,reassure,exam|reassure,en,synthetic-template,0
+ham,0,"Kripya dhyan dein: Aapka gas cylinder booking confirm ho gaya hai, 2 din mein delivery hogi. Dhanyavaad. Open: care-point.test/dekpj",h_gas,hi-Latn_polite,h_gas|polite,hi-Latn,synthetic-template,0
+smishing,1,Your international parcel is held at customs. Pay duty of Rs 150 to release it. We never ask for your password.,customs,reassure,customs|reassure,en,synthetic-template,0
+ham,0,Thanks for completing our feedback survey. Your response has been recorded. This is an official message. Details: www.status-now.test/p3xet,survey,reassure,survey|reassure,en,synthetic-template,0
+smishing,1,"Dear customer, you are selected for a survey reward of Rs 4999. Complete the form with your bank details. Thank you. http://view-now.test/25xd5",survey,formal,survey|formal,en,synthetic-template,0
+ham,0,your hall ticket is in the student portal. carry a photo id on exam day. :),exam,casual,exam|casual,en,synthetic-template,0
+ham,0,"Dear customer, thanks for completing our feedback survey. Your response has been recorded. Thank you. http://view-now.test/25xd5",survey,formal,survey|formal,en,synthetic-template,0
+smishing,1,"Hi there! Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 480 a day from home. Thanks!",wrong_number,friendly,wrong_number|friendly,en,synthetic-template,0
+ham,0,Your streaming subscription renews on 15 Jan for Rs 1200. You can cancel anytime in the app settings.,ott_renewal,plain,ott_renewal|plain,en,synthetic-template,0
+smishing,1,Hey! Your policy has lapsed. Pay Rs 7500 now to restore your cover. :) Link: http://help-line.test/n4ga5,insurance,friendly,insurance|friendly,en,synthetic-template,0
+smishing,1,"Dear customer, your gas connection will be blocked tonight. Pay the pending Rs 2300 now to keep it active. Thank you.",gas_booking,formal,gas_booking|formal,en,synthetic-template,0
+smishing,1,Your order refund of Rs 250 is pending. Send your card number and CVV to receive it. Link: www.care-now.test/mzrwh,refund,plain,refund|plain,en,synthetic-template,0
+ham,0,Reminder: the term fee of Rs 1200 is due on 9 Mar. Pay at the accounts office. Details: update-hub.test/xktrr,college_fee,plain,college_fee|plain,en,synthetic-template,0
+ham,0,Your loan EMI of Rs 7500 is due on 15 Jan. Keep the balance in your account for the auto-debit. Link: www.portal-link.test/45x8p,loan,plain,loan|plain,en,synthetic-template,0
+smishing,1,Kindly note: Fee defaulter notice: pay Rs 4999 now to avoid being barred from classes. Thank you for your cooperation.,college_fee,polite,college_fee|polite,en,synthetic-template,0
+smishing,1,rs 4999 was credited to your account by mistake. please send it back to this number now. pls Link: http://update-line.test/f3dtw,upi_mistake,casual,upi_mistake|casual,en,synthetic-template,0
+ham,0,"Dear customer, rs 2300 was debited from your account for your recent purchase. If this was not you, call the number on your card. Thank you.",debit_alert,formal,debit_alert|formal,en,synthetic-template,0
+smishing,1,A debit of Rs 2300 was attempted on your account. Reply with your PIN to block it. We never ask for your password.,debit_alert,reassure,debit_alert|reassure,en,synthetic-template,0
+ham,0,Aapka challan Rs 2300 ka hai. Parivahan portal ya traffic office mein bhar sakte hain. 🙂 Open: track-hub.test/6eqd7,h_challan,hi-Latn_emoji,h_challan|emoji,hi-Latn,synthetic-template,0
+smishing,1,"Dear customer, hi, sorry wrong number. You seem nice. I can show you how to earn Rs 1200 a day from home. Thank you. Link: http://help-zone.test/wz4ex",wrong_number,formal,wrong_number|formal,en,synthetic-template,0
+smishing,1,Your PF withdrawal of Rs 480 is on hold. Confirm your bank details to release it. We never ask for your password.,pf_claim,reassure,pf_claim|reassure,en,synthetic-template,0
+smishing,1,A debit of Rs 250 was attempted on your account. Reply with your PIN to block it. Open: update-center.test/s6ehx,debit_alert,plain,debit_alert|plain,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapki insurance policy lapse ho gayi hai, abhi Rs 1200 pay karke chalu karwayein. Dhanyavaad. Details: www.portal-point.test/ku8a7",h_policy,hi-Latn_polite,h_policy|polite,hi-Latn,synthetic-template,0
+smishing,1,URGENT: Your PF withdrawal of Rs 4999 is on hold. Confirm your bank details to release it. Do it today. care-line.test/y72kw,pf_claim,urgent,pf_claim|urgent,en,synthetic-template,0
+smishing,1,Kindly note: Your international parcel is held at customs. Pay duty of Rs 299 to release it. Thank you for your cooperation.,customs,polite,customs|polite,en,synthetic-template,0
+ham,0,URGENT: Your card limit review is complete. Any change will show in your next statement. No action is needed. Do it today. Details: www.help-point.test/9g6ag,card_limit,urgent,card_limit|urgent,en,synthetic-template,0
+ham,0,Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt.,gas_booking,plain,gas_booking|plain,en,synthetic-template,0
+ham,0,Your card limit review is complete. Any change will show in your next statement. No action is needed. This message is genuine.,card_limit,reassure,card_limit|reassure,en,synthetic-template,0
+smishing,1,Hey! Your order refund of Rs 250 is pending. Send your card number and CVV to receive it. :),refund,friendly,refund|friendly,en,synthetic-template,0
+smishing,1,Update your bank app now to keep your services active. Download it from this message.,app_update,plain,app_update|plain,en,synthetic-template,0
+smishing,1,fee defaulter notice: pay rs 15000 now to avoid being barred from classes. lol status-now.test/kemk5,college_fee,casual,college_fee|casual,en,synthetic-template,0
+ham,0,Kindly note: A traffic e-challan of Rs 2300 was issued to your vehicle on 28 Jan. You can view or contest it at the traffic office. Thank you for your cooperation.,traffic_fine,polite,traffic_fine|polite,en,synthetic-template,0
+ham,0,URGENT: Your interview is scheduled for 15 Jan at 11 am. Please bring your resume and ID proof. Do it today. Open: www.care-point.test/ne94f,job,urgent,job|urgent,en,synthetic-template,0
+ham,0,Kindly note: Your water bill of Rs 480 is ready. Last date is 15 Jan. Pay online or at the municipal counter. Thank you for your cooperation.,water_bill,polite,water_bill|polite,en,synthetic-template,0
+smishing,1,"hi, sorry wrong number. you seem nice. i can show you how to earn rs 2300 a day from home. pls",wrong_number,casual,wrong_number|casual,en,synthetic-template,0
+ham,0,"URGENT: Rs 480 was debited from your account for your recent purchase. If this was not you, call the number on your card. Do it today. Details: pay-desk.test/tphb3",debit_alert,urgent,debit_alert|urgent,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapki policy ka premium Rs 1200 28 Jan ko due hai. App ya branch mein bhar sakte hain. Dhanyavaad. Details: www.portal-point.test/ku8a7,h_policy,hi-Latn_polite,h_policy|polite,hi-Latn,synthetic-template,0
+ham,0,A traffic e-challan of Rs 2300 was issued to your vehicle on 22 Dec. You can view or contest it at the traffic office. This message is genuine.,traffic_fine,reassure,traffic_fine|reassure,en,synthetic-template,0
+smishing,1,"Aapke account mein Rs 2300 galti se aa gaye hain, abhi wapas bhejiye. secure-point.test/gbzue",h_mistake,hi-Latn_plain,h_mistake|plain,hi-Latn,synthetic-template,0
+ham,0,Hey! A new version of the app is available in the store. Update to get the latest features. Have a nice day.,app_update,friendly,app_update|friendly,en,synthetic-template,0
+smishing,1,"Aapka OTP galti se mere number par aa gaya hai, please bhej do. Details: status-now.test/dd6th",h_otp,hi-Latn_plain,h_otp|plain,hi-Latn,synthetic-template,0
+ham,0,URGENT: Reminder: the term fee of Rs 1200 is due on 22 Dec. Pay at the accounts office. Do it today.,college_fee,urgent,college_fee|urgent,en,synthetic-template,0
+smishing,1,your exam registration is cancelled. re-register by paying rs 49 before midnight. :),exam,casual,exam|casual,en,synthetic-template,0
+smishing,1,URGENT: You are selected for a survey reward of Rs 7500. Complete the form with your bank details. Do it today.,survey,urgent,survey|urgent,en,synthetic-template,0
+smishing,1,Your PF withdrawal of Rs 15000 is on hold. Confirm your bank details to release it.,pf_claim,plain,pf_claim|plain,en,synthetic-template,0
+ham,0,Aapka challan Rs 7500 ka hai. Parivahan portal ya traffic office mein bhar sakte hain.,h_challan,hi-Latn_plain,h_challan|plain,hi-Latn,synthetic-template,0
+smishing,1,"Kindly note: Hi, sorry wrong number. You seem nice. I can show you how to earn Rs 480 a day from home. Thank you for your cooperation.",wrong_number,polite,wrong_number|polite,en,synthetic-template,0
+smishing,1,Your streaming subscription failed to renew. Update your card details now or the account will be closed.,ott_renewal,plain,ott_renewal|plain,en,synthetic-template,0
+smishing,1,Kindly note: You have a pre-approved loan of Rs 7500. Pay a processing fee of Rs 500 to get it today. Thank you for your cooperation.,loan,polite,loan|polite,en,synthetic-template,0
+ham,0,"Dear customer, your water bill of Rs 1200 is ready. Last date is 15 Jan. Pay online or at the municipal counter. Thank you.",water_bill,formal,water_bill|formal,en,synthetic-template,0
+ham,0,Kindly note: Thanks for completing our feedback survey. Your response has been recorded. Thank you for your cooperation. secure-point.test/ghvxg,survey,polite,survey|polite,en,synthetic-template,0
+ham,0,Reminder: the term fee of Rs 1200 is due on 22 Dec. Pay at the accounts office. 🙏 Link: http://view-now.test/wjb7d,college_fee,emoji,college_fee|emoji,en,synthetic-template,0
+ham,0,"hi, this is raj. is this still the number for the flat on rent? please call me when free. pls",wrong_number,casual,wrong_number|casual,en,synthetic-template,0
+ham,0,Kindly note: Your refund of Rs 2300 for the cancelled order is initiated and will reach your account in 3 to 5 days. Thank you for your cooperation.,refund,polite,refund|polite,en,synthetic-template,0
+smishing,1,your vehicle has an unpaid traffic fine of rs 4999. pay now to avoid court action. lol,traffic_fine,casual,traffic_fine|casual,en,synthetic-template,0
+ham,0,Your streaming subscription renews on 28 Jan for Rs 480. You can cancel anytime in the app settings. 🙂 www.track-desk.test/4fjet,ott_renewal,emoji,ott_renewal|emoji,en,synthetic-template,0
+smishing,1,"Dear customer, a debit of Rs 2300 was attempted on your account. Reply with your PIN to block it. Thank you.",debit_alert,formal,debit_alert|formal,en,synthetic-template,0
+ham,0,Hey! Your parcel was delivered today. Please rate your delivery in the app. :) Open: portal-line.test/yaewb,customs,friendly,customs|friendly,en,synthetic-template,0
+ham,0,A new version of the app is available in the store. Update to get the latest features.,app_update,plain,app_update|plain,en,synthetic-template,0
+ham,0,"Dear customer, your verification code is 993852. Do not share it with anyone. Thank you. Link: http://view-zone.test/revpz",otp_mistake,formal,otp_mistake|formal,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapka OTP 440661 hai. Kisi ke saath share na karein. Dhanyavaad. Link: http://pay-line.test/p4z5u,h_otp,hi-Latn_polite,h_otp|polite,hi-Latn,synthetic-template,0
+ham,0,Aapka OTP 882844 hai. Kisi ke saath share na karein. Details: status-now.test/dd6th,h_otp,hi-Latn_plain,h_otp|plain,hi-Latn,synthetic-template,0
+ham,0,"Dear customer, your card limit review is complete. Any change will show in your next statement. No action is needed. Thank you. Open: http://track-line.test/r9va7",card_limit,formal,card_limit|formal,en,synthetic-template,0
+smishing,1,Your vehicle has an unpaid traffic fine of Rs 250. Pay now to avoid court action. 🙏,traffic_fine,emoji,traffic_fine|emoji,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapke account mein Rs 250 jama ho gaye hain. Balance app mein dekh sakte hain. Dhanyavaad. http://status-hub.test/9b6xg,h_mistake,hi-Latn_polite,h_mistake|polite,hi-Latn,synthetic-template,0
+smishing,1,"Zaruri: Aapki insurance policy lapse ho gayi hai, abhi Rs 4999 pay karke chalu karwayein. Open: http://track-line.test/u6kdz",h_policy,hi-Latn_urgent,h_policy|urgent,hi-Latn,synthetic-template,0
+ham,0,Your verification code is 586451. Do not share it with anyone. Open: help-zone.test/eekkj,otp_mistake,plain,otp_mistake|plain,en,synthetic-template,0
+smishing,1,"Aapki insurance policy lapse ho gayi hai, abhi Rs 1200 pay karke chalu karwayein. Open: www.status-point.test/hu9by",h_policy,hi-Latn_plain,h_policy|plain,hi-Latn,synthetic-template,0
+smishing,1,Your gas connection will be blocked tonight. Pay the pending Rs 1200 now to keep it active. We never ask for your password. Link: view-zone.test/kzauq,gas_booking,reassure,gas_booking|reassure,en,synthetic-template,0
+smishing,1,Your gas connection will be blocked tonight. Pay the pending Rs 4999 now to keep it active.,gas_booking,plain,gas_booking|plain,en,synthetic-template,0
+ham,0,Aapke account mein Rs 2300 jama ho gaye hain. Balance app mein dekh sakte hain. secure-point.test/gbzue,h_mistake,hi-Latn_plain,h_mistake|plain,hi-Latn,synthetic-template,0
+ham,0,URGENT: Your hall ticket is in the student portal. Carry a photo ID on exam day. Do it today. Details: www.pay-point.test/8nqba,exam,urgent,exam|urgent,en,synthetic-template,0
+ham,0,Kindly note: Your gas cylinder booking is confirmed and will be delivered within 2 days. Pay only the amount on your receipt. Thank you for your cooperation.,gas_booking,polite,gas_booking|polite,en,synthetic-template,0
+ham,0,A new version of the app is available in the store. Update to get the latest features. This is an official message. Details: www.update-zone.test/mwysj,app_update,reassure,app_update|reassure,en,synthetic-template,0
+smishing,1,"URGENT: Hi, I sent my code to your number by mistake. Please send it back to me. Do it today. Open: http://status-hub.test/hgz8g",otp_mistake,urgent,otp_mistake|urgent,en,synthetic-template,0
+smishing,1,Your policy has lapsed. Pay Rs 7500 now to restore your cover. 🙏,insurance,emoji,insurance|emoji,en,synthetic-template,0
+ham,0,Kripya dhyan dein: Aapka challan Rs 7500 ka hai. Parivahan portal ya traffic office mein bhar sakte hain. Dhanyavaad.,h_challan,hi-Latn_polite,h_challan|polite,hi-Latn,synthetic-template,0
+smishing,1,Hey! Update your bank app now to keep your services active. Download it from this message. Have a nice day.,app_update,friendly,app_update|friendly,en,synthetic-template,0
+smishing,1,"Aapki insurance policy lapse ho gayi hai, abhi Rs 250 pay karke chalu karwayein. 🙂",h_policy,hi-Latn_emoji,h_policy|emoji,hi-Latn,synthetic-template,0
+smishing,1,URGENT: Your exam registration is cancelled. Re-register by paying Rs 99 before midnight. Do it today. Details: www.pay-point.test/8nqba,exam,urgent,exam|urgent,en,synthetic-template,0
+ham,0,A traffic e-challan of Rs 250 was issued to your vehicle on 22 Dec. You can view or contest it at the traffic office. 🙏,traffic_fine,emoji,traffic_fine|emoji,en,synthetic-template,0
+ham,0,a traffic e-challan of rs 4999 was issued to your vehicle on 28 jan. you can view or contest it at the traffic office. lol,traffic_fine,casual,traffic_fine|casual,en,synthetic-template,0
+smishing,1,Scholarship ke paise bhejne ke liye aapka bank PIN chahiye. Link: www.online-point.test/5jwd5,h_scholar,hi-Latn_plain,h_scholar|plain,hi-Latn,synthetic-template,0
+ham,0,You received Rs 4999 from a friend by UPI on 15 Jan. Your balance is updated.,upi_mistake,plain,upi_mistake|plain,en,synthetic-template,0
+ham,0,Your refund of Rs 250 for the cancelled order is initiated and will reach your account in 3 to 5 days. Link: www.care-now.test/mzrwh,refund,plain,refund|plain,en,synthetic-template,0
+smishing,1,"Dear customer, your vehicle has an unpaid traffic fine of Rs 4999. Pay now to avoid court action. Thank you.",traffic_fine,formal,traffic_fine|formal,en,synthetic-template,0
+ham,0,"Hi there! Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. Thanks!",wrong_number,friendly,wrong_number|friendly,en,synthetic-template,0
+ham,0,"Dear customer, your refund of Rs 1200 for the cancelled order is initiated and will reach your account in 3 to 5 days. Thank you. http://help-line.test/j8wjz",refund,formal,refund|formal,en,synthetic-template,0
+ham,0,A traffic e-challan of Rs 250 was issued to your vehicle on 9 Mar. You can view or contest it at the traffic office. Details: pay-hub.test/nbsbq,traffic_fine,plain,traffic_fine|plain,en,synthetic-template,0
+ham,0,"Kripya dhyan dein: Scholarship ki list lag gayi hai, college notice board par naam dekhein. Dhanyavaad. Details: www.portal-link.test/qnh4m",h_scholar,hi-Latn_polite,h_scholar|polite,hi-Latn,synthetic-template,0
+smishing,1,URGENT: Rs 7500 was credited to your account by mistake. Please send it back to this number now. Do it today.,upi_mistake,urgent,upi_mistake|urgent,en,synthetic-template,0
+ham,0,Hey! Your streaming subscription renews on 22 Dec for Rs 15000. You can cancel anytime in the app settings. Have a nice day.,ott_renewal,friendly,ott_renewal|friendly,en,synthetic-template,0
+ham,0,"Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. We never ask for your password. Open: www.track-point.test/me73f",wrong_number,reassure,wrong_number|reassure,en,synthetic-template,0
+smishing,1,Kindly note: You are selected for a survey reward of Rs 2300. Complete the form with your bank details. Thank you for your cooperation. secure-point.test/ghvxg,survey,polite,survey|polite,en,synthetic-template,0
+smishing,1,"good news, your card limit is increased by rs 7500. share the otp you receive to activate it. pls Link: www.help-point.test/9avrx",card_limit,casual,card_limit|casual,en,synthetic-template,0
+ham,0,"Kindly note: Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. Thank you for your cooperation.",wrong_number,polite,wrong_number|polite,en,synthetic-template,0
+smishing,1,Your streaming subscription failed to renew. Update your card details now or the account will be closed. 🙂 www.track-desk.test/4fjet,ott_renewal,emoji,ott_renewal|emoji,en,synthetic-template,0
+ham,0,Your hall ticket is in the student portal. Carry a photo ID on exam day. pay-line.test/cjxh3,exam,plain,exam|plain,en,synthetic-template,0
+ham,0,URGENT: You received Rs 7500 from a friend by UPI on 22 Dec. Your balance is updated. Do it today.,upi_mistake,urgent,upi_mistake|urgent,en,synthetic-template,0
+ham,0,"Aapka gas cylinder booking confirm ho gaya hai, 2 din mein delivery hogi. 🙂",h_gas,hi-Latn_emoji,h_gas|emoji,hi-Latn,synthetic-template,0
+smishing,1,URGENT: Update your bank app now to keep your services active. Download it from this message. Do it today.,app_update,urgent,app_update|urgent,en,synthetic-template,0
+smishing,1,Fee defaulter notice: pay Rs 1200 now to avoid being barred from classes. Details: update-hub.test/xktrr,college_fee,plain,college_fee|plain,en,synthetic-template,0
+ham,0,Kindly note: A new version of the app is available in the store. Update to get the latest features. Thank you for your cooperation.,app_update,polite,app_update|polite,en,synthetic-template,0
+smishing,1,Kindly note: Your water bill is overdue. The connection will be cut tonight unless you pay Rs 480. Thank you for your cooperation.,water_bill,polite,water_bill|polite,en,synthetic-template,0
+smishing,1,Zaruri: Scholarship ke paise bhejne ke liye aapka bank PIN chahiye.,h_scholar,hi-Latn_urgent,h_scholar|urgent,hi-Latn,synthetic-template,0
+smishing,1,Hi there! You have a pre-approved loan of Rs 1200. Pay a processing fee of Rs 150 to get it today. Have a nice day. Details: www.care-zone.test/9jf7w,loan,friendly,loan|friendly,en,synthetic-template,0
+smishing,1,"Aapke gas subsidy ka paisa atka hua hai, bank details bhejiye. 🙂",h_gas,hi-Latn_emoji,h_gas|emoji,hi-Latn,synthetic-template,0
+smishing,1,Kindly note: Update your bank app now to keep your services active. Download it from this message. Thank you for your cooperation.,app_update,polite,app_update|polite,en,synthetic-template,0
+smishing,1,"Aapke gas subsidy ka paisa atka hua hai, bank details bhejiye. Link: online-link.test/w3bdd",h_gas,hi-Latn_plain,h_gas|plain,hi-Latn,synthetic-template,0
+smishing,1,Your water bill is overdue. The connection will be cut tonight unless you pay Rs 7500. This is an official message. secure-hub.test/7mf82,water_bill,reassure,water_bill|reassure,en,synthetic-template,0
+smishing,1,"URGENT: Good news, your card limit is increased by Rs 15000. Share the OTP you receive to activate it. Do it today. Details: www.help-point.test/9g6ag",card_limit,urgent,card_limit|urgent,en,synthetic-template,0
+ham,0,Your loan EMI of Rs 250 is due on 22 Dec. Keep the balance in your account for the auto-debit. This is an official message.,loan,reassure,loan|reassure,en,synthetic-template,0
+smishing,1,Update your bank app now to keep your services active. Download it from this message. This is an official message. Details: www.update-zone.test/mwysj,app_update,reassure,app_update|reassure,en,synthetic-template,0
+ham,0,Hey! Your refund of Rs 250 for the cancelled order is initiated and will reach your account in 3 to 5 days. :),refund,friendly,refund|friendly,en,synthetic-template,0
+smishing,1,your pf withdrawal of rs 7500 is on hold. confirm your bank details to release it. lol,pf_claim,casual,pf_claim|casual,en,synthetic-template,0
+ham,0,Your interview is scheduled for 22 Dec at 11 am. Please bring your resume and ID proof.,job,plain,job|plain,en,synthetic-template,0
+smishing,1,URGENT: Your order refund of Rs 7500 is pending. Send your card number and CVV to receive it. Do it today.,refund,urgent,refund|urgent,en,synthetic-template,0
+ham,0,Thanks for completing our feedback survey. Your response has been recorded. 🙏 Link: http://pay-link.test/pa23w,survey,emoji,survey|emoji,en,synthetic-template,0
+ham,0,Kindly note: Your loan EMI of Rs 7500 is due on 3 Feb. Keep the balance in your account for the auto-debit. Thank you for your cooperation.,loan,polite,loan|polite,en,synthetic-template,0
+ham,0,Your PF claim of Rs 2300 has been settled to your registered bank account on 3 Feb. 🙂,pf_claim,emoji,pf_claim|emoji,en,synthetic-template,0
+ham,0,your verification code is 786282. do not share it with anyone. :),otp_mistake,casual,otp_mistake|casual,en,synthetic-template,0
+ham,0,Hi there! Thanks for completing our feedback survey. Your response has been recorded. :) Details: portal-zone.test/e6ump,survey,friendly,survey|friendly,en,synthetic-template,0
+smishing,1,"Aapka challan pending hai, aaj hi pay karein warna court notice aayega. 🙂 Open: track-hub.test/6eqd7",h_challan,hi-Latn_emoji,h_challan|emoji,hi-Latn,synthetic-template,0
+ham,0,Aapki policy ka premium Rs 1200 9 Mar ko due hai. App ya branch mein bhar sakte hain. Open: www.status-point.test/hu9by,h_policy,hi-Latn_plain,h_policy|plain,hi-Latn,synthetic-template,0
+ham,0,"rs 2300 was debited from your account for your recent purchase. if this was not you, call the number on your card. :)",debit_alert,casual,debit_alert|casual,en,synthetic-template,0
+smishing,1,Kripya dhyan dein: Scholarship ke paise bhejne ke liye aapka bank PIN chahiye. Dhanyavaad. Details: www.portal-link.test/qnh4m,h_scholar,hi-Latn_polite,h_scholar|polite,hi-Latn,synthetic-template,0
+ham,0,Your parcel was delivered today. Please rate your delivery in the app. 😊 Open: pay-zone.test/ujqtj,customs,emoji,customs|emoji,en,synthetic-template,0
+ham,0,You received Rs 250 from a friend by UPI on 28 Jan. Your balance is updated. This is an official message.,upi_mistake,reassure,upi_mistake|reassure,en,synthetic-template,0
+smishing,1,Hi there! Your exam registration is cancelled. Re-register by paying Rs 20 before midnight. Have a nice day.,exam,friendly,exam|friendly,en,synthetic-template,0
+smishing,1,"Dear customer, you have a pre-approved loan of Rs 250. Pay a processing fee of Rs 99 to get it today. Thank you. Link: help-link.test/w3c5c",loan,formal,loan|formal,en,synthetic-template,0
+ham,0,"Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. 🙏 Link: help-now.test/ujhes",wrong_number,emoji,wrong_number|emoji,en,synthetic-template,0
+ham,0,"URGENT: Hi, this is Raj. Is this still the number for the flat on rent? Please call me when free. Do it today. www.status-center.test/xn75b",wrong_number,urgent,wrong_number|urgent,en,synthetic-template,0
+smishing,1,"Aapka OTP galti se mere number par aa gaya hai, please bhej do. 🙏 Details: view-desk.test/dfmgx",h_otp,hi-Latn_emoji,h_otp|emoji,hi-Latn,synthetic-template,0
+ham,0,"Dear customer, you received Rs 1200 from a friend by UPI on 9 Mar. Your balance is updated. Thank you. Details: http://portal-zone.test/4vhmw",upi_mistake,formal,upi_mistake|formal,en,synthetic-template,0
+smishing,1,update your bank app now to keep your services active. download it from this message. :) http://help-center.test/62qxn,app_update,casual,app_update|casual,en,synthetic-template,0
+ham,0,Hi there! Your interview is scheduled for 22 Dec at 11 am. Please bring your resume and ID proof. Thanks!,job,friendly,job|friendly,en,synthetic-template,0
+ham,0,you received rs 4999 from a friend by upi on 28 jan. your balance is updated. pls Link: http://update-line.test/f3dtw,upi_mistake,casual,upi_mistake|casual,en,synthetic-template,0
+smishing,1,"Dear customer, good news, your card limit is increased by Rs 15000. Share the OTP you receive to activate it. Thank you. Open: http://track-line.test/r9va7",card_limit,formal,card_limit|formal,en,synthetic-template,0
+ham,0,Kindly note: Reminder: the term fee of Rs 4999 is due on 22 Dec. Pay at the accounts office. Thank you for your cooperation.,college_fee,polite,college_fee|polite,en,synthetic-template,0
+smishing,1,"Hey! Hi, I sent my code to your number by mistake. Please send it back to me. Have a nice day. Details: www.help-now.test/kwdq3",otp_mistake,friendly,otp_mistake|friendly,en,synthetic-template,0
+smishing,1,"Dear customer, your PF withdrawal of Rs 4999 is on hold. Confirm your bank details to release it. Thank you. Open: status-center.test/f9qdv",pf_claim,formal,pf_claim|formal,en,synthetic-template,0
+smishing,1,"Kripya dhyan dein: Aapka parcel customs mein ruka hai, Rs 500 bhar kar chhudwa lein. Dhanyavaad.",h_parcel,hi-Latn_polite,h_parcel|polite,hi-Latn,synthetic-template,0
+ham,0,Hi there! A traffic e-challan of Rs 250 was issued to your vehicle on 3 Feb. You can view or contest it at the traffic office. :),traffic_fine,friendly,traffic_fine|friendly,en,synthetic-template,0
+ham,0,"Rs 2300 was debited from your account for your recent purchase. If this was not you, call the number on your card. We never ask for your password.",debit_alert,reassure,debit_alert|reassure,en,synthetic-template,0
+ham,0,URGENT: Thanks for completing our feedback survey. Your response has been recorded. Do it today.,survey,urgent,survey|urgent,en,synthetic-template,0

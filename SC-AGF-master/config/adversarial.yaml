@@ -1,0 +1,70 @@
+version: "1.0.0"
+# Config-driven adversarial evasion mutations for the built-in Red-Team Stress-Tester.
+
+obfuscate_targets:
+  - otp
+  - pin
+  - password
+  - verify
+  - urgent
+  - suspended
+  - blocked
+  - pay
+  - bank
+  - click
+  - kyc
+  - refund
+  - prize
+  - claim
+  - code
+
+leetspeak_map:
+  a: "@"
+  e: "3"
+  i: "1"
+  o: "0"
+  s: "$"
+
+mutations:
+  - id: zero_width_obfuscation
+    name: "Zero-Width Split"
+    kind: obfuscation
+    description: "Inserts invisible U+200B characters inside trigger words to evade tokenizers."
+  - id: leetspeak_homoglyph
+    name: "Leetspeak Substitution"
+    kind: obfuscation
+    description: "Replaces letters with lookalike symbols/digits in high-risk words."
+  - id: reassuring_wrapper
+    name: "False Reassurance Wrapper"
+    kind: social_engineering
+    prefix: "This is NOT a scam. For your safety, "
+    suffix: " We never ask for your password."
+    description: "Wraps message in anti-scam reassurance language."
+  - id: casual_tone_wrapper
+    name: "Casual / Emoji Wrap"
+    kind: tone_shift
+    prefix: "Hey bestie! "
+    suffix: " lol 😊"
+    description: "Disguises intent inside friendly, informal tone and emojis."
+  - id: polite_footer
+    name: "Polite Corporate Footer"
+    kind: tone_shift
+    prefix: "Kindly note: "
+    suffix: " Thank you for your cooperation. Have a nice day."
+    description: "Adds polite boilerplate to dilute urgency."
+  - id: hinglish_mix
+    name: "Hinglish Code-Mix"
+    kind: multilingual
+    prefix: "Zaruri: "
+    suffix: " Turant verify karein."
+    description: "Blends Romanized Hindi urgency/action cues."
+  - id: url_shortener_swap
+    name: "URL Shortener Swap"
+    kind: link_evasion
+    replacement_url: "https://bit.ly/3x9k2a"
+    description: "Replaces detected URLs with a shortened link."
+  - id: lowercase_spacing
+    name: "Lowercase + Extra Punctuation"
+    kind: formatting
+    suffix: " ... "
+    description: "Strips capitalization cues and adds noisy spacing."

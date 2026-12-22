@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+data/secret.key
+data/app.db
+data/app.db-shm
+data/app.db-wal
+models/*.pt
+models/*.safetensors
+structure.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+*.egg-info/

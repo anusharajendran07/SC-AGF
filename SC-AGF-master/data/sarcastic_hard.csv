@@ -1,0 +1,21 @@
+ID,TEXT,LABEL,IS_SMISHING,EDGE_TYPE,SARCASM,SOURCE,VERIFIED
+S001,"Oh brilliant, my account is 'suspended' again because I dared to spend my own money. Verified it at the branch, love the queue.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S002,"Wow, another OTP I didn't ask for. Clearly my bank misses me.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S003,"Great, KYC expired again. I'll just carry my Aadhaar around like a pet now.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S004,"Sure, my card is blocked for 'security'. Very secure, I can't even buy lunch.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S005,"Amazing, the courier says urgent action required. The action is me waiting at home all day, again.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S006,"Fantastic, final notice on the electricity bill. Paid it last week, but do keep shouting.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S007,"Oh lovely, a login alert from a new device. That new device is my own phone, well spotted.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S008,"Yeah, verify your password immediately, says the office portal, for the fourth time this week. Thrilling.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S009,"Congratulations to me, I won the right to pay a late fee. Claiming my prize at the bank tomorrow.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S010,So kind of the bank to freeze my UPI right when the auto driver is staring at me.,ham,0,sarcastic_hard,1,draft-synthetic,0
+S011,"Nothing says good morning like 'your payment failed, act now'. Retried it, you can relax.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S012,"Oh sure, click here to claim your refund, said no refund ever. Still waiting on my real one from the store.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S013,Love how my FASTag runs out exactly at the toll with twenty cars honking behind me.,ham,0,sarcastic_hard,1,draft-synthetic,0
+S014,"My SIM will be blocked, apparently. Honestly a free holiday from your calls sounds nice.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S015,"Superb, the loan is 'pre-approved'. My salary has not even pre-arrived.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S016,"Ah yes, limited time offer, hurry. I've been hurrying to ignore it since June.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S017,"Wonderful, the tax department wants documents urgently. They took three months to reply to mine.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S018,"Your parcel could not be delivered, they say. I was home. The parcel and I are not on speaking terms.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S019,"Do not share your OTP, says the message, as if anyone in this house wants to talk to me.",ham,0,sarcastic_hard,1,draft-synthetic,0
+S020,"Great, another security warning. If a hacker takes my account, he can take the EMI too.",ham,0,sarcastic_hard,1,draft-synthetic,0

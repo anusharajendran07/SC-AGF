@@ -1,0 +1,585 @@
+LABEL,IS_SMISHING,CLASS_ID,TEXT,CLUSTER_ID,ORIG_SPLIT,URL,EMAIL,PHONE
+smishing,1,2,Please CALL 08712402779 immediately as there is an urgent message waiting for you,1434,train,No,No,yes
+smishing,1,2,"Congratulations!!! You are Due for a COVID-19 Grant, To Redeem,Contact us Via Email: covid19grant@cokegrant.com",813,train,No,No,No
+smishing,1,2,"Your K.Y.C has been updated successfully, you will get 1205 cashback in your wallet, To get cashback click here Link http://8629a7f1.ngrok.io",885,train,No,No,No
+smishing,1,2,Reminder: You have not downloaded the content you have already paid for. Goto http://doit. mymoby. tv/ to collect your content.,2010,train,yes,No,No
+smishing,1,2,"Urgent Message for CIBC Account Holder, Kindly Login to our secure server to check your informationhttp://2cibc.mobileupdate.gram pianostudio.com/cibcfullz/Internet Support",206,train,yes,No,No
+smishing,1,2,"URGENT! Your mobile number *************** WON a £2000 Bonus Caller prize on 10/06/03! This is the 2nd attempt to reach you! Call 09066368753 ASAP! Box 97N7QP, 150ppm",4910,test,No,No,yes
+smishing,1,2,FREE camera phones with linerental from 4.49/month with 750 cross ntwk mins. 1/2 price txt bundle deals also avble. Call 08001950382,5087,test,No,No,yes
+smishing,1,2,YOU ARE CHOSEN TO RECEIVE A £450 AWARD! Pls call claim number 09066364315 to collect your award which you are selected to receive as a valued mobile customer.,1092,train,No,No,yes
+smishing,1,2,"URGENT! Your Mobile No. was awarded £2000 Bonus Caller Prize on 5/9/03 This is our final try to contact U! Call from Landline 09064019788 BOX42WR29C, 150PPM",1241,train,No,No,yes
+smishing,1,2,Are you unique enough? Find out from 30th August. www.areyouunique.co.uk,5075,test,No,No,No
+smishing,1,2,BIG BROTHER ALERT! The computer has selected u for 10k cash or #150 voucher. Call 09064018838. NTT PO Box CRO1327 18+ BT Landline Cost 150ppm mobiles vary,4377,val,No,No,yes
+smishing,1,2,"Urgent Message for CIBC Account Holder, Kindly login to confirm your login information Login to our secure server to check your information http://cibc.mobileupdate.granpianostudio.com/cibcfullz/Internet Support",831,train,yes,No,No
+smishing,1,2,"Urgent -call 09066649731from Landline. Your complimentary 4* Ibiza Holiday or £10,000 cash await collection SAE T&Cs PO BOX 434 SK3 8WP 150ppm 18+",4579,val,No,No,yes
+smishing,1,2,BankOfAmerica Alert 137943. Please follow http://bit.do/cgjK-and re-activate,3369,train,yes,No,yes
+smishing,1,2,Do you want a NEW video phone750 anytime any network mins 150 text for only five pounds per week call 08000776320 now or reply for delivery tomorrow,2129,train,No,No,yes
+smishing,1,2,Someone has contacted our dating service and entered your phone because they fancy you! To find out who it is call from a landline 09111032124 . PoBox12n146tf150p,1160,train,No,No,yes
+smishing,1,2,"Someone has contacted our dating service and entered your phone becausethey fancy you! To find out who it is call from a landline 09058098002. PoBox1, W14RG 150p",1160,train,No,No,yes
+smishing,1,2,Bored housewives! Chat n date now! 0871750.77.11! BT-national rate 10p/min only from landlines!,4596,val,No,No,yes
+smishing,1,2,$9 Only!Sales on Official Oakley Sunglasses Online Store. 2016 New Styles All Up To 75% OFF. Final Day Flash Sale And Free Returns. Official Oakley Sunglasses Outlets At: http:// www.oakleyoutletsco.com,1503,train,yes,No,No
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been BL0CKED. To Re-Activate call customer care for help 7044518857 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been De-Activated. To Re-Activate call customer care for help 8536074310 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been De-Activated. To Activate call customer care 7679046492 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been BL0CKED. To Re-Activate call customer care for help 8927307655 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been De-Activated. To Activate call customer care for help 6200992462 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been De-Activated. To Re-Activate call customer care for help 07068796424 now.",86,train,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been BL0CKED. To Re-Activate call customer care for help 6299257179 now.",86,val,No,No,yes
+smishing,1,2,"ATM BLOCK:Dear customer, Due to our system upgrade your ATM card has just been BL0CKED. To Re-Activate call customer care for help 7908807538 now.",86,val,No,No,yes
+smishing,1,2,"Please call our customer service representative on FREEPHONE 0808 145 5645 between 9am-11pm as you have WON a guaranteed INR 5,00,000 cash prize!",103,train,No,No,yes
+smishing,1,2,Please call our customer service representative on FREEPHONE 0808 145 4742 between 9am-11pm as you have WON a guaranteed £1000 cash or £5000 prize!,103,train,No,No,yes
+smishing,1,2,Please call our customer service representative on 0800 169 6031 between 10am-9pm as you have WON a guaranteed £1000 cash or £5000 prize!,103,train,No,No,yes
+smishing,1,2,Please call our customer service representative on 0800 169 6032 between 10am-9pm as you have WON a guaranteed £2000 cash or £6000 prize!,103,train,No,No,yes
+smishing,1,2,Please call our customer service representative on FREEPHONE 0808 145 4744 between 9am-11pm as you have WON a guaranteed £3000 cash or £7000 prize!,103,val,No,No,yes
+smishing,1,2,Please call our customer service representative on FREEPHONE 0808 145 4743 between 9am-11pm as you have WON a guaranteed £2000 cash or £6000 prize!,103,test,No,No,yes
+smishing,1,2,Customer service annoncement. You have a New Years delivery waiting for you. Please call 07046744435 now to arrange delivery,977,train,No,No,yes
+smishing,1,2,"Shop till u Drop, IS IT YOU, either 10K, 5K, £500 Cash or £100 Travel voucher, Call now, 09064011000.",3228,train,No,No,yes
+smishing,1,2,"You have won ?2,000 cash or a ?5,000 prize! To claim, call09050000337",1362,train,No,No,yes
+smishing,1,2,"09066362231 URGENT! Your mobile No 07xxxxxxxxx won a £2,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach YOU! call 09066362231 ASAP!",2984,train,No,No,yes
+smishing,1,2,We tried to contact you re your reply to our offer of 750 mins 150 textand a new video phone call 08002988890 now or reply for free delivery tomorrow,3779,train,No,No,yes
+smishing,1,2,U have a Secret Admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09065171142-stopsms-08718727870150ppm,937,train,No,No,yes
+smishing,1,2,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094599,937,train,No,No,yes
+smishing,1,2,U have a Secret Admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 0906517113-stopsms-08,937,train,No,No,yes
+smishing,1,2,U have a Secret Admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09065171142-stopsms-08,937,train,No,No,yes
+smishing,1,2,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094565,937,train,No,No,yes
+smishing,1,2,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 0905809458,937,train,No,No,yes
+smishing,1,2,U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094594,937,test,No,No,yes
+smishing,1,2,We have recalculated your vehicle tax. You are owed £48.84 due to over payment.Click the secure link http:// 103.208.86.96 to claim your refund.,3445,train,yes,No,No
+smishing,1,2,"Update_Now - Xmas Offer! Latest Motorola, SonyEricsson & Nokia & FREE Bluetooth! Double Mins & 1000 Txt on Orange. Call MobileUpd8 on 08000839402 or call2optout/F4Q=",2735,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for 07973788240 shows 800 un-redeemed S. I. M. points. Call 08715203649 Identifier Code: 40533 Expires 31/10/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08715203652 Identifier Code: 42810 Expires 29/10/0,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for 07808247860 shows 800 un-redeemed S. I. M. points. Call 08719899229 Identifier Code: 40411 Expires 06/11/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S.I.M. points. Call 08718738001 Identifier Code: 49557 Expires 26/11/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for <fone no> shows 800 un-redeemed S. I. M. points. Call 08715203656 Identifier Code: 42049 Expires 26/10/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08718738002 Identifier Code: 48922 Expires 21/11/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for 07815296484 shows 800 un-redeemed S.I.M. points. Call 08718738001 Identifier Code 41782 Expires 18/11/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for 07753741225 shows 800 un-redeemed S. I. M. points. Call 08715203677 Identifier Code: 42478 Expires 24/10/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08719899230 Identifier Code: 41685 Expires 07/11/04,657,train,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for 07808 XXXXXX shows 800 un-redeemed S. I. M. points. Call 08719899217 Identifier Code: 41685 Expires 07/11/04,657,test,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 1000 un-redeemed S.I.M. points. Call 08715203685 Identifier Code:4xx26 Expires 13/10/04,657,test,No,No,yes
+smishing,1,2,PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08715203694 Identifier Code: 40533 Expires 31/10/04,657,test,No,No,yes
+spam,0,1,You'll not rcv any more msgs from the chat svc. For FREE Hardcore services text GO to: 69988 If u get nothing u must Age Verify with yr network & try again,3863,train,No,No,yes
+spam,0,1,"Mobile Internet ka full fayda. Ab karo download MP3, images, videos, games sirf Re1 mein. Click Now! http://10.11.233.29/vodafone/66826/index.php3 Surfing@10p/10kb",3402,train,yes,No,No
+spam,0,1,WIN a year supply of CDs 4 a store of ur choice worth £500 & enter our £100 Weekly draw txt MUSIC to 87066 Ts&Cs www.Ldew.com.subs16+1win150ppmx3,2357,train,yes,No,yes
+spam,0,1,WIN a year supply of CDs 4 a store of ur choice worth £500 & enter our £100 Weekly draw txt MUSIC to 87066 Ts&Cs www.Ldew.com,2357,val,yes,No,No
+spam,0,1,Enjoy the jamster videosound gold club with your credits for 2 new videosounds+2 logos+musicnews! get more fun from jamster.co.uk! 16+only Help? call: 09701213186,683,train,No,No,yes
+spam,0,1,"FREE NOKIA Or Motorola with upto 12mths 1/2price linerental, 500 FREE x-net mins&100txt/mth FREE B'tooth*. Call Mobileupd8 on 08001950382 or call 2optout/D3WV",705,train,No,No,yes
+spam,0,1,Ever thought about living a good life with a perfect partner? Just txt back NAME and AGE to join the mobile community. (100p/SMS),4531,val,No,No,No
+spam,0,1,This message is brought to you by GMW Ltd. and is not connected to the,3893,train,No,No,No
+spam,0,1,"For ur chance to win a £250 cash every wk TXT: ACTION to 80608. T's&C's www.movietrivia.tv custcare 08712405022, 1x150p/wk.",3952,train,yes,No,No
+spam,0,1,For ur chance to win a £250 cash every wk TXT: ACTION to 80608. www.movietrivia.tv custcare 08712405022,3952,train,yes,No,yes
+spam,0,1,"Minimal documentation, Quick approval, Low rates. Home Loan @9.25%.Loan Against Properties@11.5%. Call on 011-43065228 visit www.mymoneymantra.com.T$C apply.",2275,train,yes,No,yes
+spam,0,1,SMS AUCTION - A BRAND NEW Nokia 7250 is up 4 auction today! Auction is FREE 2 join & take part! Txt NOKIA to 86021 now! HG/Suite342/2Lands Row/W1J6HL,97,train,No,No,yes
+spam,0,1,SMS AUCTION - A BRAND NEW Nokia 7250 is up 4 auction today! Auction is FREE 2 join & take part! Txt NOKIA to 86021 now!,97,test,No,No,yes
+spam,0,1,Text PASS to 69669 to collect your polyphonic ringtones. Normal gprs charges apply only. Enjoy your tones,377,train,No,No,yes
+spam,0,1,Would you like to see my XXX pics ...they were nearly banned in the uk!,5032,test,No,No,No
+spam,0,1,Cashbin.co.uk (Get lots of cash this weekend!) www.cashbin.co.uk Dear Welcome to the weekend We have got our biggest and best EVER cash give away!! These..,4716,val,yes,No,No
+spam,0,1,FREE UNLIMITED HARDCORE PORN direct 2 your mobile Txt PORN to 69200 & get FREE access for 24 hrs then chrgd@50p per day txt Stop 2exit. This msg is free,4010,train,No,No,yes
+spam,0,1,Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1,2079,train,yes,No,No
+spam,0,1,"Ur balance is now £600. Next question: Complete the landmark, Big, A. Bob, B. Barry or C. Ben ?. Text A, B or C to 83738. Good luck!",2632,train,No,No,yes
+spam,0,1,CLAIRE here am havin borin time & am now alone U wanna cum over 2nite? Chat now 09099725823 hope 2 C U Luv CLAIRE xx Calls£1/minmoremobsEMSPOBox45PO139WA,1259,train,No,No,yes
+spam,0,1,Free entry in 2 a weekly comp for a chance to win an ipod. Txt POD to 80182 to get entry call 08452810073,2220,train,No,No,yes
+spam,0,1,Free entry in 2 a weekly comp for a chance to win an ipod. Txt POD to 80182 to get entry (std txt rate) T&C's apply 08452810073 for details 18+,2220,train,No,No,yes
+spam,0,1,ONLY FOR GIRLS BBA/MBA/EXECUTIVE MBA/B.SC.IT/BIO TECH/B.TECH FLEXIBLE TIMINGS GOVT.RECOGNIZED(www.bsaitm.in) JOIN BSAITM VIKASPURI 9873000679/9650354070,4718,val,yes,No,yes
+spam,0,1,Sex up ur mobile with a FREE sexy pic of Jordan! Just text BABE to 88600. Then every wk get a sexy celeb! PocketBabe.co.uk 4 more pics. 16 £3/wk 087016248,3246,train,yes,No,yes
+spam,0,1,sports fans - get the latest sports news str* 2 ur mobile 1 wk FREE PLUS a FREE TONE Txt SPORT ON to 8007 www.getzed.co.uk 0870141701216+ norm 4txt/120p,1275,train,No,No,yes
+spam,0,1,"0A$NETWORKS allow companies to bill for SMS, so they are responsible for their ""suppliers"", just as a shop has to give a guarantee on what they sell. B. G.",1298,train,No,No,No
+spam,0,1,RECPT 1/3. You have ordered a Ringtone. Your order is being processed...,3706,train,No,No,No
+spam,0,1,1000's of girls many local 2 u who r virgins 2 this & r ready 2 4fil ur every sexual need. Can u 4fil theirs? text CUTE to 69911(£1.50p. m),2187,train,No,No,yes
+spam,0,1,85233 FREE>Ringtone!Reply REAL,1974,train,No,No,yes
+spam,0,1,TheMob>Yo yo yo-Here comes a new selection of hot downloads for our members to get for FREE! Just click & open the next link sent to ur fone...,3715,train,No,No,No
+spam,0,1,"Last Chance! Claim ur £450 worth of discount vouchers today! Text SHOP to 85023 now! SavaMob, offers mobile! M263UZ. £3.00 Sub. 16",571,train,No,No,No
+spam,0,1,"SMS. ac JSco: Energy is high, but u may not know where 2channel it. 2day ur leadership skills r strong. Psychic? Reply ANS w/question. End? Reply END JSCO",2957,train,No,No,No
+spam,0,1,"Mobile Office & MMS settings have been successfully delivered on your phone! Now you can access Airtel Live by long pressing '0' key on Nokia. On other Phones launch Internet Browser and select Airtel Live (or goto http://live.airtelworld.com), You pay no activation, rental or browsing charges for Airtel Live. You only pay if you Download Content, or Send MMS.",1002,train,No,No,No
+spam,0,1,"One call can change your life.Weight loss & gain 5 to 25 kg no side effect, 100% ayurvedic product with money back guarantee.CALL-9871993238,9871965149",2690,train,No,No,yes
+spam,0,1,"Had your mobile 10 mths? Update to the latest Camera/Video phones for FREE. KEEP UR SAME NUMBER, Get extra free mins/texts. Text YES for a call",4523,val,No,No,No
+spam,0,1,<Forwarded from 88877>FREE entry into our £250 weekly comp just send the word ENTER to 88877 NOW. 18 T&C www.textcomp.com,2110,train,No,No,yes
+spam,0,1,FREE>Ringtone! Reply REAL or POLY eg REAL1 1. PushButton 2. DontCha 3. BabyGoodbye 4. GoldDigger 5. WeBeBurnin 1st tone FREE and 6 more when u join for £3/wk,323,train,No,No,No
+spam,0,1,"Hello darling how are you today? I would love to have a chat, why dont you tell me what you look like and what you are in to sexy?",5273,test,No,No,No
+spam,0,1,Chat n date now! 0871750.77.11! BT-national rate 5p/min only from landlines!,1459,train,No,No,No
+spam,0,1,"Welcome to Select, an O2 service with added benefits. You can now call our specially trained advisors FREE from your mobile by dialling 402.",3237,train,No,No,No
+spam,0,1,3. You have received your mobile content. Enjoy,5362,test,No,No,No
+spam,0,1,87077: Kick off a new season with 2wks FREE goals & news to ur mobile! Txt ur club name to 87077 eg VILLA to 87077,4667,val,No,No,yes
+ham,0,0,"It doesnt make sense to take it there unless its free. If you need to know more, wikipedia.com",358,train,yes,No,No
+ham,0,0,Happy birthday... May u find ur prince charming soon n dun work too hard...,19,train,No,No,No
+ham,0,0,Happy birthday... May u find ur prince charming soon and u stay Happy!!,19,train,No,No,No
+ham,0,0,Yar else i'll thk of all sorts of funny things.,1853,train,No,No,No
+ham,0,0,Hope youre not having too much fun without me!! see u tomorrow love jess x,1816,train,No,No,No
+ham,0,0,"Some friends want me to drive em someplace, probably take a while",2630,train,No,No,No
+ham,0,0,Cause I'm not freaky lol,1113,train,No,No,No
+ham,0,0,Honey boo I'm missing u.,5073,test,No,No,No
+ham,0,0,No..few hours before.went to hair cut .,1179,train,No,No,No
+ham,0,0,Its posible dnt live in &lt;#&gt; century cm frwd n thnk different,346,train,No,No,No
+ham,0,0,Pls speak with me. I wont ask anything other then you friendship.,3959,train,No,No,No
+ham,0,0,Or better still can you catch her and let ask her if she can sell &lt;#&gt; for me.,423,train,No,No,No
+ham,0,0,My uncles in Atlanta. Wish you guys a great new year..,1455,train,No,No,No
+ham,0,0,I'm hungry buy smth home...,2245,train,No,No,No
+ham,0,0,Stop calling everyone saying I might have cancer. My throat hurts to talk. I can't be answering everyones calls. If I get one more call I'm not babysitting on Monday,4997,test,No,No,No
+ham,0,0,Yup i shd haf ard 10 pages if i add figures... Ü all got how many pages?,3975,train,No,No,No
+ham,0,0,Yes i think so. I am in office but my lap is in room i think thats on for the last few days. I didnt shut that down,2755,train,No,No,No
+ham,0,0,"A bit of Ur smile is my hppnss, a drop of Ur tear is my sorrow, a part of Ur heart is my life, a heart like mine wil care for U, forevr as my GOODFRIEND",723,train,No,No,No
+ham,0,0,"A bit of Ur smile is my hppnss, a drop of Ur tear is my sorrow, a part of Ur heart is my life, a heart like mine wil care for U, forevr as my GOODFRIEND..I love u",723,train,No,No,No
+ham,0,0,Hey what happen de. Are you alright.,1131,train,No,No,No
+ham,0,0,Sent me de webadres for geting salary slip,4926,test,No,No,No
+ham,0,0,Then u better go sleep.. Dun disturb u liao.. U wake up then msg me lor..,2003,train,No,No,No
+ham,0,0,"HEY THERE BABE, HOW U DOIN? WOT U UP 2 2NITE LOVE ANNIE X.",1609,train,No,No,No
+ham,0,0,I'm in office now . I will call you &lt;#&gt; min:),3594,train,No,No,No
+ham,0,0,I don wake since. I checked that stuff and saw that its true no available spaces. Pls call the embassy or send a mail to them.,245,train,No,No,No
+ham,0,0,"Neither [in sterm voice] - i'm studying. All fine with me! Not sure the thing will be resolved, tho. Anyway. Have a fab hols",1563,train,No,No,No
+ham,0,0,"That's cool, I'll come by like &lt;#&gt; ish",4755,val,No,No,No
+ham,0,0,I agree. So i can stop thinkin about ipad. Can you please ask macho the same question.,929,train,No,No,No
+ham,0,0,Where's mummy's boy ? Is he being good or bad ? Is he being positive or negative ? Why is mummy being made to wait? Hmmmm?,4975,test,No,No,No
+ham,0,0,Oh you got many responsibilities.,3621,train,No,No,No
+ham,0,0,Huh but i cant go 2 ur house empty handed right?,2314,train,No,No,No
+ham,0,0,56 w jetton ave if you forgot,4702,val,No,No,No
+ham,0,0,You got job in wipro:)you will get every thing in life in 2 or 3 years.,1554,train,No,No,No
+ham,0,0,"sorry brah, just finished the last of my exams, what up",3532,train,No,No,No
+ham,0,0,Raviyog Peripherals bhayandar east,1221,train,No,No,No
+ham,0,0,Lol they don't know about my awesome phone. I could click delete right now if I want.,432,train,No,No,No
+ham,0,0,cud u tell ppl im gona b a bit l8 cos 2 buses hav gon past cos they were full & im still waitin 4 1. Pete x,5186,test,No,No,No
+ham,0,0,Yes. It's all innocent fun. O:-),4629,val,No,No,No
+ham,0,0,K..k...from tomorrow onwards started ah?,5072,test,No,No,No
+ham,0,0,Joy's father is John. Then John is the NAME of Joy's father. Sweta,812,train,No,No,No
+ham,0,0,Joy's father is John. Then John is the ____ of Joy's father. Answer?,812,train,No,No,No
+ham,0,0,Joy's father is John. Then John is the NAME of Joy's father. Mandan,812,val,No,No,No
+ham,0,0,Thank you. do you generally date the brothas?,4391,val,No,No,No
+ham,0,0,Oh and by the way you do have more food in your fridge! Want to go out for a meal tonight?,1155,train,No,No,No
+ham,0,0,10 min later k...,3085,train,No,No,No
+ham,0,0,If i said anything wrong sorry de:-),3782,train,No,No,No
+ham,0,0,Sometimes Heart Remembrs someone Very much... Forgets someone soon... Bcoz Heart will not like everyone. But liked ones will be Remembered Everytime... BSLVYL,5201,test,No,No,No
+ham,0,0,What year. And how many miles.,621,train,No,No,No
+ham,0,0,"Funny fact Nobody teaches volcanoes 2 erupt, tsunamis 2 arise, hurricanes 2 sway aroundn no 1 teaches hw 2 choose a wife Natural disasters just happens",2191,train,No,No,No
+ham,0,0,Hi:)did you asked to waheeda fathima about leave?,265,train,No,No,No
+ham,0,0,"Mon okie lor... Haha, best is cheap n gd food la, ex oso okie... Depends on whether wana eat western or chinese food... Den which u prefer...",5005,test,No,No,No
+ham,0,0,Gudnite....tcsweet dreams..,1370,train,No,No,No
+ham,0,0,Going on nothing great.bye,4042,train,No,No,No
+ham,0,0,My sister going to earn more than me da.,2941,train,No,No,No
+ham,0,0,"Depends on quality. If you want the type i sent boye, faded glory, then about 6. If you want ralphs maybe 2",2023,train,No,No,No
+ham,0,0,I am late. I will be there by evening,3951,train,No,No,No
+ham,0,0,"The fact that you're cleaning shows you know why i'm upset. Your priority is constantly ""what i want to do,"" not ""what i need to do.""",138,train,No,No,No
+ham,0,0,"Hmm, too many of them unfortunately... Pics obviously arent hot cakes. Its kinda fun tho",805,train,No,No,No
+ham,0,0,Dun need to use dial up juz open da browser n surf...,2295,train,No,No,No
+ham,0,0,Where's my boytoy? I miss you ... What happened?,3141,train,No,No,No
+ham,0,0,"HEY HEY WERETHE MONKEESPEOPLE SAY WE MONKEYAROUND! HOWDY GORGEOUS, HOWU DOIN? FOUNDURSELF A JOBYET SAUSAGE?LOVE JEN XXX",3835,train,No,No,No
+ham,0,0,U having lunch alone? I now so bored...,2173,train,No,No,No
+ham,0,0,Love that holiday Monday feeling even if I have to go to the dentists in an hour,955,train,No,No,No
+ham,0,0,No management puzzeles.,2280,train,No,No,No
+ham,0,0,"Also sir, i sent you an email about how to log into the usc payment portal. I.ll send you another message that should explain how things are back home. Have a great weekend.",4538,val,No,No,No
+ham,0,0,I plane to give on this month end.,4137,train,No,No,No
+ham,0,0,"Frnd s not juz a word.....not merely a relationship.....its a silent promise which says ... "" I will be with YOU "" Wherevr.. Whenevr.. Forevr... Gudnyt dear..",1262,train,No,No,No
+ham,0,0,One of the joys in lifeis waking up each daywith thoughts that somewhereSomeone cares enough tosend a warm morning greeting.. -,2964,train,No,No,No
+ham,0,0,Come to my home for one last time i wont do anything. Trust me.,4528,val,No,No,No
+ham,0,0,"Greetings me, ! Consider yourself excused.",1732,train,No,No,No
+ham,0,0,"My painful personal thought- ""I always try to keep everybody happy all the time. But nobody recognises me when i am alone""",2135,train,No,No,No
+ham,0,0,I'm in school now n i'll be in da lab doing some stuff give me a call when ü r done.,1929,train,No,No,No
+ham,0,0,Oh dang! I didn't mean o send that to you! Lol!,979,train,No,No,No
+ham,0,0,Merry christmas to u too annie!,3428,train,No,No,No
+ham,0,0,Are u coming to the funeral home,400,train,No,No,No
+ham,0,0,Oh my God. I'm almost home,2928,train,No,No,No
+ham,0,0,Then any special there?,1148,train,No,No,No
+ham,0,0,"No idea, I guess we'll work that out an hour after we're supposed to leave since as usual nobody has any interest in figuring shit out before the last second",4199,train,No,No,No
+ham,0,0,Sent me ur email id soon.I will sent that,4178,train,No,No,No
+ham,0,0,You said to me before i went back to bed that you can't sleep for anything.,3574,train,No,No,No
+ham,0,0,Not yet had..ya sapna aunty manege y'day hogidhe..chinnu full weak and swalpa black agidhane..,525,train,No,No,No
+ham,0,0,Anything...,2261,train,No,No,No
+ham,0,0,I'm good. Have you registered to vote?,4210,train,No,No,No
+ham,0,0,Prabha..i'm soryda..realy..frm my heart,2523,train,No,No,No
+ham,0,0,Goodmorning sleeping ga.,4394,val,No,No,No
+ham,0,0,Guess who spent all last night phasing in and out of the fourth dimension,3034,train,No,No,No
+ham,0,0,Babe ? I lost you ... Will you try rebooting ?,5288,test,No,No,No
+ham,0,0,"No! But we found a diff farm shop to buy some cheese. On way back now, can i call in?",914,train,No,No,No
+ham,0,0,"Hey babe, how's it going ? Did you ever figure out where your going for New Years ?",3992,train,No,No,No
+ham,0,0,Wow so healthy. Old airport rd lor. Cant thk of anything else. But i'll b bathing my dog later.,4429,val,No,No,No
+ham,0,0,Wishing you and your family HAPPY NEW Year ..,3229,train,No,No,No
+ham,0,0,Be happy there. I will come after noon,756,train,No,No,No
+ham,0,0,Cos darren say ü considering mah so i ask ü...,2283,train,No,No,No
+ham,0,0,Argh why there is nobody in town ;_;,2170,train,No,No,No
+ham,0,0,"If we hit it off, you can move in with me :)",4219,train,No,No,No
+ham,0,0,how's things? Just a quick question.,1065,train,No,No,No
+ham,0,0,"Well, i'm glad you didn't find it totally disagreeable ... Lol",4285,train,No,No,No
+ham,0,0,Hmmm.still we dont have opener?,1661,train,No,No,No
+ham,0,0,Book which lesson? then you msg me... I will call up after work or sth... I'm going to get specs. My membership is PX3748,4437,val,No,No,No
+ham,0,0,Nothing spl..wat abt u and whr ru?,2172,train,No,No,No
+ham,0,0,Me fine..absolutly fine,202,train,No,No,No
+ham,0,0,Yes..he is really great..bhaji told that he is d best cricketer after sachin in world.,2360,train,No,No,No
+ham,0,0,Yes..he is really great..bhaji told kallis best cricketer after sachin in world:).very tough to get out.,2360,val,No,No,No
+ham,0,0,No calls..messages..missed calls,5003,test,No,No,No
+ham,0,0,India have to take lead:),3049,train,No,No,No
+ham,0,0,Oh k. . I will come tomorrow,3839,train,No,No,No
+ham,0,0,She.s fine. I have had difficulties with her phone. It works with mine. Can you pls send her another friend request.,946,train,No,No,No
+ham,0,0,"Merry Christmas to you too babe, i love ya *kisses*",900,train,No,No,No
+ham,0,0,Yes. I come to nyc for audiitions and am trying to relocate.,3876,train,No,No,No
+ham,0,0,First answer my question.,1126,train,No,No,No
+ham,0,0,Thanks for picking up the trash.,3391,train,No,No,No
+ham,0,0,I want to sent 30 mesages today. Sorry,698,train,No,No,No
+ham,0,0,I am taking you for italian food. How about a pretty dress with no panties? :),4517,val,No,No,No
+ham,0,0,Wot u up 2? Thout u were gonna call me!! Txt bak luv K,351,train,No,No,No
+ham,0,0,U don't remember that old commercial?,5107,test,No,No,No
+ham,0,0,All e best 4 ur driving tmr :-),541,train,No,No,No
+ham,0,0,Good Morning plz call me sir,4781,val,No,No,No
+ham,0,0,AH POOR BABY!HOPE URFEELING BETTERSN LUV! PROBTHAT OVERDOSE OF WORK HEY GO CAREFUL SPK 2 U SN LOTS OF LOVEJEN XXX.,4202,train,No,No,No
+ham,0,0,Call to the number which is available in appointment. And ask to connect the call to waheed fathima.,5168,test,No,No,No
+ham,0,0,Cant think of anyone with * spare room off * top of my head,4586,val,No,No,No
+ham,0,0,I have no money 4 steve mate! !,5228,test,No,No,No
+ham,0,0,U wan 2 haf lunch i'm in da canteen now.,2055,train,No,No,No
+ham,0,0,"Hey, can you tell me blake's address? Carlos wanted me to meet him there but I got lost and he's not answering his phone",2002,train,No,No,No
+ham,0,0,Huh y lei...,108,train,No,No,No
+ham,0,0,Hey darlin.. i can pick u up at college if u tell me wen & where 2 mt.. love Pete xx,2321,train,No,No,No
+ham,0,0,So when you gonna get rimac access,2804,train,No,No,No
+ham,0,0,Ok..dats fine..,3432,train,No,No,No
+ham,0,0,"Buzz! Hey, my Love ! I think of you and hope your day goes well. Did you sleep in ? I miss you babe. I long for the moment we are together again*loving smile*",3310,train,No,No,No
+ham,0,0,So u gonna get deus ex?,1352,train,No,No,No
+ham,0,0,Thanks honey. Have a great day.,4971,test,No,No,No
+ham,0,0,Your gonna have to pick up a $1 burger for yourself on your way home. I can't even move. Pain is killing me.,3875,train,No,No,No
+ham,0,0,"Sorry im getting up now, feel really bad- totally rejected that kinda me thing.",3008,train,No,No,No
+ham,0,0,I want to go to perumbavoor,3142,train,No,No,No
+ham,0,0,Sorry to be a pain. Is it ok if we meet another night? I spent late afternoon in casualty and that means i haven't done any of y stuff42moro and that includes all my time sheets and that. Sorry.,3980,train,No,No,No
+ham,0,0,You give us back my id proof and &lt;#&gt; rs. We wont allow you to work. We will come to your home within days,5217,test,No,No,No
+ham,0,0,Those cocksuckers. If it makes you feel better ipads are worthless garbage novelty items and you should feel bad for even wanting one,4839,val,No,No,No
+ham,0,0,Uhhhhrmm isnt having tb test bad when youre sick,2032,train,No,No,No
+ham,0,0,Mode men or have you left.,2372,train,No,No,No
+ham,0,0,I went to project centre,1304,train,No,No,No
+ham,0,0,Fighting with some1 who is close to u is dificult if u lose - u lose if u win - u still lose.,3843,train,No,No,No
+ham,0,0,I wanna watch that movie,3090,train,No,No,No
+ham,0,0,"I am in tirupur da, once you started from office call me.",634,train,No,No,No
+ham,0,0,"Sorry, I'll call later in night",1980,train,No,No,No
+ham,0,0,How i noe... Did ü specify da domain as nusstu... Ü still in sch...,1201,train,No,No,No
+ham,0,0,If u laugh really loud.. If u talk spontaneously.. If u dont care what others feel.. U are probably with your dear &amp; best friends.. GOODEVENING Dear..:),5367,test,No,No,No
+ham,0,0,... Are you in the pub?,3005,train,No,No,No
+ham,0,0,Nice line said by a broken heart- Plz don't cum 1 more times infront of me... Other wise once again I ll trust U... Good 9t:),3752,train,No,No,No
+ham,0,0,How is your schedule next week? I am out of town this weekend.,505,train,No,No,No
+ham,0,0,It has issues right now. Ill fix for her by tomorrow.,129,train,No,No,No
+ham,0,0,Mm umma ask vava also to come tell him can play later together,2464,train,No,No,No
+ham,0,0,U're welcome... Caught u using broken english again...,4724,val,No,No,No
+ham,0,0,I got a call from a landline number. . . I am asked to come to malviya nagar. . . I will go in the evening,2527,train,No,No,No
+ham,0,0,I got a call from a landline number. . . I am asked to come to anna nagar . . . I will go in the afternoon,2527,train,No,No,No
+ham,0,0,You do your studies alone without anyones help. If you cant no need to study.,3903,train,No,No,No
+ham,0,0,I HAVE A DATE ON SUNDAY WITH somebody I know!!,4503,val,No,No,No
+ham,0,0,At home by the way,1497,train,No,No,No
+ham,0,0,We not leaving yet. Ok lor then we go elsewhere n eat. U thk...,2195,train,No,No,No
+ham,0,0,For me the love should start with attraction.i should feel that I need her every time around me.she should be the first thing which comes in my thoughts.I would start the day and end it with her.she should be there every time I dream.love will be then when my every breath has her name.my life should happen around her.my life will be named to her.I would cry for her.will give all my happiness and take all her sorrows.I will be ready to fight with anyone for her.I will be in love when I will be doing the craziest things for her.love will be when I don't have to proove anyone that my girl is the most beautiful lady on the whole planet.I will always be singing praises for her.love will be when I start up making chicken curry and end up makiing sambar.life will be the most beautiful then.will get every morning and thank god for the day because she is with me.I would like to say a lot..will tell later..,4422,val,No,No,No
+ham,0,0,Did either of you have any idea's? Do you know of anyplaces doing something?,669,train,No,No,No
+ham,0,0,Sorry dude. Dont know how i forgot. Even after Dan reminded me. Sorry. Hope you guys had fun.,4415,val,No,No,No
+ham,0,0,Aiyah ok wat as long as got improve can already wat...,3788,train,No,No,No
+ham,0,0,So what do you guys do.,4242,train,No,No,No
+ham,0,0,I will come tomorrow di,970,train,No,No,No
+ham,0,0,If anyone calls for a treadmill say you'll buy it. Make sure its working. I found an ad on Craigslist selling for $ &lt;#&gt; .,673,train,No,No,No
+ham,0,0,"Yep, the great loxahatchee xmas tree burning of &lt;#&gt; starts in an hour",2629,train,No,No,No
+ham,0,0,Yes! I am a one woman man! Please tell me your likes and dislikes in bed...,2323,train,No,No,No
+ham,0,0,"Hm good morning, headache anyone? :-)",3721,train,No,No,No
+ham,0,0,"Hmmm ... I thought we said 2 hours slave, not 3 ... You are late ... How should I punish you ?",3331,train,No,No,No
+ham,0,0,I've been barred from all B and Q stores for life!?This twat in orange dungerees came up to me and asked if I wanted decking? So I got the first punch in!!,3077,train,No,No,No
+ham,0,0,"It could work, we'll reach a consensus at the next meeting",4345,val,No,No,No
+ham,0,0,I actually did for the first time in a while. I went to bed not too long after i spoke with you. Woke up at 7. How was your night?,678,train,No,No,No
+ham,0,0,"Jay told me already, will do",2526,train,No,No,No
+ham,0,0,HI BABE U R MOST LIKELY TO BE IN BED BUT IM SO SORRY ABOUT TONIGHT! I REALLY WANNA SEE U TOMORROW SO CALL ME AT 9. LOVE ME XXX,1909,train,No,No,No
+ham,0,0,Hui xin is in da lib.,136,train,No,No,No
+ham,0,0,I think just yourself …Thanks and see you tomo,886,train,No,No,No
+ham,0,0,PLEASSSSSSSEEEEEE TEL ME V AVENT DONE SPORTSx,1012,train,No,No,No
+ham,0,0,Have a safe trip to Nigeria. Wish you happiness and very soon company to share moments with,3900,train,No,No,No
+ham,0,0,"Sorry vikky, i'm Watching olave mandara movie kano in trishul theatre wit my frnds..",726,train,No,No,No
+ham,0,0,Thanks for your message. I really appreciate your sacrifice. I'm not sure of the process of direct pay but will find out on my way back from the test tomorrow. I'm in class now. Do have a wonderful day.,4606,val,No,No,No
+ham,0,0,You in your room? I need a few,4848,val,No,No,No
+ham,0,0,Oh gei. That happend to me in tron. Maybe ill dl it in 3d when its out,1212,train,No,No,No
+ham,0,0,Lul im gettin some juicy gossip at the hospital. Two nurses are talking about how fat they are gettin. And one thinks shes obese. Oyea.,3064,train,No,No,No
+ham,0,0,"K give me a sec, breaking a &lt;#&gt; at cstore",4813,val,No,No,No
+ham,0,0,CERI U REBEL! SWEET DREAMZ ME LITTLE BUDDY!! C YA 2MORO! WHO NEEDS BLOKES,405,train,No,No,No
+ham,0,0,Did you try making another butt.,2636,train,No,No,No
+ham,0,0,"Whenevr ur sad, Whenevr ur gray, Remembr im here 2 listn 2 watevr u wanna say, Jus walk wid me a little while,&amp; I promise I'll bring back ur smile.:-)",5193,test,No,No,No
+ham,0,0,Dai what this da.. Can i send my resume to this id.,2877,train,No,No,No
+ham,0,0,Where to get those?,3249,train,No,No,No
+ham,0,0,Free any day but i finish at 6 on mon n thurs...,2983,train,No,No,No
+ham,0,0,Now i'm going for lunch.,2056,train,No,No,No
+ham,0,0,"Nah I don't think he goes to usf, he lives around here though",434,train,No,No,No
+ham,0,0,"Ok thats cool. Its , just off either raglan rd or edward rd. Behind the cricket ground. Gimme ring when ur closeby see you tuesday.",2204,train,No,No,No
+ham,0,0,Ok i thk i got it. Then u wan me 2 come now or wat?,464,train,No,No,No
+ham,0,0,I anything lor. Just let me know..,4385,val,No,No,No
+ham,0,0,Jus came back fr lunch wif my sis only. U leh?,2158,train,No,No,No
+ham,0,0,S da..al r above &lt;#&gt;,551,train,No,No,No
+ham,0,0,Mm that time you dont like fun,3994,train,No,No,No
+ham,0,0,dont make ne plans for nxt wknd coz she wants us to come down then ok,4060,train,No,No,No
+ham,0,0,LOOK AT THE TIME. WHAT YOU THINK IS UP,1569,train,No,No,No
+ham,0,0,Dont pick up d call when something important is There to tell. Hrishi,4127,train,No,No,No
+ham,0,0,Hi darlin did youPhone me? Im atHome if youwanna chat.,4792,val,No,No,No
+ham,0,0,So gd got free ice cream... I oso wan...,5335,test,No,No,No
+ham,0,0,have got * few things to do. may be in * pub later.,1404,train,No,No,No
+ham,0,0,"Yetunde, i'm sorry but moji and i seem too busy to be able to go shopping. Can you just please find some other way to get what you wanted us to get. Please forgive me. You can reply free via yahoo messenger.",646,train,No,No,No
+ham,0,0,That means get the door,2901,train,No,No,No
+ham,0,0,Aiyah u did ok already lar. E nydc at wheellock?,1401,train,No,No,No
+ham,0,0,Lol! Nah wasn't too bad thanks. Its good to b home but its been quite a reality check. Hows ur day been? Did u do anything with website?,4548,val,No,No,No
+ham,0,0,Babe? You said 2 hours and it's been almost 4 ... Is your internet down ?,1245,train,No,No,No
+ham,0,0,Wife.how she knew the time of murder exactly,3797,train,No,No,No
+ham,0,0,I wish! I don't think its gonna snow that much. But it will be more than those flurries we usually get that melt before they hit the ground. Eek! We haven't had snow since &lt;#&gt; before I was even born!,267,train,No,No,No
+ham,0,0,"Hey... Thk we juz go accordin to wat we discussed yest lor, except no kb on sun... Cos there's nt much lesson to go if we attend kb on sat...",2371,train,No,No,No
+ham,0,0,Hi! You just spoke to DEEPAK. We'd like to know if you were satisfied with the experience. Reply Toll Free with Yes or No.,473,train,No,No,No
+ham,0,0,COME BACK TO TAMPA FFFFUUUUUUU,2274,train,No,No,No
+ham,0,0,staff.science.nus.edu.sg/~phyhcmk/teaching/pc1323,330,train,No,No,No
+ham,0,0,Hi Petey!noim ok just wanted 2 chat coz avent spoken 2 u 4 a long time-hope ur doin alrite.have good nit at js love ya am.x,2269,train,No,No,No
+ham,0,0,Message from . I am at Truro Hospital on ext. You can phone me here. as I have a phone by my side,1441,train,No,No,No
+ham,0,0,I'm not. She lip synced with shangela.,1500,train,No,No,No
+ham,0,0,"If you want to mapquest it or something look up ""usf dogwood drive"", that's the tiny street where the parking lot is",5252,test,No,No,No
+ham,0,0,Was just about to ask. Will keep this one. Maybe that's why you didn't get all the messages we sent you on glo,3340,train,No,No,No
+ham,0,0,"Aight, sounds good. When do you want me to come down?",807,train,No,No,No
+ham,0,0,"Feb &lt;#&gt; is ""I LOVE U"" day. Send dis to all ur ""VALUED FRNDS"" evn me. If 3 comes back u'll gt married d person u luv! If u ignore dis u will lose ur luv 4 Evr",4355,val,No,No,No
+ham,0,0,"It could work, I hope soI am sure that we'll reach a decision at the next meeting",4669,val,No,No,No
+ham,0,0,"Wnevr i wana fal in luv vth my books, My bed fals in luv vth me..!'' . Yen madodu, nav pretsorginta, nammanna pretsovru important alwa....!!:) Gud eveB-).",3899,train,No,No,No
+ham,0,0,Aight do you still want to get money,4398,val,No,No,No
+ham,0,0,"Aight, you close by or still down around alex's place?",3537,train,No,No,No
+ham,0,0,Shant disturb u anymore... Jia you...,3418,train,No,No,No
+ham,0,0,"Sorry, I will call later..I am in a meeting..",2226,train,No,No,No
+ham,0,0,"Geeeee ... Your internet is really bad today, eh ?",1195,train,No,No,No
+ham,0,0,Lmao ok I wont be needing u to do my hair anymore.,1091,train,No,No,No
+ham,0,0,"The sign of maturity is not when we start saying big things.. But actually it is, when we start understanding small things... *HAVE A NICE EVENING* BSLVYL",957,train,No,No,No
+ham,0,0,Today is ACCEPT DAY..U Accept me as?,5071,test,No,No,No
+ham,0,0,"HEY BABE! FAR 2 SPUN-OUT 2 SPK AT DA MO... DEAD 2 DA WRLD. BEEN SLEEPING ON DA SOFA ALL DAY, HAD A COOL NYTHO, TX 4 FONIN HON, CALL 2MWEN IM BK FRMCLOUD 9! J X",504,train,No,No,No
+ham,0,0,I think steyn surely get one wicket:),3239,train,No,No,No
+ham,0,0,No b4 Thursday,4720,val,No,No,No
+ham,0,0,Ok c ü then.,1423,train,No,No,No
+ham,0,0,When can ü come out?,2891,train,No,No,No
+ham,0,0,Speaking of does he have any cash yet?,762,train,No,No,No
+ham,0,0,Poor girl can't go one day lmao,1016,train,No,No,No
+ham,0,0,I think it's all still in my car,4833,val,No,No,No
+ham,0,0,"Fair enough, anything going on?",4414,val,No,No,No
+ham,0,0,Okay but i thought you were the expert,4572,val,No,No,No
+ham,0,0,Have a great trip to India. And bring the light to everyone not just with the project but with everyone that is lucky to see you smile. Bye. Abiola,5065,test,No,No,No
+ham,0,0,Aiyar sorry lor forgot 2 tell u...,1325,train,No,No,No
+ham,0,0,Do you know where my lab goggles went,1831,train,No,No,No
+ham,0,0,Moji just informed me that you saved our lives. Thanks.,3754,train,No,No,No
+ham,0,0,I wont get concentration dear you know you are my mind and everything :-),2370,train,No,No,No
+ham,0,0,You getting back any time soon?,269,train,No,No,No
+ham,0,0,Why tired what special there you had,2113,train,No,No,No
+ham,0,0,Then i buy.,92,train,No,No,No
+ham,0,0,Ok. C u then.,3299,train,No,No,No
+ham,0,0,Now get step 2 outta the way. Congrats again.,3193,train,No,No,No
+ham,0,0,S:-)kallis wont play in first two odi:-),4094,train,No,No,No
+ham,0,0,"Text me when you get off, don't call, my phones having problems",2918,train,No,No,No
+ham,0,0,Thank you princess! You are so sexy...,734,train,No,No,No
+ham,0,0,Well then you have a great weekend!,4494,val,No,No,No
+ham,0,0,Hi i won't b ard 4 christmas. But do enjoy n merry x'mas.,2063,train,No,No,No
+ham,0,0,Yar lor... How u noe? U used dat route too?,1686,train,No,No,No
+ham,0,0,No rushing. I'm not working. I'm in school so if we rush we go hungry.,5119,test,No,No,No
+ham,0,0,"Awesome, I remember the last time we got somebody high for the first time with diesel :V",4154,train,No,No,No
+ham,0,0,What u talking bout early morning? It's almost noon where your at!,1471,train,No,No,No
+ham,0,0,You're not sure that I'm not trying to make xavier smoke because I don't want to smoke after being told I smoke too much?,3355,train,No,No,No
+ham,0,0,R we going with the &lt;#&gt; bus?,1026,train,No,No,No
+ham,0,0,"Good afternoon sexy buns! How goes the job search ? I wake and you are my first thought as always, my love. I wish your fine and happy and know I adore you!",442,train,No,No,No
+ham,0,0,Have you had a good day? Mine was really busy are you up to much tomorrow night?,278,train,No,No,No
+ham,0,0,"Right on brah, see you later",140,train,No,No,No
+ham,0,0,Ok.good,3796,train,No,No,No
+ham,0,0,I;m reaching in another 2 stops.,5236,test,No,No,No
+ham,0,0,Host-based IDPS for linux systems.,3189,train,No,No,No
+ham,0,0,I'll be late...,1100,train,No,No,No
+ham,0,0,Not a lot has happened here. Feels very quiet. Beth is at her aunts and charlie is working lots. Just me and helen in at the mo. How have you been?,1474,train,No,No,No
+ham,0,0,I will once i get home,1599,train,No,No,No
+ham,0,0,He like not v shock leh. Cos telling shuhui is like telling leona also. Like dat almost all know liao. He got ask me abt ur reaction lor.,1196,train,No,No,No
+ham,0,0,His frens go then he in lor. Not alone wif my mum n sis lor.,1076,train,No,No,No
+ham,0,0,I'm working technical support :)voice process.networking field.,2708,train,No,No,No
+ham,0,0,I'm working technical support :)voice process.,2708,test,No,No,No
+ham,0,0,"2 celebrate my bday, y else?",1996,train,No,No,No
+ham,0,0,If she takes enough to replace her loss her temp will reduce. And if you give her malaria meds now she will just vomit. Its a self limiting illness she has which means in a few days it will completely stop,475,train,No,No,No
+ham,0,0,Yes ammae....life takes lot of turns you can only sit and try to hold the steering...,4773,val,No,No,No
+ham,0,0,hiya hows it going in sunny africa? hope u r avin a good time. give that big old silver back a big kiss from me.,3776,train,No,No,No
+ham,0,0,We have all rounder:)so not required:),4903,test,No,No,No
+ham,0,0,U buy newspapers already?,522,train,No,No,No
+ham,0,0,Aah bless! How's your arm?,4316,train,No,No,No
+ham,0,0,"Multiply the numbers independently and count decimal points then, for the division, push the decimal places like i showed you.",722,train,No,No,No
+ham,0,0,"Wen u miss someone, the person is definitely special for u..... But if the person is so special, why to miss them, just Keep-in-touch gdeve..",5255,test,No,No,No
+ham,0,0,He also knows about lunch menu only da. . I know,2057,train,No,No,No
+ham,0,0,Oh oh... Den muz change plan liao... Go back have to yan jiu again...,1860,train,No,No,No
+ham,0,0,Why must we sit around and wait for summer days to celebrate. Such a magical sight when the worlds dressed in white. Oooooh let there be snow.,25,train,No,No,No
+ham,0,0,"No, I decided that only people who care about stuff vote and caring about stuff is for losers",194,train,No,No,No
+ham,0,0,Me fine..absolutly fine.dont worry!!!,690,train,No,No,No
+ham,0,0,Sounds great! Im going to sleep now. Have a good night!,502,train,No,No,No
+ham,0,0,Ok u can take me shopping when u get paid =D,964,train,No,No,No
+ham,0,0,Then we wait 4 u lor... No need 2 feel bad lar...,4050,train,No,No,No
+ham,0,0,"Its ok chikku, and its my 1 of favourite song..:-)",2585,train,No,No,No
+ham,0,0,Dear i have reache room,3218,train,No,No,No
+ham,0,0,I am waiting for your call sir.,4167,train,No,No,No
+ham,0,0,Dear got train and seat mine lower seat,2142,train,No,No,No
+ham,0,0,"Haha awesome, omw back now then",3,train,No,No,No
+ham,0,0,1 I don't have her number and 2 its gonna be a massive pain in the ass and i'd rather not get involved if that's possible,5147,test,No,No,No
+ham,0,0,Nutter. Cutter. Ctter. Cttergg. Cttargg. Ctargg. Ctagg. ie you,3115,train,No,No,No
+ham,0,0,Where r we meeting?,2067,train,No,No,No
+ham,0,0,Hi happy birthday. Hi hi hi hi hi hi hi,1009,train,No,No,No
+ham,0,0,Really dun bluff me leh... U sleep early too. Nite...,3585,train,No,No,No
+ham,0,0,Yeah whatever lol,4884,test,No,No,No
+ham,0,0,"No, I was trying it all weekend ;V",4322,train,No,No,No
+ham,0,0,"I've got ten bucks, jay is being noncomittal",3220,train,No,No,No
+ham,0,0,"Pls send me a comprehensive mail about who i'm paying, when and how much.",2238,train,No,No,No
+ham,0,0,Ok lor thanx... Ü in school?,784,train,No,No,No
+ham,0,0,Happy new years melody!,1129,train,No,No,No
+ham,0,0,Cramps stopped. Going back to sleep,1339,train,No,No,No
+ham,0,0,"Spoke with uncle john today. He strongly feels that you need to sacrifice to keep me here. He's going to call you. When he does, i beg you to just listen. Dont make any promises or make it clear things are not easy. And i need you to please let us work things out. As long as i keep expecting help, my creativity will be stifled so pls just keep him happy, no promises on your part.",4420,val,No,No,No
+ham,0,0,Oh shut it. Omg yesterday I had a dream that I had 2 kids both boys. I was so pissed. Not only about the kids but them being boys. I even told mark in my dream that he was changing diapers cause I'm not getting owed in the face.,2330,train,No,No,No
+ham,0,0,"Aight, text me tonight and we'll see what's up",4752,val,No,No,No
+ham,0,0,Sorry de i went to shop.,4582,val,No,No,No
+ham,0,0,"Today is ""song dedicated day.."" Which song will u dedicate for me? Send this to all ur valuable frnds but first rply me...",508,train,No,No,No
+ham,0,0,So i asked how's anthony. Dad. And your bf,2908,train,No,No,No
+ham,0,0,If you are not coughing then its nothing,3074,train,No,No,No
+ham,0,0,"Y cant u try new invention to fly..i'm not joking.,",1379,train,No,No,No
+ham,0,0,"Total disappointment, when I texted you was the craziest shit got :(",2364,train,No,No,No
+ham,0,0,You want to go?,2492,train,No,No,No
+ham,0,0,From tomorrow onwards eve 6 to 3 work.,943,train,No,No,No
+ham,0,0,Oh ho. Is this the first time u use these type of words,1774,train,No,No,No
+ham,0,0,Oh ho. Is this the first time u use these type of words? But its not appreciated,1774,train,No,No,No
+ham,0,0,NOT MUCH NO FIGHTS. IT WAS A GOOD NITE!!,2572,train,No,No,No
+ham,0,0,Tiwary to rcb.battle between bang and kochi.,4665,val,No,No,No
+ham,0,0,I love u 2 babe! R u sure everything is alrite. Is he being an idiot? Txt bak girlie,4101,train,No,No,No
+ham,0,0,Not to worry. I'm sure you'll get it.,2553,train,No,No,No
+ham,0,0,Aiyah e rain like quite big leh. If drizzling i can at least run home.,287,train,No,No,No
+ham,0,0,"Sorry I flaked last night, shit's seriously goin down with my roommate, what you up to tonight?",4990,test,No,No,No
+ham,0,0,Hi dis is yijue i would be happy to work wif ü all for gek1510...,5030,test,No,No,No
+ham,0,0,Yep. I do like the pink furniture tho.,3636,train,No,No,No
+ham,0,0,I dont understand your message.,893,train,No,No,No
+ham,0,0,So u workin overtime nigpun?,1691,train,No,No,No
+ham,0,0,Sian... Aft meeting supervisor got work 2 do liao... U working now?,2174,train,No,No,No
+ham,0,0,Eat jap done oso aft ur lect wat... Ü got lect at 12 rite...,3012,train,No,No,No
+ham,0,0,So when do you wanna gym?,1168,train,No,No,No
+ham,0,0,I'm freezing and craving ice. Fml,5027,test,No,No,No
+ham,0,0,Dude we should go sup again,5137,test,No,No,No
+ham,0,0,But we havent got da topic yet rite?,65,train,No,No,No
+ham,0,0,"Haha awesome, I've been to 4u a couple times. Who all's coming?",1043,train,No,No,No
+ham,0,0,"Well, I meant as opposed to my drunken night of before",1223,train,No,No,No
+ham,0,0,Yo theres no class tmrw right?,3838,train,No,No,No
+ham,0,0,Is there any movie theatre i can go to and watch unlimited movies and just pay once?,2499,train,No,No,No
+ham,0,0,No wonder... Cos i dun rem seeing a silver car... But i thk i saw a black one...,382,train,No,No,No
+ham,0,0,I'm in class. Will holla later,4654,val,No,No,No
+ham,0,0,I not busy juz dun wan 2 go so early.. Hee..,2098,train,No,No,No
+ham,0,0,"My sister in law, hope you are having a great month. Just saying hey. Abiola",5110,test,No,No,No
+ham,0,0,Ok then no need to tell me anything i am going to sleep good night,1917,train,No,No,No
+ham,0,0,4 oclock at mine. Just to bash out a flat plan.,563,train,No,No,No
+ham,0,0,Pls dont forget to study,2029,train,No,No,No
+ham,0,0,"Sorry,in meeting I'll call later",2270,train,No,No,No
+ham,0,0,At 7 we will go ok na.,1688,train,No,No,No
+ham,0,0,Yup i've finished c ü there...,4580,val,No,No,No
+ham,0,0,Goin to workout lor... Muz lose e fats...,4943,test,No,No,No
+ham,0,0,"Yup, no need. I'll jus wait 4 e rain 2 stop.",1524,train,No,No,No
+ham,0,0,ALSO TELL HIM I SAID HAPPY BIRTHDAY,4976,test,No,No,No
+ham,0,0,"THATS ALRITE GIRL, U KNOW GAIL IS NEVA WRONG!!TAKE CARE SWEET AND DONT WORRY.C U L8TR HUN!LOVE Yaxxx",3071,train,No,No,No
+ham,0,0,Aight ill get on fb in a couple minutes,4645,val,No,No,No
+ham,0,0,Spending new years with my brother and his family. Lets plan to meet next week. Are you ready to be spoiled? :),146,train,No,No,No
+ham,0,0,Dear where you. Call me,3587,train,No,No,No
+ham,0,0,There is a first time for everything :),4577,val,No,No,No
+ham,0,0,That means from february to april i'll be getting a place to stay down there so i don't have to hustle back and forth during audition season as i have since my sister moved away from harlem.,1538,train,No,No,No
+ham,0,0,Tell them the drug dealer's getting impatient,5184,test,No,No,No
+ham,0,0,Oh just getting even with u.... u?,2424,train,No,No,No
+ham,0,0,Then u go back urself lor...,695,train,No,No,No
+ham,0,0,You sure your neighbors didnt pick it up,222,train,No,No,No
+ham,0,0,"Sorry to trouble u again. Can buy 4d for my dad again? 1405, 1680, 1843. All 2 big 1 small, sat n sun. Thanx.",3862,train,No,No,No
+ham,0,0,K.:)do it at evening da:)urgent:),2144,train,No,No,No
+ham,0,0,"Wow ... I love you sooo much, you know ? I can barely stand it ! I wonder how your day goes and if you are well, my love ... I think of you and miss you",5140,test,No,No,No
+ham,0,0,Same to u...,2987,train,No,No,No
+ham,0,0,"Dad wanted to talk about the apartment so I got a late start, omw now",3877,train,No,No,No
+ham,0,0,"Alright we'll bring it to you, see you in like &lt;#&gt; mins",7,train,No,No,No
+ham,0,0,No my mum went 2 dentist.,1698,train,No,No,No
+ham,0,0,Even i cant close my eyes you are in me our vava playing umma :-D,474,train,No,No,No
+ham,0,0,i can call in &lt;#&gt; min if thats ok,4451,val,No,No,No
+ham,0,0,Tessy..pls do me a favor. Pls convey my birthday wishes to Nimya..pls dnt forget it.,557,train,No,No,No
+ham,0,0,Tessy..pls do me a favor. Pls convey my birthday wishes to Nimya..pls dnt forget it. Today is her birthday Shijas,557,train,No,No,No
+ham,0,0,"Ya, told..she was asking wats matter?",3798,train,No,No,No
+ham,0,0,"If you're still up, maybe leave the credit card so I can get gas when I get back like he told me to",552,train,No,No,No
+ham,0,0,I'm not coming home 4 dinner.,3565,train,No,No,No
+ham,0,0,I wan but too early lei... Me outside now wun b home so early... Neva mind then...,5041,test,No,No,No
+ham,0,0,I jus reached home. I go bathe first. But my sis using net tell u when she finishes k...,1751,train,No,No,No
+ham,0,0,"Oh, the grand is having a bit of a party but it doesn't mention any cover charge so it's probably first come first served",4507,val,No,No,No
+ham,0,0,Are you in castor? You need to see something,4296,train,No,No,No
+ham,0,0,"Hey sorry I didntgive ya a a bellearlier hunny,just been in bedbut mite go 2 thepub l8tr if uwana mt up?loads a luv Jenxxx.",771,train,No,No,No
+ham,0,0,i felt so...not any conveying reason.. Ese he... What about me?,848,train,No,No,No
+ham,0,0,"Very hurting n meaningful lines ever: ""I compromised everything for my love, But at d end my love compromised me for everything:-("".. Gud mornin:-)",1520,train,No,No,No
+ham,0,0,By monday next week. Give me the full gist,3641,train,No,No,No
+ham,0,0,Unni thank you dear for the recharge..Rakhesh,3043,train,No,No,No
+ham,0,0,I'm at work. Please call,184,train,No,No,No
+ham,0,0,Yup it's at paragon... I havent decided whether 2 cut yet... Hee...,1728,train,No,No,No
+ham,0,0,Dear :-/ why you mood off. I cant drive so i brother to drive,236,train,No,No,No
+ham,0,0,Sorry. You never hear unless you book it. One was kinda a joke--thet were really looking for skinny white girls. The other was one line--you can only do so much on camera with that. Something like that they're casting on the look.,4793,val,No,No,No
+ham,0,0,I will reach ur home in 10 minutes..lets meet..,4424,val,No,No,No
+ham,0,0,"Haha, that was the first person I was gonna ask",4585,val,No,No,No
+ham,0,0,No no. I will check all rooms befor activitiesthats required,958,train,No,No,No
+ham,0,0,No no. I will check all rooms befor activities,958,train,No,No,No
+ham,0,0,Also hi wesley how've you been,341,train,No,No,No
+ham,0,0,I fetch yun or u fetch?,4601,val,No,No,No
+ham,0,0,"Also north carolina and texas atm, you would just go to the gre site and pay for the test results to be sent.",2051,train,No,No,No
+ham,0,0,Gibbs unsold.mike hussey,1692,train,No,No,No
+ham,0,0,Same as kallis dismissial in 2nd test:-).,4226,train,No,No,No
+ham,0,0,"Hi, wkend ok but journey terrible. Wk not good as have huge back log of marking to do",4828,val,No,No,No
+ham,0,0,"House-Maid is the murderer, coz the man was murdered on &lt;#&gt; th January.. As public holiday all govt.instituitions are closed,including post office..understand?",480,train,No,No,No
+ham,0,0,"I'm a guy, browsin is compulsory",419,train,No,No,No
+ham,0,0,I always chat with you. In fact i need money can you raise me?,3885,train,No,No,No
+ham,0,0,No just send to you. Bec you in temple na.,2337,train,No,No,No
+ham,0,0,Ok. She'll be ok. I guess,1177,train,No,No,No
+ham,0,0,Its a site to simulate the test. It just gives you very tough questions to test your readiness.,2998,train,No,No,No
+ham,0,0,Yes just finished watching days of our lives. I love it.,2430,train,No,No,No
+ham,0,0,Buy one egg for me da..please:),1624,train,No,No,No
+ham,0,0,Just sleeping..and surfing.free time,3864,train,No,No,No
+ham,0,0,Yes when is the appt again?,2925,train,No,No,No
+ham,0,0,Wish i were with you now!,2751,train,No,No,No
+ham,0,0,Shall i ask one thing if you dont mistake me.,1309,train,No,No,No
+ham,0,0,Sounds like a plan! Cardiff is still here and still cold! I'm sitting on the radiator!,1504,train,No,No,No
+ham,0,0,What is this 'hex' place you talk of? Explain!,4166,train,No,No,No
+ham,0,0,Mind blastin.. No more Tsunamis will occur from now on.. Rajnikant stopped swimming in Indian Ocean..:-D,1542,train,No,No,No
+ham,0,0,Not sure I have the stomach for it ...,4306,train,No,No,No
+ham,0,0,"Aight, tomorrow around &lt;#&gt; it is",925,train,No,No,No
+ham,0,0,Just send a text. We'll skype later.,4099,train,No,No,No
+ham,0,0,Thanks for this hope you had a good day today,5200,test,No,No,No
+ham,0,0,"LOOK AT AMY URE A BEAUTIFUL, INTELLIGENT WOMAN AND I LIKE U A LOT. I KNOW U DONT LIKE ME LIKE THAT SO DONT WORRY.",2549,train,No,No,No
+ham,0,0,Ok lar i double check wif da hair dresser already he said wun cut v short. He said will cut until i look nice.,2409,train,No,No,No
+ham,0,0,Yes. They replied my mail. I'm going to the management office later. Plus will in to bank later also.or on wednesday.,2871,train,No,No,No
+ham,0,0,Or ill be a little closer like at the bus stop on the same street,1750,train,No,No,No
+ham,0,0,Reading gud habit.. Nan bari hudgi yorge pataistha ertini kano:-),2439,train,No,No,No
+ham,0,0,"Aiyo... U always c our ex one... I dunno abt mei, she haven reply... First time u reply so fast... Y so lucky not workin huh, got bao by ur sugardad ah...gee..",3395,train,No,No,No
+ham,0,0,"Oh, then your phone phoned me but it disconnected",2239,train,No,No,No
+ham,0,0,I love you. You set my soul on fire. It is not just a spark. But it is a flame. A big rawring flame. XoXo,685,train,No,No,No
+ham,0,0,Genius what's up. How your brother. Pls send his number to my skype.,3102,train,No,No,No
+ham,0,0,No it was cancelled yeah baby! Well that sounds important so i understand my darlin give me a ring later on this fone love Kate x,1733,train,No,No,No
+ham,0,0,I guess it is useless calling u 4 something important.,4489,val,No,No,No
+ham,0,0,Jason says it's cool if we pick some up from his place in like an hour,1843,train,No,No,No
+ham,0,0,I am going to sao mu today. Will be done only at 12,1812,train,No,No,No
+ham,0,0,Just got to &lt;#&gt;,3132,train,No,No,No
+ham,0,0,So ü'll be submitting da project tmr rite?,2253,train,No,No,No
+ham,0,0,Congratulations ore mo owo re wa. Enjoy it and i wish you many happy moments to and fro wherever you go,5327,test,No,No,No
+ham,0,0,"K, wait chikku..il send aftr &lt;#&gt; mins",4593,val,No,No,No
+ham,0,0,"Do whatever you want. You know what the rules are. We had a talk earlier this week about what had to start happening, you showing responsibility. Yet, every week it's can i bend the rule this way? What about that way? Do whatever. I'm tired of having thia same argument with you every week. And a &lt;#&gt; movie DOESNT inlude the previews. You're still getting in after 1.",3282,train,No,No,No
+ham,0,0,Have you emigrated or something? Ok maybe 5.30 was a bit hopeful...,2348,train,No,No,No
+ham,0,0,Not planned yet :)going to join company on jan 5 only.don know what will happen after that.,2012,train,No,No,No
+ham,0,0,I am not having her number sir,3731,train,No,No,No
+ham,0,0,Good evening! this is roger. How are you?,1709,train,No,No,No
+ham,0,0,"Argh my 3g is spotty, anyway the only thing I remember from the research we did was that province and sterling were the only problem-free places we looked at",183,train,No,No,No
+ham,0,0,I am late. I will be there by 3,4411,val,No,No,No
+ham,0,0,Ü wait 4 me in sch i finish ard 5..,1278,train,No,No,No
+ham,0,0,Should I be stalking u?,3923,train,No,No,No
+ham,0,0,Jus finish watching tv... U?,5113,test,No,No,No
+ham,0,0,Where you. What happen,5259,test,No,No,No
+ham,0,0,Hey pple...$700 or $900 for 5 nights...Excellent location wif breakfast hamper!!!,3986,train,No,No,No
+ham,0,0,But i dint slept in afternoon.,1279,train,No,No,No
+ham,0,0,Well. You know what i mean. Texting,758,train,No,No,No
+ham,0,0,Where are you ? You said you would be here when I woke ... :-(,227,train,No,No,No
+ham,0,0,Good. No swimsuit allowed :),4402,val,No,No,No
+ham,0,0,I'm home.,2934,train,No,No,No
+ham,0,0,Thts wat Wright Brother did to fly..,2241,train,No,No,No
+ham,0,0,I got your back! Do you have any dislikes in bed?,5080,test,No,No,No
+ham,0,0,And do you have any one that can teach me how to ship cars.,2480,train,No,No,No
+ham,0,0,Pls help me tell sura that i'm expecting a battery from hont. And that if should pls send me a message about how to download movies. Thanks,2794,train,No,No,No
+ham,0,0,Speak only when you feel your words are better than the silence... Gud mrng:-),268,train,No,No,No
+ham,0,0,Where are you ? What do you do ? How can you stand to be away from me ? Doesn't your heart ache without me ? Don't you wonder of me ? Don't you crave me ?,1190,train,No,No,No
+ham,0,0,Eh den sat u book e kb liao huh...,4001,train,No,No,No
+ham,0,0,I'll talk to the others and probably just come early tomorrow then,320,train,No,No,No
+ham,0,0,I have a rather prominent bite mark on my right cheek,4173,train,No,No,No
+ham,0,0,what I meant to say is cant wait to see u again getting bored of this bridgwater banter,1157,train,No,No,No
+ham,0,0,Jos ask if u wana meet up?,4321,train,No,No,No
+ham,0,0,Nooooooo I'm gonna be bored to death all day. Cable and internet outage.,1982,train,No,No,No
+ham,0,0,Ha! I wouldn't say that I just didn't read anything into way u seemed. I don't like 2 be judgemental....i save that for fridays in the pub!,1499,train,No,No,No
+ham,0,0,Am okay. Will soon be over. All the best,4333,train,No,No,No
+ham,0,0,If you're thinking of lifting me one then no.,1836,train,No,No,No
+ham,0,0,Still in customer place,3322,train,No,No,No
+ham,0,0,"What do u reckon as need 2 arrange transport if u can't do it, thanks",3387,train,No,No,No
+ham,0,0,Thinking of u ;) x,4367,val,No,No,No
+ham,0,0,I tot it's my group mate... Lucky i havent reply... Wat time do ü need to leave...,2601,train,No,No,No
+ham,0,0,"Hiya, sorry didn't hav signal. I haven't seen or heard from and neither has, which is unusual in itself! I'll put on the case and get him to sort it out! Hugs and snogs.",4472,val,No,No,No
+ham,0,0,"see you then, we're all christmassy here!",3032,train,No,No,No
+ham,0,0,5000 ISH MINUTES WAS 5 MINUTES AGO. WTF.,1137,train,No,No,No
+ham,0,0,Meanwhile in the shit suite: xavier decided to give us &lt;#&gt; seconds of warning that samantha was coming over and is playing jay's guitar to impress her or some shit. Also I don't think doug realizes I don't live here anymore,1373,train,No,No,No
+ham,0,0,Stupid auto correct on my phone,1787,train,No,No,No
+ham,0,0,Okbeautiful..,4387,val,No,No,No
+ham,0,0,I dont know oh. Hopefully this month.,4007,train,No,No,No
+ham,0,0,"There'll be a minor shindig at my place later tonight, you interested?",3468,train,No,No,No
+ham,0,0,He needs to stop going to bed and make with the dealing,3821,train,No,No,No

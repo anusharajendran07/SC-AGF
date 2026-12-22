@@ -1,0 +1,2606 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IntelliFusionGuard — Smishing Intelligence</title>
+<style>
+:root{
+  --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,Helvetica,Arial,sans-serif;
+  --font-mono:"Cascadia Code","JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --radius-sm:8px;--radius:12px;--radius-lg:16px;--radius-xl:20px;
+  /* Light Theme — Porcelain & Slate */
+  --bg:#f4f5f8;
+  --bg-grad:radial-gradient(900px 420px at 18% -10%,rgba(59,91,219,.08),transparent 60%),
+            radial-gradient(700px 380px at 88% 0%,rgba(16,185,129,.06),transparent 58%);
+  --surface:#ffffff;
+  --surface-2:#f8f9fc;
+  --surface-3:#eef1f6;
+  --side:#0e1117;
+  --side-border:rgba(255,255,255,.07);
+  --side-ink:#9ca3af;
+  --side-hover:rgba(255,255,255,.06);
+  --side-active:rgba(99,132,255,.15);
+  --side-active-ink:#ffffff;
+  --ink:#0f172a;
+  --ink-2:#334155;
+  --mute:#64748b;
+  --line:rgba(15,23,42,.08);
+  --line-strong:rgba(15,23,42,.14);
+  --acc:#2f5bff;
+  --acc-hover:#2047e5;
+  --acc-soft:rgba(47,91,255,.10);
+  --acc-ring:rgba(47,91,255,.22);
+  --ok:#059669;--ok-soft:rgba(5,150,105,.10);--ok-line:rgba(5,150,105,.24);
+  --bad:#e11d48;--bad-soft:rgba(225,29,72,.09);--bad-line:rgba(225,29,72,.24);
+  --warn:#d97706;--warn-soft:rgba(217,119,6,.11);--warn-line:rgba(217,119,6,.28);
+  --req:#d97706;--press:#e11d48;--tone:#2f5bff;
+  --topbar:rgba(244,245,248,.82);
+  --shadow-xs:0 1px 2px rgba(15,23,42,.04);
+  --shadow:0 1px 2px rgba(15,23,42,.04),0 8px 24px -6px rgba(15,23,42,.07);
+  --shadow-lg:0 20px 50px -16px rgba(15,23,42,.18);
+}
+html[data-theme="dark"]{
+  /* Dark Theme — Obsidian & Graphite */
+  --bg:#090b10;
+  --bg-grad:radial-gradient(900px 440px at 14% -8%,rgba(99,132,255,.13),transparent 58%),
+            radial-gradient(760px 400px at 90% -4%,rgba(45,212,191,.07),transparent 56%);
+  --surface:#10131b;
+  --surface-2:#151924;
+  --surface-3:#1c2130;
+  --side:#07090d;
+  --side-border:rgba(255,255,255,.06);
+  --side-ink:#8d96aa;
+  --side-hover:rgba(255,255,255,.05);
+  --side-active:rgba(104,132,255,.16);
+  --side-active-ink:#f8fafc;
+  --ink:#eef1f7;
+  --ink-2:#c7cfde;
+  --mute:#858fa3;
+  --line:rgba(255,255,255,.075);
+  --line-strong:rgba(255,255,255,.13);
+  --acc:#6884ff;
+  --acc-hover:#7c95ff;
+  --acc-soft:rgba(104,132,255,.14);
+  --acc-ring:rgba(104,132,255,.28);
+  --ok:#34d399;--ok-soft:rgba(52,211,153,.11);--ok-line:rgba(52,211,153,.28);
+  --bad:#fb7185;--bad-soft:rgba(251,113,133,.11);--bad-line:rgba(251,113,133,.28);
+  --warn:#fbbf24;--warn-soft:rgba(251,191,36,.11);--warn-line:rgba(251,191,36,.28);
+  --req:#fbbf24;--press:#fb7185;--tone:#6884ff;
+  --topbar:rgba(9,11,16,.78);
+  --shadow-xs:0 1px 2px rgba(0,0,0,.35);
+  --shadow:0 1px 0 rgba(255,255,255,.03) inset,0 12px 32px -12px rgba(0,0,0,.55);
+  --shadow-lg:0 24px 64px -18px rgba(0,0,0,.78);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background-color:var(--bg);
+  background-image:var(--bg-grad);
+  background-attachment:fixed;
+  color:var(--ink);
+  font:14px/1.55 var(--font-sans);
+  min-height:100vh;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+::selection{background:var(--acc-soft);color:var(--ink)}
+h1,h2,h3,h4{margin:0;line-height:1.25;letter-spacing:-.022em}
+h1{font-size:1.38rem;font-weight:720}
+h2{font-size:1.12rem;font-weight:680}
+h3{font-size:.95rem;font-weight:660}
+.mute{color:var(--mute)}
+.ink2{color:var(--ink-2)}
+.sm{font-size:.82rem}
+.xs{font-size:.73rem}
+.mono{font-family:var(--font-mono)}
+.eyebrow{
+  font-size:.69rem;font-weight:700;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--mute);
+}
+kbd{
+  display:inline-flex;align-items:center;padding:1px 5px;border-radius:5px;
+  font:600 .67rem/1.3 var(--font-mono);
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22);color:inherit;
+}
+.ghost kbd, .kbd-soft{
+  background:var(--surface-3);border-color:var(--line-strong);color:var(--mute);
+}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.anim-in{animation:fadeUp .22s ease-out both}
+
+/* Scrollbar polish */
+::-webkit-scrollbar{width:8px;height:8px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:999px}
+::-webkit-scrollbar-thumb:hover{background:var(--mute)}
+
+/* Buttons */
+button{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  background:var(--acc);border:1px solid transparent;color:#fff;
+  border-radius:10px;padding:9px 15px;font:600 .85rem/1.2 var(--font-sans);
+  cursor:pointer;white-space:nowrap;
+  transition:background .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease,transform .08s ease;
+}
+button svg{width:15px;height:15px;flex:none}
+button:hover:not(:disabled){background:var(--acc-hover);box-shadow:0 4px 14px -4px var(--acc-ring)}
+button:active:not(:disabled){transform:translateY(.5px)}
+button.primary-lg{
+  padding:11px 20px;font-size:.9rem;border-radius:11px;
+  background:linear-gradient(135deg,#5a78ff 0%,#3556ff 60%,#2846e6 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 10px 24px -8px rgba(59,91,255,.55);
+}
+button.primary-lg:hover:not(:disabled){
+  background:linear-gradient(135deg,#6885ff 0%,#4262ff 60%,#3150f2 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 12px 28px -8px rgba(59,91,255,.68);
+}
+button.primary-lg kbd{background:rgba(0,0,0,.22);border-color:rgba(255,255,255,.18);color:rgba(255,255,255,.9)}
+button.ghost{background:var(--surface-2);border-color:var(--line-strong);color:var(--ink-2)}
+button.ghost:hover:not(:disabled){background:var(--surface-3);border-color:var(--line-strong);color:var(--ink);box-shadow:none}
+button.quiet{background:transparent;border-color:transparent;color:var(--mute);padding:6px 9px}
+button.quiet:hover:not(:disabled){background:var(--surface-3);color:var(--ink);box-shadow:none}
+button.soft{background:var(--acc-soft);color:var(--acc);border-color:transparent}
+button.soft:hover:not(:disabled){background:var(--acc-ring);box-shadow:none}
+button.danger-ghost{background:transparent;border-color:var(--line);color:var(--bad)}
+button.danger-ghost:hover:not(:disabled){background:var(--bad-soft);border-color:var(--bad-line);box-shadow:none}
+button.sm-btn{padding:6px 10px;font-size:.78rem;border-radius:8px;gap:5px}
+button.sm-btn svg{width:13px;height:13px}
+button:disabled{opacity:.48;cursor:not-allowed;box-shadow:none}
+
+input,textarea,select{
+  width:100%;background:var(--surface-2);border:1px solid var(--line-strong);color:var(--ink);
+  border-radius:10px;padding:10px 12px;font:14px/1.5 var(--font-sans);
+  transition:border-color .15s,box-shadow .15s,background .15s;
+}
+input::placeholder,textarea::placeholder{color:var(--mute);opacity:.78}
+input:focus,textarea:focus,select:focus{
+  background:var(--surface);border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft);outline:none;
+}
+textarea{resize:vertical}
+
+/* Elevated Cards */
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-lg);
+  padding:20px;
+  box-shadow:var(--shadow);
+  margin-bottom:16px;
+  transition:border-color .18s ease;
+}
+html[data-theme="dark"] .card{
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.045),0 14px 36px -14px rgba(0,0,0,.62);
+}
+.card-tight{padding:16px 18px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+/* Auth Split Layout */
+#auth-wrap{
+  min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+}
+.auth-shell{
+  width:100%;max-width:860px;display:grid;grid-template-columns:1.05fr 1fr;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-xl);
+  overflow:hidden;box-shadow:var(--shadow-lg);
+}
+.auth-hero{
+  padding:38px 34px;
+  background:
+    radial-gradient(500px 300px at 20% 10%,rgba(104,132,255,.32),transparent 65%),
+    radial-gradient(400px 260px at 90% 95%,rgba(45,212,191,.22),transparent 60%),
+    linear-gradient(160deg,#0b0e16 0%,#121827 100%);
+  color:#f1f5f9;display:flex;flex-direction:column;justify-content:space-between;gap:28px;
+}
+.auth-hero h2{font-size:1.52rem;letter-spacing:-.028em;line-height:1.22;color:#fff;margin-top:16px}
+.auth-hero p{color:#9aa6be;font-size:.88rem;margin:10px 0 0;line-height:1.6}
+.hero-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.hero-list li{display:flex;align-items:flex-start;gap:11px;font-size:.83rem;color:#cbd5e1}
+.hero-list .ico{
+  width:28px;height:28px;border-radius:8px;flex:none;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.10);
+  display:grid;place-items:center;color:#93b4ff;
+}
+.hero-list svg{width:14px;height:14px}
+.auth-pane{padding:38px 34px;display:flex;flex-direction:column;justify-content:center}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,#4f6bff 0%,#2563eb 55%,#0ea5a4 100%);
+  color:#fff;display:grid;place-items:center;
+  box-shadow:0 8px 20px -6px rgba(47,91,255,.55);
+}
+.brand-mark svg{width:20px;height:20px}
+.auth-tabs{
+  display:grid;grid-template-columns:1fr 1fr;gap:4px;
+  background:var(--surface-3);padding:4px;border-radius:10px;margin:0 0 18px;
+}
+.auth-tabs button{
+  background:transparent;color:var(--mute);padding:8px 10px;border-radius:7px;font-size:.83rem;
+}
+.auth-tabs button:hover{background:transparent;color:var(--ink);box-shadow:none}
+.auth-tabs button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-xs)}
+#auth-form{display:grid;gap:11px}
+.pw-wrap{position:relative}
+.pw-wrap input{padding-right:62px}
+.pw-toggle{
+  position:absolute;right:6px;top:50%;transform:translateY(-50%);
+  background:transparent;color:var(--mute);padding:5px 8px;font-size:.75rem;border-radius:7px;
+}
+.pw-toggle:hover{background:var(--surface-3);color:var(--ink);box-shadow:none}
+#err{color:var(--bad);font-size:.82rem;min-height:18px;margin-top:2px}
+@media(max-width:760px){.auth-shell{grid-template-columns:1fr}.auth-hero{display:none}}
+
+/* Main App Shell */
+#app{display:none;grid-template-columns:246px minmax(0,1fr);min-height:100vh}
+aside{
+  background:var(--side);color:#fff;padding:18px 12px;
+  display:flex;flex-direction:column;gap:6px;
+  position:sticky;top:0;height:100vh;
+  border-right:1px solid var(--side-border);
+}
+.side-brand{display:flex;align-items:center;gap:10px;padding:4px 8px 18px}
+.side-brand .brand-mark{width:32px;height:32px;border-radius:9px}
+.side-brand .brand-mark svg{width:17px;height:17px}
+.side-title{font-weight:720;font-size:.96rem;letter-spacing:-.02em;color:#f8fafc;line-height:1.15}
+.side-ver{font-size:.69rem;color:#7d879b;font-family:var(--font-mono)}
+.side-section-label{
+  padding:8px 10px 4px;font-size:.65rem;font-weight:700;letter-spacing:.09em;
+  text-transform:uppercase;color:#626c80;
+}
+#nav{display:flex;flex-direction:column;gap:2px}
+#nav button{
+  position:relative;
+  background:transparent;color:var(--side-ink);justify-content:flex-start;gap:10px;
+  padding:9px 11px;border-radius:9px;font-weight:540;font-size:.85rem;border:0;width:100%;
+}
+#nav button svg{width:16px;height:16px;opacity:.75}
+#nav button:hover{background:var(--side-hover);color:#e5e7eb;box-shadow:none}
+#nav button:hover svg{opacity:1}
+#nav button.on{background:var(--side-active);color:var(--side-active-ink);font-weight:620;box-shadow:none}
+#nav button.on svg{opacity:1;color:#8aa4ff}
+#nav button.on::before{
+  content:"";position:absolute;left:-12px;top:7px;bottom:7px;width:3px;
+  border-radius:0 3px 3px 0;background:#6884ff;
+}
+.side-foot{
+  margin-top:auto;padding-top:12px;border-top:1px solid var(--side-border);display:grid;gap:8px;
+}
+.user-pill{
+  display:flex;align-items:center;gap:10px;padding:8px;border-radius:10px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);
+}
+.avatar{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,#6884ff,#2dd4bf);
+  display:grid;place-items:center;font-weight:750;font-size:.8rem;color:#0b0e16;flex:none;
+}
+.side-actions{display:flex;gap:6px}
+.side-actions button{
+  flex:1;background:rgba(255,255,255,.05);color:#cbd5e1;
+  border:1px solid rgba(255,255,255,.06);padding:7px 8px;font-size:.77rem;border-radius:8px;
+}
+.side-actions button:hover{background:rgba(255,255,255,.10);color:#fff;box-shadow:none}
+
+/* Main Column & Frosted Topbar */
+.main-col{display:flex;flex-direction:column;min-width:0}
+header.top{
+  position:sticky;top:0;z-index:20;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+  padding:15px clamp(18px,3vw,34px);
+  background:var(--topbar);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.status-pill{
+  display:inline-flex;align-items:center;gap:8px;padding:5px 11px;border-radius:999px;
+  background:var(--surface);border:1px solid var(--line-strong);
+  font-size:.76rem;font-weight:620;color:var(--ink-2);box-shadow:var(--shadow-xs);
+}
+@keyframes livePulse{0%,100%{box-shadow:0 0 0 3px var(--ok-soft)}50%{box-shadow:0 0 0 6px rgba(52,211,153,.05)}}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--mute)}
+.status-pill.ok .dot{background:var(--ok);animation:livePulse 2.4s ease-in-out infinite}
+.status-pill.bad .dot{background:var(--bad);box-shadow:0 0 0 3px var(--bad-soft)}
+
+main{padding:22px clamp(18px,3vw,34px) 56px;max-width:1420px;width:100%}
+section{display:none}
+section.on{display:block;animation:fadeUp .2s ease-out both}
+
+/* Inspector 2-Column Workspace */
+.workspace{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);
+  gap:18px;align-items:start;
+}
+@media(max-width:1080px){.workspace{grid-template-columns:1fr}}
+
+/* Sample Pills — tuned so all 6 fit cleanly in one balanced row on desktop */
+.chips-wrap{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.chip{
+  background:var(--surface-2);color:var(--ink-2);
+  border:1px solid var(--line-strong);border-radius:999px;
+  padding:4px 9px;font-size:.72rem;font-weight:570;gap:5px;
+}
+.chip:hover:not(:disabled){
+  background:var(--acc-soft);border-color:var(--acc-ring);color:var(--acc);box-shadow:none;
+}
+
+/* Composer Textarea Shell */
+.composer-box{
+  background:var(--surface-2);border:1px solid var(--line-strong);border-radius:12px;
+  overflow:hidden;transition:border-color .15s,box-shadow .15s,background .15s;
+}
+.composer-box:focus-within{
+  background:var(--surface);border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft);
+}
+.composer-box textarea{
+  border:0;border-radius:0;background:transparent;box-shadow:none;
+  padding:13px 14px 8px;min-height:132px;font-size:.9rem;line-height:1.58;
+}
+.composer-box textarea:focus{box-shadow:none;background:transparent}
+.composer-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:7px 12px;border-top:1px solid var(--line);background:rgba(127,127,127,.03);
+}
+.char-bar{height:2px;background:var(--line);overflow:hidden}
+.char-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),#2dd4bf);transition:width .18s}
+
+/* Sleek Pill Toggle Switch (replaces harsh native white checkbox) */
+.chk-inline{
+  position:relative;display:inline-flex;align-items:center;gap:10px;font-size:.79rem;color:var(--mute);
+  cursor:pointer;margin:13px 0 15px;user-select:none;
+}
+.chk-inline input{
+  appearance:none;-webkit-appearance:none;width:32px;height:18px;border-radius:999px;flex:none;
+  background:var(--surface-3);border:1px solid var(--line-strong);position:relative;
+  margin:0;padding:0;cursor:pointer;transition:background .18s ease,border-color .18s ease;
+}
+.chk-inline input::after{
+  content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;
+  background:var(--mute);transition:transform .18s cubic-bezier(.22,1,.36,1),background .18s ease;
+}
+.chk-inline input:checked{background:var(--acc);border-color:var(--acc)}
+.chk-inline input:checked::after{transform:translateX(14px);background:#fff}
+
+/* Action Hierarchy */
+.action-bar{display:flex;flex-direction:column;gap:8px}
+.tool-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:6px;
+}
+.tool-strip button{
+  padding:8px 10px;font-size:.78rem;border-radius:9px;font-weight:580;
+}
+
+/* Custom Drag-Drop Zone (hides ugly native Choose File input) */
+.dropzone{
+  position:relative;display:flex;align-items:center;gap:12px;cursor:pointer;
+  border:1.5px dashed var(--line-strong);border-radius:12px;
+  padding:11px 14px;margin-top:14px;
+  background:var(--surface-2);transition:border-color .15s,background .15s,transform .1s;
+}
+.dropzone:hover,.dropzone.drag{border-color:var(--acc);background:var(--acc-soft)}
+.dropzone input[type="file"]{
+  position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;
+}
+.dz-ico{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:var(--surface-3);border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--acc);
+}
+.dz-ico svg{width:17px;height:17px}
+.dz-body{min-width:0;flex:1}
+.dz-title{font-size:.82rem;font-weight:620;color:var(--ink)}
+.dz-sub{font-size:.73rem;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dz-chip{
+  font-size:.7rem;font-weight:650;padding:3px 8px;border-radius:999px;
+  background:var(--surface);border:1px solid var(--line-strong);color:var(--mute);flex:none;
+}
+
+/* Alerts / Notices */
+.notice{
+  display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;
+  border:1px solid var(--warn-line);background:var(--warn-soft);color:var(--ink);
+  padding:10px 13px;border-radius:11px;margin:10px 0 0;font-size:.82rem;line-height:1.48;
+}
+.notice.bad{border-color:var(--bad-line);background:var(--bad-soft)}
+.notice.ok{border-color:var(--ok-line);background:var(--ok-soft)}
+.notice svg{width:16px;height:16px;flex:none;margin-top:2px;color:var(--warn)}
+.notice.bad svg{color:var(--bad)}
+.notice.ok svg{color:var(--ok)}
+.notice-body{flex:1;min-width:180px}
+
+/* Verdict Hero Card with Arc Gauge */
+.verdict-card{position:relative;overflow:hidden;padding:22px}
+.verdict-card.risk{
+  border-color:var(--bad-line);
+  background:linear-gradient(135deg,var(--bad-soft) 0%,var(--surface) 48%);
+}
+.verdict-card.warn{
+  border-color:var(--warn-line);
+  background:linear-gradient(135deg,var(--warn-soft) 0%,var(--surface) 48%);
+}
+.verdict-card.safe{
+  border-color:var(--ok-line);
+  background:linear-gradient(135deg,var(--ok-soft) 0%,var(--surface) 48%);
+}
+.verdict-hero{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.gauge-wrap{width:128px;height:86px;flex:none;position:relative}
+.gauge-wrap svg{width:128px;height:86px;display:block}
+.gauge-center{
+  position:absolute;left:0;right:0;bottom:6px;text-align:center;
+}
+.gauge-pct{font-size:1.52rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.gauge-lbl{font-size:.66rem;color:var(--mute);font-weight:600;margin-top:2px}
+.verdict-info{flex:1;min-width:200px}
+.verdict-badge{
+  display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;
+  font-size:.7rem;font-weight:750;letter-spacing:.05em;text-transform:uppercase;
+}
+.verdict-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.verdict-badge.risk{background:var(--bad-soft);color:var(--bad);border:1px solid var(--bad-line)}
+.verdict-badge.warn{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn-line)}
+.verdict-badge.safe{background:var(--ok-soft);color:var(--ok);border:1px solid var(--ok-line)}
+.verdict-summary{font-size:.86rem;color:var(--ink-2);margin:8px 0 6px;line-height:1.45}
+.verdict-meta{font-size:.73rem;color:var(--mute);font-family:var(--font-mono)}
+
+/* Two-Stream Visual Bar Comparison (with decision threshold notch) */
+.stream-list{display:grid;gap:10px;margin-top:16px;padding-top:15px;border-top:1px solid var(--line)}
+.stream-row{display:grid;grid-template-columns:108px 1fr 48px;align-items:center;gap:10px}
+.stream-lbl{font-size:.76rem;color:var(--mute);font-weight:580}
+.stream-bar{height:8px;background:var(--surface-3);border-radius:999px;overflow:visible;position:relative}
+.stream-bar i{display:block;height:100%;border-radius:999px;transition:width .4s cubic-bezier(.22,1,.36,1)}
+.stream-thr{
+  position:absolute;top:-3px;bottom:-3px;width:1.5px;border-radius:2px;
+  background:var(--ink);opacity:.45;pointer-events:none;
+}
+.stream-val{font-size:.78rem;font-weight:700;text-align:right;font-family:var(--font-mono)}
+
+/* Gate Track */
+.gate-box{margin-top:13px;padding-top:13px;border-top:1px dashed var(--line-strong)}
+.gate-track{
+  position:relative;height:6px;border-radius:999px;margin:7px 0 3px;
+  background:linear-gradient(90deg,var(--warn-soft),var(--surface-3) 50%,var(--acc-soft));
+  border:1px solid var(--line);
+}
+.gate-pin{
+  position:absolute;top:50%;width:12px;height:12px;border-radius:50%;
+  background:var(--acc);border:2px solid var(--surface);
+  transform:translate(-50%,-50%);box-shadow:0 0 0 3px var(--acc-soft);
+}
+
+/* Segmented Single-Row Subtabs (NEVER wraps into 2 ugly rows) */
+.subtabs{
+  display:flex;gap:4px;padding:4px;border-radius:11px;
+  background:var(--surface-2);border:1px solid var(--line);
+  margin-bottom:16px;overflow-x:auto;scrollbar-width:none;
+}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{
+  background:transparent;color:var(--mute);border-radius:8px;
+  padding:7px 11px;font-size:.78rem;font-weight:600;flex:0 0 auto;
+}
+.subtabs button:hover{background:var(--surface-3);color:var(--ink);box-shadow:none}
+.subtabs button.on{background:var(--surface-3);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),var(--shadow-xs);border-color:var(--line-strong)}
+html[data-theme="light"] .subtabs button.on{background:var(--surface)}
+.tab-cnt{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:17px;height:17px;padding:0 5px;border-radius:999px;
+  font-size:.66rem;font-weight:750;background:var(--surface-3);color:var(--mute);
+}
+.tab-cnt.alert{background:var(--warn-soft);color:var(--warn)}
+.tab-cnt.bad{background:var(--bad-soft);color:var(--bad)}
+.subpanel{display:none}
+.subpanel.on{display:block;animation:fadeUp .18s ease-out both}
+
+/* SMS Highlight Bubble */
+.sms-bubble{
+  background:var(--surface-2);border:1px solid var(--line);
+  border-radius:16px 16px 16px 4px;
+  padding:14px 16px;white-space:pre-wrap;overflow-wrap:anywhere;
+  font-size:.9rem;line-height:1.72;color:var(--ink);
+}
+.hl{padding:1px 5px;border-radius:5px;border-bottom:2px solid;font-weight:600}
+.hl.request{background:var(--warn-soft);border-color:var(--req)}
+.hl.pressure{background:var(--bad-soft);border-color:var(--press)}
+.hl.tone{background:var(--acc-soft);border-color:var(--tone)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 8px;font-size:.74rem;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:9px;height:9px;border-radius:3px;display:inline-block}
+
+.sig-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.badge{
+  display:inline-flex;align-items:center;gap:5px;font-size:.73rem;font-weight:600;
+  background:var(--surface-2);border:1px solid var(--line-strong);color:var(--ink-2);
+  border-radius:999px;padding:3px 9px;white-space:nowrap;
+}
+.badge.mono{font-family:var(--font-mono);font-size:.7rem}
+.w{
+  display:inline-block;padding:3px 7px;margin:2.5px;border-radius:7px;
+  font-size:.84rem;border:1px solid var(--line);background:var(--surface-2);
+  transition:transform .1s;
+}
+.w:hover{transform:translateY(-1px)}
+
+/* Playbook Advisor Card */
+.playbook-box{
+  border-radius:12px;border:1px solid var(--line);padding:14px 16px;margin-top:14px;
+  background:var(--surface-2);
+}
+.playbook-box.high{border-color:var(--bad-line);background:var(--bad-soft)}
+.playbook-box.medium{border-color:var(--warn-line);background:var(--warn-soft)}
+.playbook-box.low{border-color:var(--ok-line);background:var(--ok-soft)}
+.playbook-box p{margin:6px 0 0;color:var(--ink-2)}
+.playbook-box ul{margin:10px 0 0;padding-left:0;list-style:none;display:grid;gap:6px}
+.playbook-box li{
+  display:flex;align-items:flex-start;gap:8px;font-size:.81rem;color:var(--ink);
+}
+.playbook-box li::before{
+  content:"✓";display:inline-grid;place-items:center;width:16px;height:16px;
+  border-radius:50%;font-size:.66rem;font-weight:800;flex:none;margin-top:2px;
+  background:var(--surface);border:1px solid var(--line-strong);color:var(--ink-2);
+}
+
+/* Link Forensics Card */
+.link-card{
+  border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;
+  background:var(--surface-2);display:grid;gap:6px;
+}
+.link-card.high{border-color:var(--bad-line);background:var(--bad-soft)}
+.link-card.medium{border-color:var(--warn-line);background:var(--warn-soft)}
+.link-card.low{border-color:var(--ok-line);background:var(--ok-soft)}
+
+/* Campaign Radar Card */
+.cluster-card{
+  border:1px solid var(--line);border-left:3px solid var(--bad);
+  border-radius:12px;padding:14px 16px;margin-bottom:10px;background:var(--surface-2);
+  display:grid;gap:8px;
+}
+.skeleton-box{
+  font-family:var(--font-mono);font-size:.78rem;padding:8px 10px;
+  background:var(--surface);border:1px solid var(--line);border-radius:8px;
+  overflow-wrap:anywhere;color:var(--ink-2);
+}
+
+/* Empty State */
+.empty-state{
+  text-align:center;padding:44px 24px;color:var(--mute);
+  background:var(--surface);border:1px dashed var(--line-strong);border-radius:var(--radius-lg);
+}
+.empty-ring{
+  width:52px;height:52px;border-radius:16px;margin:0 auto 12px;
+  background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;
+}
+.empty-ring svg{width:24px;height:24px}
+
+/* KPI Strip, Grids, Tables */
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-bottom:16px}
+.kpi{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 16px;box-shadow:var(--shadow-xs);
+}
+.kpi .val{font-size:1.5rem;font-weight:760;margin-top:5px;letter-spacing:-.025em}
+.kpi.bad .val{color:var(--bad)}
+.kpi.ok .val{color:var(--ok)}
+.kpi.warn .val{color:var(--warn)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:.83rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{
+  color:var(--mute);font-weight:700;font-size:.7rem;text-transform:uppercase;
+  letter-spacing:.06em;background:var(--surface-2);white-space:nowrap;
+}
+th:first-child{border-radius:8px 0 0 0}
+th:last-child{border-radius:0 8px 0 0}
+tbody tr:hover td{background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+.leg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px;font-size:.76rem}
+.leg-pill{
+  display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;
+  background:var(--surface-2);border:1px solid var(--line-strong);color:var(--ink-2);
+  font-size:.74rem;font-weight:580;cursor:pointer;transition:opacity .15s,border-color .15s,background .15s;
+}
+.leg-pill:hover{border-color:var(--acc);color:var(--ink);background:var(--surface-3);box-shadow:none}
+.leg-pill.off{opacity:.35;text-decoration:line-through}
+.leg-pill i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.view-toggle{
+  display:inline-flex;gap:2px;padding:3px;border-radius:9px;
+  background:var(--surface-2);border:1px solid var(--line);
+}
+.view-toggle button{
+  background:transparent;color:var(--mute);padding:4px 10px;font-size:.72rem;
+  font-weight:620;border-radius:6px;
+}
+.view-toggle button:hover{color:var(--ink);background:var(--surface-3);box-shadow:none}
+.view-toggle button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow-xs)}
+.chart-tip{
+  position:fixed;z-index:999;pointer-events:none;opacity:0;
+  transform:translate(-50%,-108%);transition:opacity .12s ease;
+  min-width:170px;max-width:260px;padding:10px 12px;border-radius:11px;
+  background:rgba(15,19,29,.94);color:#f1f5f9;
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 16px 38px -10px rgba(0,0,0,.6);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  font-size:.76rem;line-height:1.45;
+}
+html[data-theme="light"] .chart-tip{
+  background:rgba(255,255,255,.96);color:#0f172a;
+  border:1px solid rgba(15,23,42,.12);
+  box-shadow:0 14px 34px -10px rgba(15,23,42,.22);
+}
+.chart-tip.show{opacity:1}
+.chart-tip .ct-title{font-weight:700;margin-bottom:5px;font-size:.78rem}
+.chart-tip .ct-row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.chart-tip .ct-dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px}
+.cm-grid{
+  display:grid;grid-template-columns:72px 1fr 1fr;gap:8px;align-items:stretch;margin-top:14px;
+}
+.cm-hdr{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);
+  padding:4px;
+}
+.cm-cell{
+  border-radius:12px;padding:16px 12px;text-align:center;border:1px solid var(--line);
+  transition:transform .12s ease,border-color .12s ease;cursor:default;
+}
+.cm-cell:hover{transform:translateY(-2px);border-color:var(--line-strong)}
+.cm-cell .cm-n{font-size:1.48rem;font-weight:800;line-height:1.1;font-family:var(--font-mono)}
+.cm-cell .cm-lbl{font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-top:4px;opacity:.82}
+.cm-cell .cm-pct{font-size:.73rem;color:var(--mute);margin-top:3px;font-family:var(--font-mono)}
+.heat-cell{
+  display:inline-flex;align-items:center;justify-content:center;min-width:68px;
+  padding:5px 9px;border-radius:8px;font-family:var(--font-mono);font-size:.76rem;font-weight:680;
+  border:1px solid transparent;cursor:default;transition:transform .1s;
+}
+.heat-cell:hover{transform:scale(1.05)}
+.chart-svg .bar-mark{transition:opacity .15s,filter .15s;cursor:pointer}
+.chart-svg .bar-mark:hover{filter:brightness(1.14) drop-shadow(0 0 6px rgba(104,132,255,.35))}
+.score-pill{
+  display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:.78rem;font-weight:650;
+}
+.mini-bar{width:44px;height:5px;border-radius:999px;background:var(--surface-3);overflow:hidden;display:inline-block}
+.mini-bar i{display:block;height:100%;border-radius:999px}
+
+@media(max-width:860px){
+  #app{grid-template-columns:1fr}
+  aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px 14px;gap:8px}
+  .side-brand{padding:0}
+  .side-section-label{display:none}
+  #nav{flex-direction:row;flex-wrap:wrap;gap:4px}
+  #nav button{width:auto;padding:7px 10px}
+  #nav button.on::before{display:none}
+  .side-foot{margin:0 0 0 auto;border-top:0;padding-top:0;display:flex;align-items:center;gap:6px}
+  .user-pill{display:none}
+  .grid2{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div id="auth-wrap" style="display:none">
+  <div class="auth-shell">
+    <div class="auth-hero">
+      <div>
+        <div class="row" style="justify-content:flex-start;gap:11px">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <div style="font-weight:750;font-size:1.05rem;letter-spacing:-.02em">IntelliFusionGuard</div>
+            <div class="mono" style="font-size:.7rem;color:#7f8da6">SC-AGF v2.0</div>
+          </div>
+        </div>
+        <h2>Explainable smishing defense for real messages.</h2>
+        <p>Inspect SMS threats with two-stream neural fusion, brand-domain mismatch forensics, local screenshot OCR, and campaign wave clustering.</p>
+      </div>
+      <ul class="hero-list">
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="4"/></svg></span>
+          <span><b>Two-Stream Decomposition</b> — separates DeBERTa semantics from global heuristic signals and flags disagreements.</span>
+        </li>
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span>
+          <span><b>Zero-Click Link Forensics</b> — catches lookalikes, punycode, raw IPs, and brand-vs-domain mismatches safely offline.</span>
+        </li>
+        <li>
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg></span>
+          <span><b>100% Local Privacy</b> — OCR, scoring, red-team mutations, and history stay right on your machine.</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="auth-pane">
+      <div style="margin-bottom:20px">
+        <div class="eyebrow">Workspace Access</div>
+        <h1 style="margin-top:4px;font-size:1.36rem">Welcome back</h1>
+        <p class="mute sm" style="margin:4px 0 0">Sign in or create a local analyst account to continue.</p>
+      </div>
+      <div class="auth-tabs" role="tablist">
+        <button type="button" id="tab-signin" class="on">Sign in</button>
+        <button type="button" id="tab-signup">Create account</button>
+      </div>
+      <form id="auth-form">
+        <input id="a-name" placeholder="Full name" style="display:none" maxlength="60" autocomplete="name">
+        <input id="a-email" type="email" placeholder="Email address" required autocomplete="email">
+        <div class="pw-wrap">
+          <input id="a-pw" type="password" placeholder="Password (8+ characters)" required autocomplete="current-password">
+          <button type="button" class="pw-toggle" id="pw-eye" aria-label="Show password">Show</button>
+        </div>
+        <div id="err" role="alert"></div>
+        <button id="a-go" class="primary-lg" style="width:100%">Sign in</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div id="app">
+  <aside>
+    <div class="side-brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+      </div>
+      <div>
+        <div class="side-title">IntelliFusionGuard</div>
+        <div class="side-ver">SC-AGF v2.0</div>
+      </div>
+    </div>
+
+    <div class="side-section-label">Workspace</div>
+    <nav id="nav" aria-label="Main navigation"></nav>
+
+    <div class="side-foot">
+      <div class="user-pill" id="user-pill">
+        <div class="avatar" id="user-avatar">?</div>
+        <div style="min-width:0">
+          <div id="who-name" style="font-size:.82rem;font-weight:620;color:#f8fafc;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></div>
+          <div id="who-role" style="font-size:.7rem;color:#8d96aa;text-transform:capitalize"></div>
+        </div>
+      </div>
+      <div class="side-actions">
+        <button type="button" id="theme-btn" title="Toggle light/dark theme">Light</button>
+        <button type="button" id="out">Sign out</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main-col">
+    <header class="top">
+      <div>
+        <h1 id="page-title"></h1>
+        <p class="mute sm" id="page-sub" style="margin:2px 0 0"></p>
+      </div>
+      <div id="ready-badge" class="status-pill"><span class="dot"></span><span id="ready-txt">Connecting...</span></div>
+    </header>
+
+    <main>
+      <section id="Inspector">
+        <div class="workspace">
+          <!-- Left Column: Composer -->
+          <div>
+            <div class="card">
+              <div class="row" style="margin-bottom:10px">
+                <div class="eyebrow">Message Composer</div>
+                <div class="actions" style="gap:4px">
+                  <button type="button" class="quiet sm-btn" id="btn-clear-msg" title="Clear message">Clear</button>
+                </div>
+              </div>
+
+              <div class="chips-wrap" id="examples" aria-label="Sample messages"></div>
+
+              <div class="composer-box">
+                <textarea id="msg" rows="6" placeholder="Paste any suspicious SMS or drop a screenshot below to extract text locally..."></textarea>
+                <div class="char-bar"><i id="char-fill" style="width:0%"></i></div>
+                <div class="composer-foot">
+                  <span class="mute xs mono" id="char-count">0 / 1000</span>
+                  <span class="mute xs" id="word-count">0 words</span>
+                </div>
+              </div>
+
+              <label class="chk-inline">
+                <input type="checkbox" id="consent-history">
+                <span>Save message text to my history (unchecked stores SHA-256 hash only)</span>
+              </label>
+
+              <div class="action-bar">
+                <button id="btn-check" class="primary-lg" style="width:100%">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Analyze message</span>
+                  <kbd>Ctrl+↵</kbd>
+                </button>
+                <div class="tool-strip">
+                  <button class="ghost" id="btn-explain" title="Leave-one-word-out sensitivity">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg>
+                    <span>Attribution</span>
+                  </button>
+                  <button class="ghost" id="btn-cf" title="Find minimal verdict-flipping edit">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 3 4 4-4 4"/><path d="M20 7H4"/><path d="m8 21-4-4 4-4"/><path d="M4 17h16"/></svg>
+                    <span>Counterfactual</span>
+                  </button>
+                  <button class="ghost" id="btn-redteam" title="Run adversarial evasion mutations">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m13 2-9 12h7l-1 8 9-12h-7l1-8z"/></svg>
+                    <span>Red-Team</span>
+                  </button>
+                  <button class="soft" id="btn-llm" title="Opt-in second opinion via NVIDIA Nemotron Vision-Language LLM">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3z"/></svg>
+                    <span>AI Copilot</span>
+                  </button>
+                  <button class="soft" id="btn-report" style="display:none" title="Report misclassified prediction">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                    <span>Report</span>
+                  </button>
+                </div>
+              </div>
+
+              <label class="dropzone" id="ocr-drop" for="ocr-file">
+                <div class="dz-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></svg>
+                </div>
+                <div class="dz-body">
+                  <div class="dz-title">Extract text from SMS screenshot</div>
+                  <div class="dz-sub" id="ocr-sub">Drop PNG, JPEG, or WEBP here · Local OCR, never uploaded</div>
+                </div>
+                <span class="dz-chip">Browse</span>
+                <input type="file" id="ocr-file" accept="image/png,image/jpeg,image/webp">
+              </label>
+              <label class="chk-inline" style="margin:10px 0 0">
+                <input type="checkbox" id="ocr-use-vl">
+                <span id="ocr-vl-lbl">Use Nemotron Vision OCR (cloud, opt-in — fixes spacing &amp; strips phone chrome)</span>
+              </label>
+
+              <div id="inspect-alert"></div>
+            </div>
+          </div>
+
+          <!-- Right Column: Live Verdict & Tabbed Evidence -->
+          <div>
+            <div id="verdict">
+              <div class="empty-state">
+                <div class="empty-ring">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+                </div>
+                <div style="font-weight:680;font-size:1rem;color:var(--ink)">Ready to inspect</div>
+                <p class="sm mute" style="max-width:340px;margin:6px auto 0">Select a sample message, paste an SMS, or drop a screenshot on the left, then click <b>Analyze message</b>.</p>
+              </div>
+            </div>
+
+            <div class="card" id="detail-card" style="display:none">
+              <div class="subtabs" id="subtabs" role="tablist">
+                <button type="button" class="on" data-sub="sub-cues">Cues &amp; Playbook</button>
+                <button type="button" data-sub="sub-links">Links <span class="tab-cnt" id="cnt-links" style="display:none">0</span></button>
+                <button type="button" data-sub="sub-explain">Attribution</button>
+                <button type="button" data-sub="sub-cf">Counterfactual</button>
+                <button type="button" data-sub="sub-rt">Red-Team</button>
+                <button type="button" data-sub="sub-llm">AI Copilot</button>
+                <button type="button" data-sub="sub-fb" id="tab-sub-fb" style="display:none">Report</button>
+              </div>
+              <div id="sub-cues" class="subpanel on"></div>
+              <div id="sub-links" class="subpanel"><p class="mute sm">No URLs analyzed yet.</p></div>
+              <div id="sub-explain" class="subpanel"><p class="mute sm">Click <b>Attribution</b> to probe word-level sensitivity.</p></div>
+              <div id="sub-cf" class="subpanel"><p class="mute sm">Click <b>Counterfactual</b> to find minimal edits that flip the verdict.</p></div>
+              <div id="sub-rt" class="subpanel"><p class="mute sm">Click <b>Red-Team</b> to run live adversarial evasion mutations.</p></div>
+              <div id="sub-llm" class="subpanel"><p class="mute sm">Click <b>AI Copilot</b> (or enable Vision OCR) to run an opt-in NVIDIA Nemotron analysis.</p></div>
+              <div id="sub-fb" class="subpanel"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="Batch">
+        <div class="card">
+          <div class="row" style="margin-bottom:12px">
+            <div>
+              <div class="eyebrow">Bulk Analyzer</div>
+              <h3 style="margin-top:3px">Batch SMS Scanner</h3>
+            </div>
+            <button class="ghost sm-btn" id="btn-batch-export" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download CSV</span>
+            </button>
+          </div>
+
+          <label class="dropzone" id="batch-drop" for="batch-file" style="margin:0 0 12px">
+            <div class="dz-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <div class="dz-body">
+              <div class="dz-title">Upload CSV, TXT, or SMS screenshot</div>
+              <div class="dz-sub" id="batch-file-sub">1 SMS per line for bulk waves · screenshots auto-extract via local OCR</div>
+            </div>
+            <span class="dz-chip">Choose file</span>
+            <input type="file" id="batch-file" accept=".csv,.txt,image/png,image/jpeg,image/webp">
+          </label>
+
+          <textarea id="batch-input" rows="5" placeholder="Paste one SMS message per line, or upload a CSV/TXT file with a TEXT column..."></textarea>
+          <div class="actions" style="margin-top:12px">
+            <button id="btn-batch-scan" class="primary-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <span>Scan batch &amp; detect campaigns</span>
+            </button>
+            <button type="button" class="ghost" id="btn-batch-clear">Clear input</button>
+          </div>
+          <div id="batch-summary"></div>
+          <div id="batch-kpis" style="margin-top:14px"></div>
+          <div class="scroll" id="batch-table" style="margin-top:10px"></div>
+        </div>
+
+        <div class="card">
+          <div class="row" style="margin-bottom:12px">
+            <div>
+              <div class="eyebrow">Wave Clustering</div>
+              <h3 style="margin-top:3px">Smishing Campaign Radar</h3>
+            </div>
+            <div class="actions" style="margin:0">
+              <button class="ghost sm-btn" id="btn-refresh-campaigns">Refresh</button>
+              <button class="danger-ghost sm-btn" id="btn-clear-campaigns">Clear radar</button>
+            </div>
+          </div>
+          <div id="campaign-list"><p class="mute sm">Scan a batch to cluster recurring smishing waves automatically.</p></div>
+        </div>
+      </section>
+
+      <section id="Results">
+        <div id="res-root"></div>
+      </section>
+
+      <section id="History">
+        <div class="card">
+          <div class="row" style="margin-bottom:14px">
+            <div style="flex:1;min-width:220px;max-width:360px">
+              <input id="hist-search" placeholder="Search history by text or verdict..." style="margin:0">
+            </div>
+            <div class="actions" style="margin:0">
+              <span id="hist-meta" class="badge mono"></span>
+              <button class="ghost sm-btn" id="btn-export">Export JSON</button>
+              <button class="danger-ghost sm-btn" id="btn-clear">Clear history</button>
+            </div>
+          </div>
+          <div class="scroll" id="hist-table"></div>
+        </div>
+
+        <div class="card">
+          <div class="row" style="margin-bottom:12px">
+            <div>
+              <div class="eyebrow">Integrations</div>
+              <h3 style="margin-top:3px">Webhook API Keys</h3>
+              <span class="mute xs">Authenticate headless scans using header <code class="mono">X-API-Key</code> on <code class="mono">POST /api/v1/webhook/scan</code></span>
+            </div>
+            <div class="actions" style="margin:0">
+              <input id="key-name" placeholder="Key label (e.g. mobile-forwarder)" style="width:220px;margin:0;padding:8px 11px">
+              <button class="sm-btn" id="btn-create-key">Create key</button>
+            </div>
+          </div>
+          <div id="new-key-banner"></div>
+          <div class="scroll" id="keys-table" style="margin-top:10px"></div>
+        </div>
+      </section>
+
+      <section id="Review">
+        <div class="card">
+          <div class="row" style="margin-bottom:14px">
+            <div>
+              <div class="eyebrow">Human-in-the-Loop</div>
+              <h3 style="margin-top:3px">Feedback Review Queue</h3>
+            </div>
+            <select id="rev-filter" style="width:auto;margin:0;padding:7px 11px">
+              <option value="pending">Pending</option>
+              <option value="accepted">Accepted</option>
+              <option value="rejected">Rejected</option>
+              <option value="uncertain">Uncertain</option>
+            </select>
+          </div>
+          <div class="scroll" id="rev-table"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => {
+  const e = document.createElement(tag);
+  if (text != null) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+};
+const NS = "http://www.w3.org/2000/svg";
+function S(tag, attrs = {}, text = null) {
+  const e = document.createElementNS(NS, tag);
+  Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+  if (text != null) e.textContent = text;
+  return e;
+}
+function iconSvg(pathD, extra = "") {
+  const s = S("svg", { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", "stroke-width": "2", "stroke-linecap": "round", "stroke-linejoin": "round" });
+  pathD.forEach(d => s.append(S("path", { d })));
+  if (extra) {
+    const tmp = document.createElementNS(NS, "g");
+    extra.split(";").forEach(pair => {
+      const [t, attrs] = pair.split("|");
+      const obj = {};
+      attrs.split(",").forEach(kv => { const [k, v] = kv.split("="); obj[k] = v; });
+      tmp.append(S(t, obj));
+    });
+    s.append(tmp);
+  }
+  return s;
+}
+function makeNotice(textOrNodes, cls = "") {
+  const n = el("div", null, "notice" + (cls ? " " + cls : ""));
+  const icoPath = cls === "ok"
+    ? ["M22 11.08V12a10 10 0 1 1-5.93-9.14", "m9 11 3 3L22 4"]
+    : cls === "bad"
+    ? ["M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z", "M12 9v4", "M12 17h.01"]
+    : ["M12 9v4", "M12 17h.01"];
+  const ic = iconSvg(icoPath);
+  if (!cls) ic.append(S("circle", { cx: 12, cy: 12, r: 10 }));
+  const body = el("div", null, "notice-body");
+  if (typeof textOrNodes === "string") body.textContent = textOrNodes;
+  else textOrNodes.forEach(nd => body.append(nd));
+  n.append(ic, body);
+  return n;
+}
+
+let CFG = { max_input_chars: 1000, auth_required: true, csrf_token: "", model_slots: {} };
+let USER = null;
+let LAST_CHECK = null;
+let HIST_ITEMS = [];
+
+/* Theme persistence (default: sleek dark obsidian) */
+function setTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  try { localStorage.setItem("ifg_theme", theme); } catch (_) {}
+  $("theme-btn").textContent = theme === "dark" ? "Light mode" : "Dark mode";
+}
+setTheme((() => { try { return localStorage.getItem("ifg_theme"); } catch (_) { return null; } })() || "dark");
+$("theme-btn").onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  setTheme(cur === "dark" ? "light" : "dark");
+  if ($("Results").classList.contains("on")) loadResults();
+};
+
+function formatApiError(data, status) {
+  if (!data) return "Request failed (HTTP " + status + ")";
+  if (typeof data.detail === "string") return data.detail;
+  if (Array.isArray(data.detail)) {
+    return data.detail.map(e => (e.loc ? e.loc.slice(-1)[0] + ": " : "") + (e.msg || "Invalid input")).join("; ");
+  }
+  return "Request failed (HTTP " + status + ")";
+}
+
+async function api(path, method = "GET", body = null) {
+  const headers = { "Content-Type": "application/json" };
+  if (method !== "GET" && CFG.csrf_token) headers["X-CSRF-Token"] = CFG.csrf_token;
+  const r = await fetch("/api/v1/" + path, { method, headers, body: body ? JSON.stringify(body) : undefined });
+  const d = await r.json().catch(() => null);
+  if (!r.ok) {
+    if (r.status === 401 && !path.startsWith("auth/")) showApp(false);
+    throw new Error(formatApiError(d, r.status));
+  }
+  if (d && d.csrf_token) CFG.csrf_token = d.csrf_token;
+  return d;
+}
+
+const TABS = {
+  Inspector: ["Inspector", "Two-stream SC-AGF scoring, brand forensics, attribution & red-teaming", ["M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z", "m9 12 2 2 4-4"]],
+  Batch: ["Batch & Radar", "Bulk SMS scanning, template skeletonization & campaign wave clustering", ["M3 12h18", "M3 6h18", "M3 18h18"]],
+  Results: ["Results", "Saved evaluation metrics, synthetic development slices & robustness", ["M18 20V10", "M12 20V4", "M6 20v-6"]],
+  History: ["History & Keys", "Recorded checks, privacy export & scoped webhook API keys", ["M12 8v4l3 3", "M3.05 11a9 9 0 1 1 .5 4m-.5 5v-5h5"]],
+  Review: ["Review Queue", "Adjudicate reported predictions before dataset promotion", ["M9 11l3 3L22 4", "M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"]],
+};
+
+function buildNav() {
+  const nav = $("nav");
+  nav.replaceChildren();
+  Object.entries(TABS).forEach(([name, meta]) => {
+    if (name === "History" && !USER) return;
+    if (name === "Review" && (!USER || (USER.role !== "reviewer" && USER.role !== "admin"))) return;
+    const b = el("button", null);
+    b.append(iconSvg(meta[2]), el("span", meta[0]));
+    b.dataset.tab = name;
+    b.onclick = () => switchTab(name);
+    nav.append(b);
+  });
+}
+
+function switchTab(name) {
+  Object.keys(TABS).forEach(t => $(t).classList.toggle("on", t === name));
+  Array.from($("nav").children).forEach(btn => btn.classList.toggle("on", btn.dataset.tab === name));
+  $("page-title").textContent = TABS[name][0];
+  $("page-sub").textContent = TABS[name][1];
+  if (name === "Batch") loadCampaigns();
+  if (name === "History") { loadHistory(); loadApiKeys(); }
+  if (name === "Results") loadResults();
+  if (name === "Review") loadReviewQueue();
+}
+
+function switchSubtab(subId) {
+  $("detail-card").style.display = "block";
+  Array.from($("subtabs").children).forEach(b => b.classList.toggle("on", b.dataset.sub === subId));
+  document.querySelectorAll(".subpanel").forEach(p => p.classList.toggle("on", p.id === subId));
+}
+Array.from($("subtabs").children).forEach(b => {
+  b.onclick = () => switchSubtab(b.dataset.sub);
+});
+
+function showApp(inside, user = null) {
+  USER = user;
+  $("auth-wrap").style.display = inside ? "none" : "flex";
+  $("app").style.display = inside ? "grid" : "none";
+  if (user) {
+    $("who-name").textContent = user.name;
+    $("who-role").textContent = user.role;
+    $("user-avatar").textContent = (user.name || "?").trim().slice(0, 1).toUpperCase();
+    $("out").style.display = "inline-flex";
+  } else {
+    $("who-name").textContent = "Guest session";
+    $("who-role").textContent = "local demo";
+    $("user-avatar").textContent = "G";
+    $("out").style.display = "none";
+  }
+  if (inside) {
+    buildNav();
+    switchTab("Inspector");
+  }
+}
+
+let isRegister = false;
+function setAuthMode(reg) {
+  isRegister = reg;
+  $("tab-signin").classList.toggle("on", !reg);
+  $("tab-signup").classList.toggle("on", reg);
+  $("a-name").style.display = reg ? "block" : "none";
+  $("a-name").required = reg;
+  $("a-pw").autocomplete = reg ? "new-password" : "current-password";
+  $("a-go").textContent = reg ? "Create account" : "Sign in";
+  $("err").textContent = "";
+}
+$("tab-signin").onclick = () => setAuthMode(false);
+$("tab-signup").onclick = () => setAuthMode(true);
+$("pw-eye").onclick = () => {
+  const isPw = $("a-pw").type === "password";
+  $("a-pw").type = isPw ? "text" : "password";
+  $("pw-eye").textContent = isPw ? "Hide" : "Show";
+};
+
+$("auth-form").onsubmit = async e => {
+  e.preventDefault();
+  $("err").textContent = "";
+  const body = { email: $("a-email").value, password: $("a-pw").value };
+  if (isRegister) body.name = $("a-name").value;
+  try {
+    const u = await api(isRegister ? "auth/register" : "auth/login", "POST", body);
+    $("a-pw").value = "";
+    showApp(true, u);
+  } catch (err) {
+    $("err").textContent = err.message;
+  }
+};
+
+$("out").onclick = async () => {
+  await api("auth/logout", "POST").catch(() => {});
+  showApp(false, null);
+};
+
+function updateCounters() {
+  const txt = $("msg").value;
+  const max = CFG.max_input_chars || 1000;
+  $("char-count").textContent = `${txt.length} / ${max}`;
+  const words = txt.trim() ? txt.trim().split(/\s+/).length : 0;
+  $("word-count").textContent = `${words} word${words === 1 ? "" : "s"}`;
+  $("char-fill").style.width = `${Math.min(100, (txt.length / max) * 100)}%`;
+}
+$("msg").addEventListener("input", updateCounters);
+$("msg").addEventListener("keydown", e => {
+  if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) $("btn-check").click();
+});
+$("btn-clear-msg").onclick = () => {
+  $("msg").value = "";
+  $("ocr-sub").textContent = "Drop PNG, JPEG, or WEBP here · Local OCR, never uploaded";
+  $("inspect-alert").replaceChildren();
+  updateCounters();
+  $("msg").focus();
+};
+
+async function runBusy(btn, fn, alertTargetId = "inspect-alert") {
+  const prevNodes = Array.from(btn.childNodes).map(n => n.cloneNode(true));
+  btn.disabled = true;
+  btn.textContent = "Analyzing...";
+  const alertEl = $(alertTargetId);
+  if (alertEl) alertEl.replaceChildren();
+  try {
+    await fn();
+  } catch (err) {
+    if (alertEl) alertEl.replaceChildren(makeNotice(err.message, "bad"));
+  } finally {
+    btn.disabled = false;
+    btn.replaceChildren(...prevNodes);
+  }
+}
+
+/* SVG Semi-circular Risk Gauge with Soft Ambient Glow & Crisp Threshold Marker */
+function buildArcGauge(score, threshold, cls) {
+  const wrap = el("div", null, "gauge-wrap");
+  wrap.style.width = "142px";
+  wrap.style.height = "92px";
+  const svg = S("svg", { viewBox: "0 0 142 92", "aria-hidden": "true" });
+  svg.style.width = "142px";
+  svg.style.height = "92px";
+  const defs = S("defs");
+  const filterId = `g-glow-${Math.random().toString(36).slice(2, 7)}`;
+  const flt = S("filter", { id: filterId, x: "-30%", y: "-30%", width: "160%", height: "160%" });
+  flt.append(S("feGaussianBlur", { stdDeviation: "3.2", result: "blur" }));
+  const mrg = S("feMerge");
+  mrg.append(S("feMergeNode", { in: "blur" }), S("feMergeNode", { in: "SourceGraphic" }));
+  flt.append(mrg);
+  defs.append(flt);
+  svg.append(defs);
+
+  const cx = 71, cy = 74, r = 54;
+  const polar = frac => {
+    const a = Math.PI * (1 - Math.max(0, Math.min(1, frac)));
+    return [cx + r * Math.cos(a), cy - r * Math.sin(a)];
+  };
+  const arcPath = (f0, f1) => {
+    const [x0, y0] = polar(f0), [x1, y1] = polar(f1);
+    return `M ${x0.toFixed(1)} ${y0.toFixed(1)} A ${r} ${r} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`;
+  };
+  const strokeCol = cls === "risk" ? "var(--bad)" : (cls === "warn" ? "var(--warn)" : "var(--ok)");
+  svg.append(
+    S("path", { d: arcPath(0, 1), fill: "none", stroke: "var(--surface-3)", "stroke-width": 10, "stroke-linecap": "round" }),
+    S("path", { d: arcPath(0, Math.max(0.015, score)), fill: "none", stroke: strokeCol, "stroke-width": 10, "stroke-linecap": "round", filter: `url(#${filterId})` })
+  );
+  // Subtle crisp threshold notch
+  const aT = Math.PI * (1 - Math.max(0, Math.min(1, threshold)));
+  const tick = S("line", {
+    x1: (cx + (r - 7) * Math.cos(aT)).toFixed(1),
+    y1: (cy - (r - 7) * Math.sin(aT)).toFixed(1),
+    x2: (cx + (r + 7) * Math.cos(aT)).toFixed(1),
+    y2: (cy - (r + 7) * Math.sin(aT)).toFixed(1),
+    stroke: "var(--ink)", "stroke-width": 2, "stroke-linecap": "round", "stroke-opacity": 0.85,
+  });
+  tick.append(S("title", {}, `Alert threshold: ${(threshold * 100).toFixed(0)}%`));
+  svg.append(tick);
+  const center = el("div", null, "gauge-center");
+  center.style.bottom = "10px";
+  const pct = el("div", `${(score * 100).toFixed(1)}%`, "gauge-pct");
+  pct.style.fontSize = "1.4rem";
+  pct.style.color = strokeCol;
+  center.append(pct, el("div", `thr ${(threshold * 100).toFixed(0)}%`, "gauge-lbl"));
+  wrap.append(svg, center);
+  return wrap;
+}
+
+function renderCues(text, spans, signals, disclaimer, playbooks) {
+  const box = $("sub-cues");
+  box.replaceChildren();
+
+  const bubble = el("div", null, "sms-bubble");
+  let pos = 0;
+  spans.forEach(s => {
+    if (s.start > pos) bubble.append(document.createTextNode(text.slice(pos, s.start)));
+    const m = el("mark", text.slice(s.start, s.end), "hl " + s.group);
+    m.style.color = "inherit";
+    m.title = `${s.category} (${s.group})`;
+    bubble.append(m);
+    pos = s.end;
+  });
+  if (pos < text.length) bubble.append(document.createTextNode(text.slice(pos)));
+  if (!spans.length) bubble.append(el("span", "  (no keyword spans matched)", "mute sm"));
+
+  const leg = el("div", null, "legend");
+  [
+    ["Action / Link / Money / Secret", "var(--req)"],
+    ["Threat / Urgency", "var(--press)"],
+    ["Tone / Reassurance / Irony", "var(--tone)"],
+  ].forEach(([lbl, col]) => {
+    const sp = el("span");
+    const i = el("i");
+    i.style.background = col;
+    sp.append(i, lbl);
+    leg.append(sp);
+  });
+
+  const sigWrap = el("div", null, "sig-grid");
+  const entries = Object.entries(signals || {});
+  if (entries.length) {
+    entries.forEach(([k, v]) => sigWrap.append(el("span", `${k}: ${Number(v).toFixed(2)}`, "badge mono")));
+  } else {
+    sigWrap.append(el("span", "No non-zero heuristic signals", "mute sm"));
+  }
+
+  box.append(bubble, leg, sigWrap);
+
+  if (playbooks && playbooks.primary) {
+    const pb = playbooks.primary;
+    const pbBox = el("div", null, `playbook-box ${pb.severity || "low"}`);
+    const head = el("div", null, "row");
+    head.append(
+      el("strong", pb.title),
+      el("span", `${pb.severity} · ${pb.kind}`, "badge")
+    );
+    pbBox.append(head, el("p", pb.summary, "sm"));
+    if ((pb.actions || []).length) {
+      const ul = el("ul");
+      pb.actions.forEach(a => ul.append(el("li", a)));
+      pbBox.append(ul);
+    }
+    box.append(pbBox);
+  }
+
+  box.append(el("p", disclaimer, "mute xs"));
+}
+
+function renderLinkForensics(links) {
+  const box = $("sub-links");
+  const cnt = $("cnt-links");
+  box.replaceChildren();
+  if (!links || !links.length) {
+    cnt.style.display = "none";
+    box.append(el("p", "No URLs detected in this message.", "mute sm"));
+    return;
+  }
+  const hasBad = links.some(l => l.risk_level === "high");
+  const hasWarn = links.some(l => l.risk_level === "medium");
+  cnt.style.display = "inline-flex";
+  cnt.textContent = String(links.length);
+  cnt.className = "tab-cnt" + (hasBad ? " bad" : (hasWarn ? " alert" : ""));
+
+  links.forEach(lf => {
+    const card = el("div", null, `link-card ${lf.risk_level}`);
+    const top = el("div", null, "row");
+    const domWrap = el("div", null, "actions");
+    domWrap.style.gap = "8px";
+    const domIco = iconSvg(["M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"]);
+    domIco.style.width = "15px";
+    domIco.style.height = "15px";
+    domIco.style.color = lf.risk_level === "high" ? "var(--bad)" : (lf.risk_level === "medium" ? "var(--warn)" : "var(--ok)");
+    domWrap.append(domIco, el("strong", lf.registered_domain || lf.host, "mono"));
+    top.append(
+      domWrap,
+      el("span", `${lf.risk_level.toUpperCase()} · ${(lf.risk_score * 100).toFixed(0)}%`, `verdict-badge ${lf.risk_level === "high" ? "risk" : (lf.risk_level === "medium" ? "warn" : "safe")}`)
+    );
+    const rBar = el("div", null, "stream-bar");
+    rBar.style.height = "5px";
+    const rFill = el("i");
+    rFill.style.width = `${Math.max(4, Math.min(100, lf.risk_score * 100))}%`;
+    rFill.style.background = lf.risk_level === "high" ? "var(--bad)" : (lf.risk_level === "medium" ? "var(--warn)" : "var(--ok)");
+    rBar.append(rFill);
+    card.append(top, rBar, el("div", lf.url, "xs mute mono"));
+    if (lf.impersonated_brand) {
+      card.append(makeNotice(`Brand mismatch / impersonation risk: ${lf.impersonated_brand}`, "bad"));
+    }
+    if (lf.official_brand_match) {
+      card.append(el("span", "Verified official brand domain", "verdict-badge safe"));
+    }
+    if ((lf.flags || []).length) {
+      const frow = el("div", null, "sig-grid");
+      lf.flags.forEach(f => frow.append(el("span", f, "badge mono")));
+      card.append(frow);
+    }
+    (lf.reasons || []).forEach(r => card.append(el("div", "• " + r, "sm ink2")));
+    if (lf.live_probe && lf.live_probe.domain_age_days != null) {
+      card.append(el("div", `RDAP domain age: ${lf.live_probe.domain_age_days} day(s)`, "xs mute mono"));
+    }
+    box.append(card);
+  });
+}
+
+$("btn-check").onclick = () => runBusy($("btn-check"), async () => {
+  const text = $("msg").value.trim();
+  if (!text) {
+    $("inspect-alert").replaceChildren(makeNotice("Paste an SMS message or drop a screenshot first."));
+    return;
+  }
+  const res = await api("check", "POST", { text, consent_store_text: $("consent-history").checked });
+  LAST_CHECK = res;
+
+  const canReport = Boolean(USER);
+  $("btn-report").style.display = canReport ? "inline-flex" : "none";
+  $("tab-sub-fb").style.display = canReport ? "inline-flex" : "none";
+
+  const alerts = [];
+  if (res.truncation && res.truncation.truncated) {
+    alerts.push(makeNotice(`Encoder truncated input (${res.truncation.token_count} > ${res.truncation.max_tokens} tokens).`));
+  }
+  if (res.conflict_alert) {
+    alerts.push(makeNotice(res.conflict_alert, "bad"));
+  }
+  $("inspect-alert").replaceChildren(...alerts);
+
+  const vBox = $("verdict");
+  vBox.replaceChildren();
+  const hasLinkAlert = (res.link_forensics || []).some(lf => lf.risk_level === "high" || (lf.flags || []).includes("brand_link_mismatch"));
+  Object.entries(res.models || {}).forEach(([slot, m]) => {
+    const isRisk = Boolean(m.smishing);
+    const sb = m.stream_breakdown || {};
+    const needsReview = !isRisk && Boolean(
+      res.conflict_alert || hasLinkAlert || ((res.playbooks || {}).has_risk_playbook && sb.signal_score != null && sb.signal_score >= 0.5)
+    );
+    const cls = isRisk ? "risk" : (needsReview ? "warn" : "safe");
+    const badgeLabel = isRisk ? "Likely Smishing" : (needsReview ? "Needs Review · Conflict" : "Looks Legitimate");
+    const summary = isRisk
+      ? "The fused model crossed the alert threshold. Avoid clicking links or sharing codes."
+      : needsReview
+      ? "Heuristic signals, brand forensics, or playbooks disagree with the neural text score. Verify manually."
+      : "Neither the neural stream nor forensic rules flagged high-risk smishing cues.";
+
+    const c = el("div", null, `card verdict-card ${cls} anim-in`);
+    const hero = el("div", null, "verdict-hero");
+    const info = el("div", null, "verdict-info");
+    info.append(
+      el("div", badgeLabel, `verdict-badge ${cls}`),
+      el("p", summary, "verdict-summary"),
+      el("div", `${slot} · ${m.run_id} · ${m.calibrated ? "calibrated" : "uncalibrated"}`, "verdict-meta")
+    );
+    hero.append(buildArcGauge(m.score, m.threshold, cls), info);
+    c.append(hero);
+
+    if (sb.text_score != null || sb.signal_score != null) {
+      const sl = el("div", null, "stream-list");
+      const barBg = v => (
+        v >= m.threshold
+          ? "linear-gradient(90deg,#f97316,var(--bad))"
+          : v >= 0.35
+          ? "linear-gradient(90deg,#f59e0b,var(--warn))"
+          : "linear-gradient(90deg,#10b981,var(--ok))"
+      );
+      [
+        ["Text Stream", sb.text_score],
+        ["Signal Stream", sb.signal_score],
+        ["Gated Final", m.score],
+      ].forEach(([lbl, val]) => {
+        if (val == null) return;
+        const row = el("div", null, "stream-row");
+        const bar = el("div", null, "stream-bar");
+        const fill = el("i");
+        fill.style.width = `${Math.max(2, Math.min(100, val * 100))}%`;
+        fill.style.background = barBg(val);
+        const thrLine = el("span", null, "stream-thr");
+        thrLine.style.left = `${Math.min(100, Math.max(0, m.threshold * 100))}%`;
+        thrLine.title = `Decision threshold: ${(m.threshold * 100).toFixed(0)}%`;
+        bar.append(fill, thrLine);
+        row.append(el("span", lbl, "stream-lbl"), bar, el("span", `${(val * 100).toFixed(1)}%`, "stream-val"));
+        sl.append(row);
+      });
+      c.append(sl);
+    }
+
+    if (m.gate != null) {
+      const gBox = el("div", null, "gate-box");
+      const gHead = el("div", null, "row");
+      gHead.append(
+        el("span", `Fusion Gate · ${sb.dominant_stream || "balanced"}`, "xs mute"),
+        el("span", `${m.gate.toFixed(2)}  (0 signals · 1 text)`, "xs mono")
+      );
+      const track = el("div", null, "gate-track");
+      const pin = el("div", null, "gate-pin");
+      pin.style.left = `${Math.min(100, Math.max(0, m.gate * 100))}%`;
+      track.append(pin);
+      gBox.append(gHead, track);
+      c.append(gBox);
+    }
+    vBox.append(c);
+  });
+
+  renderCues(res.text, res.spans || [], res.signals || {}, res.disclaimer || "", res.playbooks);
+  renderLinkForensics(res.link_forensics || []);
+  $("sub-explain").replaceChildren(el("p", "Click Attribution to inspect word-level sensitivity.", "mute sm"));
+  $("sub-cf").replaceChildren(el("p", "Click Counterfactual to search for minimal verdict-flipping edits.", "mute sm"));
+  $("sub-rt").replaceChildren(el("p", "Click Red-Team to run live adversarial evasion mutations.", "mute sm"));
+  switchSubtab("sub-cues");
+});
+
+$("btn-explain").onclick = () => runBusy($("btn-explain"), async () => {
+  const text = $("msg").value.trim();
+  if (!text) return;
+  const r = await api("explain", "POST", { text });
+  const box = $("sub-explain");
+  box.replaceChildren(
+    el("p", r.disclaimer + (r.truncated ? ` Window truncated to ${r.max_words} words.` : ""), "mute sm")
+  );
+  Object.entries(r.reference || {}).forEach(([slot, ref]) => {
+    box.append(el("div", `${slot} reference score: ${(ref.score * 100).toFixed(1)}%`, "sm mono"));
+    const wrap = el("div");
+    wrap.style.margin = "10px 0 12px";
+    (r.words || []).forEach(w => {
+      const d = (w.deltas && w.deltas[slot]) || 0;
+      const sp = el("span", `${w.word}`, "w");
+      const alpha = Math.min(Math.abs(d) * 1.9, 0.42);
+      if (Math.abs(d) > 0.005) {
+        sp.style.background = d > 0 ? `rgba(225,29,72,${alpha})` : `rgba(16,185,129,${alpha})`;
+        sp.style.borderColor = d > 0 ? "var(--bad-line)" : "var(--ok-line)";
+      }
+      sp.title = `Removing "${w.word}" shifts score by ${(-d * 100).toFixed(1)} pts`;
+      wrap.append(sp);
+    });
+    box.append(wrap);
+  });
+  switchSubtab("sub-explain");
+});
+
+$("btn-cf").onclick = () => runBusy($("btn-cf"), async () => {
+  const text = $("msg").value.trim();
+  if (!text) return;
+  const r = await api("counterfactual", "POST", { text });
+  const box = $("sub-cf");
+  box.replaceChildren();
+  if (r.found) {
+    box.append(
+      makeNotice(`Flipped ${r.slot}: ${(r.original_score * 100).toFixed(1)}% → ${(r.new_score * 100).toFixed(1)}% (${r.steps_used} edit step${r.steps_used === 1 ? "" : "s"})`, "ok"),
+      el("div", r.counterfactual_text, "sms-bubble"),
+      el("p", "Applied edit: " + (r.edits || []).join(" → "), "sm ink2")
+    );
+    box.children[1].style.marginTop = "12px";
+  } else {
+    box.append(makeNotice(`No minimal verdict flip found within ${r.max_edits} edits.`));
+  }
+  box.append(el("p", r.disclaimer, "mute xs"));
+  switchSubtab("sub-cf");
+});
+
+$("btn-redteam").onclick = () => runBusy($("btn-redteam"), async () => {
+  const text = $("msg").value.trim();
+  if (!text) return;
+  const r = await api("redteam", "POST", { text });
+  const box = $("sub-rt");
+  box.replaceChildren();
+  const pct = Math.round((r.resilience_rate || 0) * 100);
+  box.append(
+    makeNotice(`Resilience: ${r.resisted}/${r.total_attacks} attacks resisted (${pct}%) · ${r.bypassed} bypass(es)`, r.bypassed ? "bad" : "ok")
+  );
+  const rows = (r.attacks || []).map(a => {
+    const badge = el("span", a.flipped ? "BYPASSED" : "RESISTED", `verdict-badge ${a.flipped ? "risk" : "safe"}`);
+    const act = el("div");
+    if (a.flipped && USER) {
+      const fbBtn = el("button", "Send to Review", "ghost sm-btn");
+      fbBtn.onclick = async () => {
+        await api("feedback", "POST", {
+          text: a.mutated_text,
+          consent_given: true,
+          model_version: r.run_id || "active",
+          predicted_score: a.score,
+          predicted_verdict: a.verdict ? "smishing" : "non_smishing",
+          suggested_label: r.original_verdict ? "smishing" : "ham",
+          notes: `Red-team bypass via ${a.name}`,
+        });
+        fbBtn.textContent = "Queued";
+        fbBtn.disabled = true;
+      };
+      act.append(fbBtn);
+    } else {
+      act.textContent = "-";
+    }
+    return [a.name, `${(a.score * 100).toFixed(1)}% (${a.delta >= 0 ? "+" : ""}${(a.delta * 100).toFixed(1)})`, badge, act];
+  });
+  const sc = el("div", null, "scroll");
+  sc.style.marginTop = "12px";
+  sc.append(makeTable(["Attack", "Mutated Score", "Result", "Action"], rows));
+  box.append(sc);
+  switchSubtab("sub-rt");
+});
+
+/* Opt-in NVIDIA Nemotron AI Copilot & Vision OCR */
+function renderLlmPanel(res, isVision = false) {
+  const box = $("sub-llm");
+  box.replaceChildren();
+  const vCls = res.verdict === "smishing" ? "risk" : (res.verdict === "suspicious" ? "warn" : "safe");
+  const card = el("div", null, `playbook-box ${res.verdict === "smishing" ? "high" : (res.verdict === "suspicious" ? "medium" : "low")}`);
+  card.style.marginTop = "0";
+  const head = el("div", null, "row");
+  head.append(
+    el("span", (res.verdict || "suspicious").toUpperCase(), `verdict-badge ${vCls}`),
+    el("span", res.model || (CFG.llm_model || "nemotron"), "badge mono")
+  );
+  card.append(head);
+  if (res.risk_score != null) {
+    const rBar = el("div", null, "stream-bar");
+    rBar.style.margin = "10px 0 6px";
+    const rFill = el("i");
+    rFill.style.width = `${Math.max(3, Math.min(100, res.risk_score * 100))}%`;
+    rFill.style.background = vCls === "risk" ? "var(--bad)" : (vCls === "warn" ? "var(--warn)" : "var(--ok)");
+    rBar.append(rFill);
+    card.append(rBar, el("div", `LLM Risk Estimate: ${(res.risk_score * 100).toFixed(0)}% · ${res.category || (isVision ? "Screenshot Vision Inspection" : "Second Opinion")}`, "xs mute mono"));
+  }
+  if (res.summary) card.append(el("p", res.summary, "sm"));
+  if (res.guardrail_note) card.append(makeNotice(res.guardrail_note, "bad"));
+
+  const flags = isVision ? (res.visual_cues || []) : (res.red_flags || []);
+  if (flags.length) {
+    const lbl = el("div", isVision ? "Visual cues spotted" : "Red flags", "eyebrow");
+    lbl.style.marginTop = "12px";
+    const ul = el("ul");
+    flags.forEach(f => ul.append(el("li", f)));
+    card.append(lbl, ul);
+  }
+  if ((res.safe_actions || []).length) {
+    const lbl = el("div", "Recommended safe actions", "eyebrow");
+    lbl.style.marginTop = "12px";
+    const ul = el("ul");
+    res.safe_actions.forEach(a => ul.append(el("li", a)));
+    card.append(lbl, ul);
+  }
+  if (res.clean_text && res.clean_text.trim() !== $("msg").value.trim()) {
+    const applyBtn = el("button", "Replace composer with cleaned text", "ghost sm-btn");
+    applyBtn.style.marginTop = "12px";
+    applyBtn.onclick = () => {
+      $("msg").value = res.clean_text;
+      updateCounters();
+      $("inspect-alert").replaceChildren(makeNotice("Applied cleaned OCR text. Click Analyze message to re-score with SC-AGF.", "ok"));
+    };
+    card.append(applyBtn);
+  }
+  box.append(card);
+  box.append(el("p", "Cloud AI output is a second opinion and cannot override high-risk local Link Forensics. Never paste passwords or private secrets.", "mute xs"));
+  switchSubtab("sub-llm");
+}
+
+$("btn-llm").onclick = () => runBusy($("btn-llm"), async () => {
+  const text = $("msg").value.trim();
+  if (!text) {
+    $("inspect-alert").replaceChildren(makeNotice("Paste an SMS message or extract text from a screenshot first."));
+    return;
+  }
+  if (!CFG.llm_configured) {
+    $("sub-llm").replaceChildren(
+      makeNotice(`Set NVIDIA_API_KEY (or IFG_LLM_API_KEY) in your environment and restart the server to enable ${CFG.llm_model || "Nemotron Vision-Language"} Copilot.`)
+    );
+    switchSubtab("sub-llm");
+    return;
+  }
+  const ok = confirm(`Send this SMS text to your configured LLM endpoint (${CFG.llm_model}) for a second opinion?`);
+  if (!ok) return;
+  const r = await api("llm/analyze", "POST", { text, consent_cloud_llm: true });
+  renderLlmPanel(r, false);
+});
+
+/* Screenshot OCR Upload / Drag-Drop */
+function joinOcrLines(text) {
+  return String(text || "").split(/\r?\n/).map(s => s.trim()).filter(Boolean).join(" ");
+}
+async function handleOcrFile(file) {
+  if (!file) return;
+  const useVl = Boolean($("ocr-use-vl") && $("ocr-use-vl").checked);
+  if (useVl && !CFG.llm_configured) {
+    $("inspect-alert").replaceChildren(
+      makeNotice(`Nemotron Vision OCR needs NVIDIA_API_KEY set in your environment. Uncheck the toggle to use 100% local RapidOCR.`)
+    );
+    return;
+  }
+  $("ocr-sub").textContent = useVl ? `Reading ${file.name} with Nemotron VL...` : `Running local OCR on ${file.name}...`;
+  $("inspect-alert").replaceChildren(
+    makeNotice(useVl ? `Analyzing screenshot "${file.name}" with Nemotron Vision-Language...` : `Extracting text from "${file.name}" with local OCR...`)
+  );
+  const reader = new FileReader();
+  reader.onload = async () => {
+    try {
+      const out = useVl
+        ? await api("llm/vision-ocr", "POST", { image_base64: reader.result, content_type: file.type || "image/jpeg", consent_cloud_llm: true })
+        : await api("ocr", "POST", { image_base64: reader.result, content_type: file.type || "image/png" });
+      $("msg").value = useVl ? (out.text || "") : joinOcrLines(out.text);
+      $("ocr-sub").textContent = `Extracted from ${file.name} via ${out.engine}`;
+      updateCounters();
+      if (useVl) renderLlmPanel(out, true);
+      $("inspect-alert").replaceChildren(
+        makeNotice(
+          useVl
+            ? `Extracted clean SMS text via ${out.engine} and inspected visual cues. Click Analyze message to fuse with SC-AGF.`
+            : `Extracted text via ${out.engine} into one message. Trim phone status-bar text if needed, then click Analyze message.`,
+          "ok"
+        )
+      );
+    } catch (err) {
+      $("ocr-sub").textContent = "Drop PNG, JPEG, or WEBP here · Local OCR, never uploaded";
+      $("inspect-alert").replaceChildren(makeNotice(err.message, "bad"));
+    }
+  };
+  reader.readAsDataURL(file);
+}
+$("ocr-file").onchange = e => { handleOcrFile(e.target.files && e.target.files[0]); e.target.value = ""; };
+$("ocr-drop").ondragover = e => { e.preventDefault(); $("ocr-drop").classList.add("drag"); };
+$("ocr-drop").ondragleave = () => $("ocr-drop").classList.remove("drag");
+$("ocr-drop").ondrop = e => {
+  e.preventDefault();
+  $("ocr-drop").classList.remove("drag");
+  handleOcrFile(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]);
+};
+
+/* Batch Scanner & Campaign Radar */
+let LAST_BATCH = [];
+$("btn-batch-clear").onclick = () => {
+  $("batch-input").value = "";
+  $("batch-summary").replaceChildren();
+  $("batch-kpis").replaceChildren();
+  $("batch-table").replaceChildren();
+  $("batch-file-sub").textContent = "1 SMS per line for bulk waves · screenshots auto-extract via local OCR";
+  $("btn-batch-export").style.display = "none";
+};
+function handleBatchFile(f) {
+  if (!f) return;
+  const lowName = (f.name || "").toLowerCase();
+  const isImage = (f.type || "").startsWith("image/") || /\.(png|jpe?g|webp|gif|bmp)$/.test(lowName);
+  if (isImage) {
+    $("batch-file-sub").textContent = `Extracting OCR from ${f.name}...`;
+    $("batch-summary").replaceChildren(makeNotice(`Detected image "${f.name}". Extracting text with local OCR...`));
+    const reader = new FileReader();
+    reader.onload = async () => {
+      try {
+        const out = await api("ocr", "POST", { image_base64: reader.result, content_type: f.type || "image/jpeg" });
+        const joined = joinOcrLines(out.text);
+        $("batch-input").value = joined;
+        $("batch-file-sub").textContent = `Loaded screenshot ${f.name} via ${out.engine}`;
+        const openBtn = el("button", "Open in Inspector", "ghost sm-btn");
+        openBtn.style.marginLeft = "8px";
+        openBtn.onclick = () => {
+          $("msg").value = joined;
+          updateCounters();
+          switchTab("Inspector");
+          $("inspect-alert").replaceChildren(
+            makeNotice(`Loaded OCR text from "${f.name}". Trim any phone status-bar text if needed, then click Analyze message.`, "ok")
+          );
+        };
+        $("batch-summary").replaceChildren(
+          makeNotice([document.createTextNode(`Extracted "${f.name}" via ${out.engine} as 1 single-line SMS. Scan below or `), openBtn], "ok")
+        );
+      } catch (err) {
+        $("batch-summary").replaceChildren(makeNotice(err.message, "bad"));
+      }
+    };
+    reader.readAsDataURL(f);
+    return;
+  }
+  const isText = (f.type || "").startsWith("text/") || f.type === "application/vnd.ms-excel" || /\.(csv|txt)$/.test(lowName);
+  if (!isText) {
+    $("batch-summary").replaceChildren(makeNotice(`Unsupported file "${f.name}". Upload a UTF-8 .csv/.txt file or a PNG/JPEG/WEBP screenshot.`, "bad"));
+    return;
+  }
+  const r = new FileReader();
+  r.onload = () => {
+    const content = String(r.result || "");
+    if (/\u0000/.test(content)) {
+      $("batch-summary").replaceChildren(makeNotice(`File "${f.name}" appears to be binary, not plain UTF-8 text.`, "bad"));
+      return;
+    }
+    $("batch-input").value = content;
+    $("batch-file-sub").textContent = `Loaded ${f.name}`;
+    $("batch-summary").replaceChildren();
+  };
+  r.readAsText(f);
+}
+$("batch-file").onchange = e => { handleBatchFile(e.target.files && e.target.files[0]); e.target.value = ""; };
+$("batch-drop").ondragover = e => { e.preventDefault(); $("batch-drop").classList.add("drag"); };
+$("batch-drop").ondragleave = () => $("batch-drop").classList.remove("drag");
+$("batch-drop").ondrop = e => {
+  e.preventDefault();
+  $("batch-drop").classList.remove("drag");
+  handleBatchFile(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]);
+};
+
+$("btn-batch-scan").onclick = () => runBusy($("btn-batch-scan"), async () => {
+  const csv_text = $("batch-input").value.trim();
+  if (!csv_text) {
+    $("batch-summary").replaceChildren(makeNotice("Paste at least one SMS message or upload a .csv/.txt file first."));
+    return;
+  }
+  const res = await api("batch/scan", "POST", { csv_text, persist_campaigns: true });
+  LAST_BATCH = res.results || [];
+  $("btn-batch-export").style.display = LAST_BATCH.length ? "inline-flex" : "none";
+
+  const reviewN = Number(res.needs_review_count || 0);
+  const kpiGrid = el("div", null, "kpi-grid");
+  [
+    ["Scanned", String(res.total), ""],
+    ["Flagged Smishing", String(res.smishing_count), res.smishing_count ? "bad" : "ok"],
+    ["Needs Review", String(reviewN), reviewN ? "warn" : "ok"],
+    ["Campaign Clusters", String((res.campaigns || []).length), (res.campaigns || []).length ? "warn" : ""],
+  ].forEach(([lbl, val, kcls]) => {
+    const k = el("div", null, "kpi" + (kcls ? " " + kcls : ""));
+    k.append(el("div", lbl, "eyebrow"), el("div", val, "val"));
+    kpiGrid.append(k);
+  });
+  $("batch-kpis").replaceChildren(kpiGrid);
+  const noticeCls = res.smishing_count ? "bad" : (reviewN ? "" : "ok");
+  $("batch-summary").replaceChildren(
+    makeNotice(`Scan complete: ${res.smishing_count} smishing, ${reviewN} needs review out of ${res.total} message(s) (${res.skipped_blank} blank skipped).`, noticeCls)
+  );
+  const rows = LAST_BATCH.map(r => {
+    const sp = el("span", null, "score-pill");
+    const mb = el("span", null, "mini-bar");
+    const mi = el("i");
+    mi.style.width = `${Math.max(3, Math.min(100, r.score * 100))}%`;
+    mi.style.background = r.smishing ? "var(--bad)" : ((r.needs_review || r.score >= 0.35) ? "var(--warn)" : "var(--ok)");
+    mb.append(mi);
+    sp.append(mb, `${(r.score * 100).toFixed(1)}%`);
+    const vBadge = el(
+      "span",
+      r.smishing ? "SMISHING" : (r.needs_review ? "REVIEW" : "SAFE"),
+      `verdict-badge ${r.smishing ? "risk" : (r.needs_review ? "warn" : "safe")}`
+    );
+    if (r.conflict_alert) vBadge.title = r.conflict_alert;
+    return [
+      String(r.index),
+      r.text.slice(0, 88),
+      sp,
+      vBadge,
+      r.playbook || "-",
+      String(r.flagged_links != null ? r.flagged_links : (r.high_risk_links || 0)),
+    ];
+  });
+  $("batch-table").replaceChildren(makeTable(["#", "Message", "Score", "Verdict", "Playbook", "Flagged Links"], rows));
+  loadCampaigns();
+}, "batch-summary");
+
+$("btn-batch-export").onclick = () => {
+  if (!LAST_BATCH.length) return;
+  const esc = v => `"${String(v == null ? "" : v).replaceAll('"', '""')}"`;
+  const lines = ["index,score,smishing,playbook,high_risk_links,text"];
+  LAST_BATCH.forEach(r => lines.push([r.index, r.score, r.smishing, esc(r.playbook), r.high_risk_links, esc(r.text)].join(",")));
+  const blob = new Blob([lines.join("\n")], { type: "text/csv" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "intellifusionguard_batch_results.csv";
+  a.click();
+};
+
+async function loadCampaigns() {
+  const box = $("campaign-list");
+  try {
+    const clusters = await api("campaigns");
+    if (!clusters.length) {
+      box.replaceChildren(el("p", "No coordinated campaign clusters stored yet. Scan a batch above.", "mute sm"));
+      return;
+    }
+    box.replaceChildren();
+    clusters.forEach(cl => {
+      const c = el("div", null, "cluster-card");
+      const top = el("div", null, "row");
+      const left = el("div", null, "actions");
+      left.style.gap = "8px";
+      left.append(el("strong", cl.cluster_id, "mono sm"), el("span", `${cl.size} message(s)`, "badge"));
+      const right = el("div", null, "actions");
+      right.style.gap = "6px";
+      right.append(el("span", `Mean ${(cl.mean_score * 100).toFixed(1)}%`, "verdict-badge risk"));
+      const delBtn = el("button", "Remove", "danger-ghost sm-btn");
+      delBtn.onclick = async () => {
+        try {
+          await api(`campaigns/${encodeURIComponent(cl.cluster_id)}`, "DELETE");
+          loadCampaigns();
+        } catch (err) {
+          $("batch-summary").replaceChildren(makeNotice(err.message, "bad"));
+        }
+      };
+      right.append(delBtn);
+      top.append(left, right);
+      c.append(top, el("div", cl.template_skeleton, "skeleton-box"));
+      const meta = el("div", null, "sig-grid");
+      (cl.domains || []).forEach(d => meta.append(el("span", d, "badge mono")));
+      (cl.top_playbooks || []).forEach(p => meta.append(el("span", p, "badge")));
+      c.append(meta);
+      box.append(c);
+    });
+  } catch (err) {
+    box.replaceChildren(el("p", err.message, "mute sm"));
+  }
+}
+$("btn-refresh-campaigns").onclick = loadCampaigns;
+$("btn-clear-campaigns").onclick = async () => {
+  if (!confirm("Clear all stored campaign clusters from the radar?")) return;
+  try {
+    await api("campaigns", "DELETE");
+    loadCampaigns();
+  } catch (err) {
+    $("batch-summary").replaceChildren(makeNotice(err.message, "bad"));
+  }
+};
+
+/* Webhook API Keys */
+async function loadApiKeys() {
+  const box = $("keys-table");
+  try {
+    const keys = await api("keys");
+    if (!keys.length) {
+      box.replaceChildren(el("p", "No active API keys yet.", "mute sm"));
+      return;
+    }
+    const rows = keys.map(k => {
+      const rev = el("button", "Revoke", "danger-ghost sm-btn");
+      rev.onclick = async () => { await api(`keys/${k.id}`, "DELETE"); loadApiKeys(); };
+      return [k.name, el("span", k.prefix + "...", "mono"), k.scopes, k.last_used_at ? k.last_used_at.slice(0, 19).replace("T", " ") : "never", rev];
+    });
+    box.replaceChildren(makeTable(["Name", "Prefix", "Scopes", "Last Used (UTC)", "Action"], rows));
+  } catch (err) {
+    box.replaceChildren(el("p", err.message, "mute sm"));
+  }
+}
+$("btn-create-key").onclick = async () => {
+  const name = $("key-name").value.trim() || "webhook-key";
+  try {
+    const out = await api("keys", "POST", { name });
+    $("key-name").value = "";
+    const copyBtn = el("button", "Copy key", "ghost sm-btn");
+    copyBtn.style.marginLeft = "8px";
+    copyBtn.onclick = () => {
+      navigator.clipboard?.writeText(out.api_key).catch(() => {});
+      copyBtn.textContent = "Copied!";
+    };
+    $("new-key-banner").replaceChildren(
+      makeNotice([
+        document.createTextNode("Copy this API key now (shown once): "),
+        el("code", out.api_key, "mono"),
+        copyBtn,
+      ], "ok")
+    );
+    loadApiKeys();
+  } catch (err) {
+    $("new-key-banner").replaceChildren(makeNotice(err.message, "bad"));
+  }
+};
+
+function renderFeedbackForm() {
+  if (!LAST_CHECK || !USER) return;
+  const slots = Object.entries(LAST_CHECK.models || {});
+  if (!slots.length) return;
+  const [slot, primary] = slots[0];
+  const box = $("sub-fb");
+  box.replaceChildren();
+  const sel = el("select");
+  sel.style.marginBottom = "10px";
+  ["ham", "spam", "smishing"].forEach(lbl => {
+    const o = el("option", `Correct label: ${lbl}`);
+    o.value = lbl;
+    sel.append(o);
+  });
+  const notes = el("input");
+  notes.placeholder = "Optional notes for reviewer";
+  const chkWrap = el("label", null, "chk-inline");
+  const chk = el("input");
+  chk.type = "checkbox";
+  chkWrap.append(chk, el("span", "I consent to storing this message text for human review"));
+  const sub = el("button", "Submit feedback");
+  sub.onclick = async () => {
+    try {
+      const out = await api("feedback", "POST", {
+        text: LAST_CHECK.text,
+        consent_given: chk.checked,
+        model_version: primary.run_id,
+        predicted_score: primary.score,
+        predicted_verdict: primary.smishing ? "smishing" : "non_smishing",
+        suggested_label: sel.value,
+        notes: notes.value,
+      });
+      box.replaceChildren(makeNotice(`Submitted feedback #${out.id} (status: ${out.status}).`, "ok"));
+    } catch (err) {
+      box.replaceChildren(makeNotice(err.message, "bad"));
+    }
+  };
+  box.append(el("p", `Reporting ${slot} (${primary.run_id}) prediction`, "mute sm"), sel, notes, chkWrap, sub);
+}
+$("btn-report").onclick = () => { renderFeedbackForm(); switchSubtab("sub-fb"); };
+$("tab-sub-fb").onclick = () => { renderFeedbackForm(); switchSubtab("sub-fb"); };
+
+/* Shared table & Modern Interactive SVG Analytics Suite */
+let CHART_TIP = null;
+function ensureTip() {
+  if (!CHART_TIP) {
+    CHART_TIP = el("div", null, "chart-tip");
+    document.body.append(CHART_TIP);
+  }
+  return CHART_TIP;
+}
+function showTip(evt, title, rows) {
+  const tip = ensureTip();
+  tip.replaceChildren(el("div", title, "ct-title"));
+  (rows || []).forEach(r => {
+    const row = el("div", null, "ct-row");
+    const left = el("span");
+    if (r.color) {
+      const d = el("i", null, "ct-dot");
+      d.style.background = r.color;
+      left.append(d);
+    }
+    left.append(document.createTextNode(r.label));
+    row.append(left, el("strong", r.value, "mono"));
+    tip.append(row);
+  });
+  tip.style.left = Math.min(window.innerWidth - 130, Math.max(110, evt.clientX)) + "px";
+  tip.style.top = Math.max(70, evt.clientY - 10) + "px";
+  tip.classList.add("show");
+}
+function hideTip() {
+  if (CHART_TIP) CHART_TIP.classList.remove("show");
+}
+
+function makeTable(headers, rows) {
+  const t = el("table");
+  const thead = document.createElement("thead");
+  const hr = el("tr");
+  headers.forEach(h => hr.append(el("th", h)));
+  thead.append(hr);
+  t.append(thead);
+  const tbody = document.createElement("tbody");
+  rows.forEach(r => {
+    const tr = el("tr");
+    r.forEach(c => {
+      const td = el("td");
+      if (c instanceof Node) td.append(c);
+      else td.textContent = c == null ? "-" : String(c);
+      tr.append(td);
+    });
+    tbody.append(tr);
+  });
+  t.append(tbody);
+  return t;
+}
+
+function wilson(k, n) {
+  if (!n) return [0, 0];
+  const z = 1.96, p = k / n, d = 1 + (z * z) / n, c = p + (z * z) / (2 * n);
+  const a = z * Math.sqrt((p * (1 - p)) / n + (z * z) / (4 * n * n));
+  return [Math.max(0, (c - a) / d), Math.min(1, (c + a) / d)];
+}
+
+const CHART_PALETTE = ["#6884ff", "#f59e0b", "#10b981", "#fb7185", "#a78bfa", "#38bdf8"];
+let RES_CACHE = null;
+let RES_HIDDEN = new Set();
+let RES_CHART_MODE = "bars"; // "bars" | "lollipop"
+let RES_CM_SPLIT = "test";   // "test" | "d_edge_overall"
+
+function renderRadarChart(runEntries, hiddenSet) {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+  const ringCol = isDark ? "rgba(255,255,255,.08)" : "rgba(15,23,42,.09)";
+  const lblCol = isDark ? "#9aa5ba" : "#475569";
+  const axes = [
+    ["Precision", r => (r.test && r.test.precision) || 0],
+    ["Recall", r => (r.test && r.test.recall) || 0],
+    ["Test F1", r => (r.test && r.test.f1) || 0],
+    ["PR-AUC", r => (r.test && r.test.pr_auc) || 0],
+    ["D_edge F1", r => (r.d_edge_overall && r.d_edge_overall.f1) || 0],
+  ];
+  const W = 440, H = 300, cx = W / 2, cy = H / 2 + 6, R = 104;
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", class: "chart-svg", role: "img" });
+  const ang = i => -Math.PI / 2 + (2 * Math.PI * i) / axes.length;
+  const pt = (i, v) => [cx + R * v * Math.cos(ang(i)), cy + R * v * Math.sin(ang(i))];
+
+  [0.25, 0.5, 0.75, 1.0].forEach(lvl => {
+    const pts = axes.map((_, i) => pt(i, lvl).map(n => n.toFixed(1)).join(",")).join(" ");
+    svg.append(S("polygon", { points: pts, fill: "none", stroke: ringCol, "stroke-width": lvl === 1 ? 1.2 : 1, "stroke-dasharray": lvl === 1 ? "" : "3,3" }));
+    svg.append(S("text", { x: cx + 4, y: cy - R * lvl + 11, fill: lblCol, "font-size": 9.5 }, Math.round(lvl * 100) + "%"));
+  });
+  axes.forEach(([label], i) => {
+    const [x1, y1] = pt(i, 1.0);
+    const [lx, ly] = pt(i, 1.22);
+    svg.append(S("line", { x1: cx, y1: cy, x2: x1.toFixed(1), y2: y1.toFixed(1), stroke: ringCol }));
+    svg.append(S("text", {
+      x: lx.toFixed(1), y: (ly + 4).toFixed(1),
+      "text-anchor": Math.abs(lx - cx) < 18 ? "middle" : (lx > cx ? "start" : "end"),
+      fill: lblCol, "font-size": 11.5, "font-weight": 600,
+    }, label));
+  });
+
+  runEntries.forEach(([id, run], si) => {
+    if (hiddenSet.has(id)) return;
+    const col = CHART_PALETTE[si % CHART_PALETTE.length];
+    const coords = axes.map(([, fn], i) => ({ val: fn(run), p: pt(i, Math.max(0.02, Math.min(1, fn(run)))) }));
+    const polyPts = coords.map(c => c.p.map(n => n.toFixed(1)).join(",")).join(" ");
+    svg.append(S("polygon", {
+      points: polyPts, fill: col, "fill-opacity": 0.14, stroke: col, "stroke-width": 2.2, "stroke-linejoin": "round",
+    }));
+    coords.forEach((c, ai) => {
+      const dot = S("circle", { cx: c.p[0].toFixed(1), cy: c.p[1].toFixed(1), r: 4, fill: col, stroke: isDark ? "#10131b" : "#fff", "stroke-width": 1.6, class: "bar-mark" });
+      dot.addEventListener("mousemove", evt => {
+        showTip(evt, `${id} · ${axes[ai][0]}`, [
+          { color: col, label: "Score", value: `${(c.val * 100).toFixed(2)}%` },
+          { label: "Mode", value: run.mode || "baseline" },
+        ]);
+      });
+      dot.addEventListener("mouseleave", hideTip);
+      svg.append(dot);
+    });
+  });
+  return svg;
+}
+
+function renderConfusionMatrixCard(runEntries, activeRunIds) {
+  const card = el("div", null, "card");
+  // Prefer the live champion run with confusion counts, else latest run with tp/tn/fp/fn
+  const candidate = runEntries.find(([id, r]) => activeRunIds.has(id) && r[RES_CM_SPLIT] && r[RES_CM_SPLIT].tp != null)
+    || runEntries.find(([, r]) => r[RES_CM_SPLIT] && r[RES_CM_SPLIT].tp != null);
+
+  const head = el("div", null, "row");
+  const titleWrap = el("div");
+  titleWrap.append(
+    el("div", "Calibration & Errors", "eyebrow"),
+    el("h3", candidate ? `Confusion Matrix · ${candidate[0]}` : "Confusion Matrix")
+  );
+  titleWrap.children[1].style.marginTop = "3px";
+  const toggle = el("div", null, "view-toggle");
+  [["test", "Test"], ["d_edge_overall", "D_edge"]].forEach(([key, lbl]) => {
+    const b = el("button", lbl, RES_CM_SPLIT === key ? "on" : "");
+    b.onclick = () => { RES_CM_SPLIT = key; drawResults(); };
+    toggle.append(b);
+  });
+  head.append(titleWrap, toggle);
+  card.append(head);
+
+  if (!candidate) {
+    card.append(el("p", "No confusion matrix counts saved for this split.", "mute sm"));
+    return card;
+  }
+  const [, run] = candidate;
+  const m = run[RES_CM_SPLIT];
+  const tp = m.tp || 0, fp = m.fp || 0, fn = m.fn || 0, tn = m.tn || 0;
+  const negTot = Math.max(1, tn + fp), posTot = Math.max(1, tp + fn);
+
+  const grid = el("div", null, "cm-grid");
+  grid.append(
+    el("div", "", "cm-hdr"),
+    el("div", "Pred Legit", "cm-hdr"),
+    el("div", "Pred Smish", "cm-hdr")
+  );
+  const mkCell = (val, tot, lbl, rgb, tipTitle) => {
+    const pct = (val / tot) * 100;
+    const alpha = Math.max(0.08, Math.min(0.36, (val / tot) * 0.38));
+    const c = el("div", null, "cm-cell");
+    c.style.background = `rgba(${rgb},${alpha.toFixed(2)})`;
+    c.style.borderColor = `rgba(${rgb},0.34)`;
+    c.append(
+      el("div", String(val), "cm-n"),
+      el("div", lbl, "cm-lbl"),
+      el("div", `${pct.toFixed(1)}% of row`, "cm-pct")
+    );
+    c.addEventListener("mousemove", evt => {
+      showTip(evt, tipTitle, [
+        { label: "Count", value: `${val} / ${tot}` },
+        { label: "Row Share", value: `${pct.toFixed(1)}%` },
+      ]);
+    });
+    c.addEventListener("mouseleave", hideTip);
+    return c;
+  };
+  grid.append(
+    el("div", "Actual Legit", "cm-hdr"),
+    mkCell(tn, negTot, "True Neg (TN)", "16,185,129", "True Negative · Legit cleared"),
+    mkCell(fp, negTot, "False Pos (FP)", "245,158,11", "False Positive · False alarm"),
+    el("div", "Actual Smish", "cm-hdr"),
+    mkCell(fn, posTot, "False Neg (FN)", "244,63,94", "False Negative · Missed scam"),
+    mkCell(tp, posTot, "True Pos (TP)", "104,132,255", "True Positive · Scam caught")
+  );
+  card.append(grid);
+
+  const pills = el("div", null, "sig-grid");
+  pills.style.marginTop = "14px";
+  if (m.roc_auc != null) pills.append(el("span", `ROC-AUC ${m.roc_auc.toFixed(4)}`, "badge mono"));
+  if (m.brier != null) pills.append(el("span", `Brier ${m.brier.toFixed(4)}`, "badge mono"));
+  if (m.ece != null) pills.append(el("span", `ECE ${m.ece.toFixed(4)}`, "badge mono"));
+  if (m.ham_fpr != null) pills.append(el("span", `Ham FPR ${(m.ham_fpr * 100).toFixed(1)}%`, "badge mono"));
+  if (m.spam_fpr != null) pills.append(el("span", `Spam FPR ${(m.spam_fpr * 100).toFixed(1)}%`, "badge mono"));
+  if (run.temperature != null) pills.append(el("span", `T=${Number(run.temperature).toFixed(2)}`, "badge mono"));
+  if (m.threshold != null) pills.append(el("span", `Thr ${(m.threshold * 100).toFixed(0)}%`, "badge mono"));
+  card.append(pills);
+  return card;
+}
+
+function renderModernSliceChart(groups, seriesNames, hiddenSet, mode, uid) {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+  const gridCol = isDark ? "rgba(255,255,255,.07)" : "rgba(15,23,42,.08)";
+  const lblCol = isDark ? "#94a0b8" : "#475569";
+  const W = 680, H = 264, L = 46, B = 56, T = 18, R = 16, pw = W - L - R, ph = H - T - B;
+  const svg = S("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", class: "chart-svg", role: "img" });
+  const defs = S("defs");
+  seriesNames.forEach((nm, si) => {
+    const col = CHART_PALETTE[si % CHART_PALETTE.length];
+    const g = S("linearGradient", { id: `${uid}-g-${si}`, x1: 0, y1: 0, x2: 0, y2: 1 });
+    g.append(
+      S("stop", { offset: "0%", "stop-color": col, "stop-opacity": 0.98 }),
+      S("stop", { offset: "100%", "stop-color": col, "stop-opacity": 0.42 })
+    );
+    defs.append(g);
+  });
+  svg.append(defs);
+
+  for (let i = 0; i <= 4; i++) {
+    const y = T + ph - (ph * i) / 4;
+    svg.append(
+      S("line", { x1: L, x2: W - R, y1: y, y2: y, stroke: gridCol, "stroke-dasharray": i === 0 ? "" : "3,4" }),
+      S("text", { x: L - 8, y: y + 4, "text-anchor": "end", fill: lblCol, "font-size": 11, "font-weight": 500 }, Math.round(i * 25) + "%")
+    );
+  }
+
+  const visibleIdx = seriesNames.map((nm, i) => (hiddenSet.has(nm) ? -1 : i)).filter(i => i >= 0);
+  const gw = pw / Math.max(groups.length, 1);
+  const ns = Math.max(visibleIdx.length, 1);
+  const Y = v => T + ph - ph * Math.min(Math.max(v, 0), 1);
+
+  groups.forEach((g, gi) => {
+    const cx = L + gw * (gi + 0.5);
+    const sliceName = g.label.replaceAll("|", " ");
+    if (mode === "lollipop") {
+      const span = Math.min(gw * 0.7, ns * 22);
+      const step = ns > 1 ? span / (ns - 1) : 0;
+      const xStart = ns > 1 ? cx - span / 2 : cx;
+      visibleIdx.forEach((si, pos) => {
+        const xm = xStart + pos * step;
+        const v = g.values[si], ci = g.cis[si], k = g.ks[si], n = g.ns[si];
+        const col = CHART_PALETTE[si % CHART_PALETTE.length];
+        const yV = Y(v), yHi = Y(ci[1]), yLo = Y(ci[0]);
+        svg.append(S("line", { x1: xm, x2: xm, y1: yHi, y2: yLo, stroke: col, "stroke-width": 4, "stroke-linecap": "round", "stroke-opacity": 0.28 }));
+        const dot = S("circle", { cx: xm, cy: yV, r: 6.2, fill: col, stroke: isDark ? "#10131b" : "#fff", "stroke-width": 2, class: "bar-mark" });
+        dot.addEventListener("mousemove", evt => {
+          showTip(evt, `${seriesNames[si]}`, [
+            { label: "Slice", value: sliceName },
+            { color: col, label: "Rate", value: `${(v * 100).toFixed(1)}% (${k}/${n})` },
+            { label: "95% CI", value: `[${(ci[0] * 100).toFixed(0)}%, ${(ci[1] * 100).toFixed(0)}%]` },
+          ]);
+        });
+        dot.addEventListener("mouseleave", hideTip);
+        svg.append(dot);
+      });
+    } else {
+      const bw = Math.min(28, (gw * 0.74) / ns);
+      const tot = ns * bw + Math.max(0, ns - 1) * 5;
+      const x0 = cx - tot / 2;
+      visibleIdx.forEach((si, pos) => {
+        const x = x0 + pos * (bw + 5);
+        const v = g.values[si], ci = g.cis[si], k = g.ks[si], n = g.ns[si];
+        const col = CHART_PALETTE[si % CHART_PALETTE.length];
+        const y = Y(v), h = Math.max(T + ph - y, 3);
+        const rect = S("rect", { x, y, width: bw, height: h, rx: 5, fill: `url(#${uid}-g-${si})`, class: "bar-mark" });
+        rect.addEventListener("mousemove", evt => {
+          showTip(evt, `${seriesNames[si]}`, [
+            { label: "Slice", value: sliceName },
+            { color: col, label: "Rate", value: `${(v * 100).toFixed(1)}% (${k}/${n})` },
+            { label: "95% CI", value: `[${(ci[0] * 100).toFixed(0)}%, ${(ci[1] * 100).toFixed(0)}%]` },
+          ]);
+        });
+        rect.addEventListener("mouseleave", hideTip);
+        svg.append(rect);
+        // Subtle CI range indicator
+        const xm = x + bw / 2, a = Y(ci[1]), b = Y(ci[0]);
+        svg.append(
+          S("line", { x1: xm, x2: xm, y1: a, y2: b, stroke: isDark ? "rgba(255,255,255,.45)" : "rgba(15,23,42,.38)", "stroke-width": 1.4, "stroke-linecap": "round", "pointer-events": "none" }),
+          S("circle", { cx: xm, cy: a, r: 2, fill: isDark ? "rgba(255,255,255,.65)" : "rgba(15,23,42,.5)", "pointer-events": "none" })
+        );
+      });
+    }
+    g.label.split("|").forEach((ln, li) => {
+      svg.append(S("text", { x: cx, y: H - B + 20 + li * 14, "text-anchor": "middle", fill: lblCol, "font-size": li === 0 ? 11.5 : 10, "font-weight": li === 0 ? 600 : 400 }, ln));
+    });
+  });
+  return svg;
+}
+
+function renderHeatCell(rawStr, countsObj, label) {
+  if (!rawStr || rawStr === "-") return el("span", "-", "mute xs");
+  let k = 0, n = 0;
+  if (countsObj && countsObj.n) {
+    k = countsObj.k;
+    n = countsObj.n;
+  } else if (String(rawStr).includes("/")) {
+    const parts = String(rawStr).split("/");
+    k = Number(parts[0]) || 0;
+    n = Number(parts[1]) || 0;
+  }
+  const rate = n ? k / n : 0;
+  const pill = el("span", rawStr, "heat-cell");
+  if (rate === 0) {
+    pill.style.background = "var(--ok-soft)";
+    pill.style.color = "var(--ok)";
+    pill.style.borderColor = "var(--ok-line)";
+  } else if (rate <= 0.08) {
+    pill.style.background = "var(--warn-soft)";
+    pill.style.color = "var(--warn)";
+    pill.style.borderColor = "var(--warn-line)";
+  } else {
+    pill.style.background = "var(--bad-soft)";
+    pill.style.color = "var(--bad)";
+    pill.style.borderColor = "var(--bad-line)";
+  }
+  pill.addEventListener("mousemove", evt => {
+    showTip(evt, label, [
+      { label: "Count", value: rawStr },
+      { label: "Rate", value: n ? `${(rate * 100).toFixed(1)}%` : "-" },
+    ]);
+  });
+  pill.addEventListener("mouseleave", hideTip);
+  return pill;
+}
+
+function drawResults() {
+  const root = $("res-root");
+  if (!RES_CACHE) return;
+  const data = RES_CACHE;
+  root.replaceChildren();
+  const runEntries = Object.entries(data.runs || {});
+  if (!runEntries.length) {
+    root.append(el("div", "No saved evaluation JSON files found.", "card"));
+    return;
+  }
+
+  const kpiGrid = el("div", null, "kpi-grid");
+  const testRuns = runEntries.filter(([, r]) => r.test);
+  const bestF1 = testRuns.length ? Math.max(...testRuns.map(([, r]) => r.test.f1 || 0)) : 0;
+  const bestAP = testRuns.length ? Math.max(...testRuns.map(([, r]) => r.test.pr_auc || 0)) : 0;
+  [
+    ["Discovered Runs", String(runEntries.length)],
+    ["Best Test F1", bestF1.toFixed(4)],
+    ["Best Test PR-AUC", bestAP.toFixed(4)],
+    ["Active Model Slots", String(Object.keys(CFG.model_slots || {}).length)],
+  ].forEach(([lbl, val]) => {
+    const k = el("div", null, "kpi");
+    k.append(el("div", lbl, "eyebrow"), el("div", val, "val"));
+    kpiGrid.append(k);
+  });
+  root.append(kpiGrid);
+
+  // Interactive global model series filter bar
+  const seriesNames = runEntries.map(([id]) => id);
+  const mkLegend = () => {
+    const leg = el("div", null, "leg");
+    seriesNames.forEach((nm, i) => {
+      const btn = el("button", null, "leg-pill" + (RES_HIDDEN.has(nm) ? " off" : ""));
+      btn.type = "button";
+      const sw = el("i");
+      sw.style.background = CHART_PALETTE[i % CHART_PALETTE.length];
+      btn.append(sw, document.createTextNode(nm));
+      btn.title = "Click to show/hide model across charts";
+      btn.onclick = () => {
+        if (RES_HIDDEN.has(nm)) RES_HIDDEN.delete(nm);
+        else if (RES_HIDDEN.size < seriesNames.length - 1) RES_HIDDEN.add(nm);
+        else RES_HIDDEN.clear();
+        drawResults();
+      };
+      leg.append(btn);
+    });
+    return leg;
+  };
+
+  // Top Modern Showcase Row: 5-Axis Radar + Live Confusion Matrix Heatmap
+  const activeRunIds = new Set(Object.values(CFG.model_slots || {}).map(s => s.run_id));
+  const topGrid = el("div", null, "grid2");
+  const radarCard = el("div", null, "card");
+  radarCard.append(
+    el("div", "Multi-Axis Profile", "eyebrow"),
+    el("h3", "Model Comparison Radar"),
+    el("p", "Hover points for exact metrics · click legend pills to filter models.", "mute xs"),
+    mkLegend(),
+    renderRadarChart(runEntries, RES_HIDDEN)
+  );
+  radarCard.children[1].style.marginTop = "3px";
+  topGrid.append(radarCard, renderConfusionMatrixCard(runEntries, activeRunIds));
+  root.append(topGrid);
+
+  // Upgraded D_edge Slice Charts with Gradient Bars / CI Lollipop toggle
+  const withEdge = runEntries.filter(([, r]) => r.d_edge_by_type && Object.keys(r.d_edge_by_type).length);
+  if (withEdge.length) {
+    const firstTypes = Object.keys(withEdge[0][1].d_edge_by_type);
+    const edgeNames = withEdge.map(([id]) => id);
+    const buildGroups = metricName => firstTypes
+      .filter(t => withEdge[0][1].d_edge_by_type[t].metric === metricName)
+      .map(t => {
+        const values = [], cis = [], ks = [], ns = [];
+        withEdge.forEach(([, r]) => {
+          const entry = r.d_edge_by_type[t];
+          const n = entry ? entry.n : 0;
+          const k = entry && entry.k != null ? entry.k : (entry ? Math.round(entry.value * n) : 0);
+          values.push(entry ? entry.value : 0);
+          cis.push(wilson(k, n));
+          ks.push(k);
+          ns.push(n);
+        });
+        return { label: `${t.replaceAll("_", " ")}|(n=${withEdge[0][1].d_edge_by_type[t].n})`, values, cis, ks, ns };
+      });
+
+    const mkModeSwitch = () => {
+      const sw = el("div", null, "view-toggle");
+      [["bars", "Bars"], ["lollipop", "CI Lollipop"]].forEach(([m, lbl]) => {
+        const b = el("button", lbl, RES_CHART_MODE === m ? "on" : "");
+        b.onclick = () => { RES_CHART_MODE = m; drawResults(); };
+        sw.append(b);
+      });
+      return sw;
+    };
+
+    const g2 = el("div", null, "grid2");
+    const recallGroups = buildGroups("recall");
+    if (recallGroups.length) {
+      const c1 = el("div", null, "card");
+      const h1 = el("div", null, "row");
+      const t1 = el("div");
+      t1.append(el("div", "Edge Sensitivity", "eyebrow"), el("h3", "Scams Caught — Recall (higher is better)"));
+      t1.children[1].style.marginTop = "2px";
+      h1.append(t1, mkModeSwitch());
+      c1.append(h1, el("p", "Smishing edge cases · 95% Wilson confidence intervals.", "mute xs"), renderModernSliceChart(recallGroups, edgeNames, RES_HIDDEN, RES_CHART_MODE, "rec"));
+      g2.append(c1);
+    }
+    const fprGroups = buildGroups("false_positive_rate");
+    if (fprGroups.length) {
+      const c2 = el("div", null, "card");
+      const h2 = el("div", null, "row");
+      const t2 = el("div");
+      t2.append(el("div", "Edge False Alarms", "eyebrow"), el("h3", "Benign Flagged — FPR (lower is better)"));
+      t2.children[1].style.marginTop = "2px";
+      h2.append(t2, mkModeSwitch());
+      c2.append(h2, el("p", "Legit edge cases (0% is best) · 95% Wilson confidence intervals.", "mute xs"), renderModernSliceChart(fprGroups, edgeNames, RES_HIDDEN, RES_CHART_MODE, "fpr"));
+      g2.append(c2);
+    }
+    root.append(g2);
+  }
+
+  // Robustness Stress Heatmap Matrix
+  if (data.robustness) {
+    const robRows = [];
+    Object.entries(data.robustness).forEach(([edit, models]) => {
+      Object.entries(models).forEach(([slot, vals]) => {
+        robRows.push([
+          edit,
+          el("span", slot, "mono"),
+          renderHeatCell(vals.evasion, vals.evasion_counts, `${edit} · Evasion`),
+          renderHeatCell(vals.ham_false_alarm, vals.ham_false_alarm_counts, `${edit} · Ham False Alarm`),
+          renderHeatCell(vals.spam_false_alarm, vals.spam_false_alarm_counts, `${edit} · Spam False Alarm`),
+          vals.false_alarm ? renderHeatCell(vals.false_alarm, null, `${edit} · Legacy Mixed FA`) : el("span", "-", "mute xs"),
+        ]);
+      });
+    });
+    const robCard = el("div", null, "card");
+    robCard.append(el("div", "Stress Suite Heatmap", "eyebrow"), el("h3", "Wording Perturbation Robustness"), el("div", null, "scroll"));
+    robCard.children[1].style.margin = "3px 0 12px";
+    robCard.lastChild.append(makeTable(["Edit", "Model", "Smishing Evasion", "Ham False Alarm", "Spam False Alarm", "Legacy Mixed FA"], robRows));
+    root.append(robCard);
+  }
+
+  // Compact Benchmark Leaderboard
+  const fmt = v => (v == null ? "-" : Number(v).toFixed(4));
+  const summaryRows = [];
+  runEntries.forEach(([runId, run]) => {
+    const statusPill = activeRunIds.has(runId)
+      ? el("span", "Live", "verdict-badge safe")
+      : el("span", "Archive", "badge");
+    ["test", "d_edge_overall"].forEach(split => {
+      const m = run[split];
+      if (!m) return;
+      summaryRows.push([
+        el("span", runId, "mono"),
+        statusPill.cloneNode(true),
+        split,
+        run.mode || "baseline",
+        fmt(m.precision), fmt(m.recall), fmt(m.f1), fmt(m.pr_auc), fmt(m.ece),
+      ]);
+    });
+  });
+  const sumCard = el("div", null, "card");
+  sumCard.append(el("div", "Benchmark Leaderboard", "eyebrow"), el("h3", "All Discovered Model Runs"), el("div", null, "scroll"));
+  sumCard.children[1].style.margin = "3px 0 12px";
+  sumCard.lastChild.append(makeTable(["Run ID", "State", "Split", "Mode", "Precision", "Recall", "F1", "PR-AUC", "ECE"], summaryRows));
+  root.append(sumCard);
+}
+
+async function loadResults() {
+  const root = $("res-root");
+  root.replaceChildren(el("p", "Loading evaluation metrics...", "mute sm"));
+  RES_CACHE = await api("results");
+  drawResults();
+}
+
+function renderHistoryRows() {
+  const q = ($("hist-search").value || "").trim().toLowerCase();
+  const filtered = q
+    ? HIST_ITEMS.filter(it => (it.text || "").toLowerCase().includes(q) || (it.verdict || "").toLowerCase().includes(q))
+    : HIST_ITEMS;
+  if (!filtered.length) {
+    $("hist-table").replaceChildren(el("p", "No matching checks found.", "mute sm"));
+    return;
+  }
+  const rows = filtered.map(it => {
+    const scoreTxt = Object.entries(it.scores || {})
+      .map(([k, v]) => `${k}: ${(Number(v.score) * 100).toFixed(1)}%`)
+      .join(" | ");
+    const vBadge = el("span", it.verdict, `verdict-badge ${it.verdict === "smishing" ? "risk" : "safe"}`);
+    const btn = el("button", "Inspect", "ghost sm-btn");
+    btn.disabled = !it.consent_stored;
+    btn.title = it.consent_stored ? "Load into Inspector" : "Message text was not retained";
+    btn.onclick = () => {
+      $("msg").value = it.text;
+      updateCounters();
+      switchTab("Inspector");
+    };
+    return [it.text, el("span", scoreTxt, "mono xs"), vBadge, it.created_at ? it.created_at.slice(0, 19).replace("T", " ") : "-", btn];
+  });
+  $("hist-table").replaceChildren(makeTable(["Message", "Scores", "Verdict", "Time (UTC)", "Action"], rows));
+}
+$("hist-search").oninput = renderHistoryRows;
+
+async function loadHistory() {
+  const data = await api("history");
+  HIST_ITEMS = data.items || [];
+  $("hist-meta").textContent = `${HIST_ITEMS.length} / ${data.total}`;
+  renderHistoryRows();
+}
+
+$("btn-export").onclick = async () => {
+  const data = await api("history/export");
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "intellifusionguard_export.json";
+  a.click();
+};
+
+$("btn-clear").onclick = async () => {
+  if (!confirm("Delete all your saved check history?")) return;
+  await api("history", "DELETE");
+  loadHistory();
+};
+
+async function loadReviewQueue() {
+  const st = $("rev-filter").value;
+  const items = await api("admin/feedback?status=" + encodeURIComponent(st));
+  if (!items.length) {
+    $("rev-table").replaceChildren(el("p", `No ${st} feedback items.`, "mute sm"));
+    return;
+  }
+  const rows = items.map(it => {
+    const act = el("div", null, "actions");
+    act.style.margin = "0";
+    ["accepted", "rejected", "uncertain"].forEach(decision => {
+      const b = el("button", decision, "ghost sm-btn");
+      b.onclick = async () => {
+        await api(`admin/feedback/${it.id}/review`, "POST", { status: decision });
+        loadReviewQueue();
+      };
+      act.append(b);
+    });
+    return [String(it.id), it.text || "[not retained]", `${it.predicted_verdict} (${it.model_version})`, it.suggested_label, act];
+  });
+  $("rev-table").replaceChildren(makeTable(["ID", "Text", "Predicted", "Suggested", "Action"], rows));
+}
+$("rev-filter").onchange = loadReviewQueue;
+
+async function bootstrap() {
+  try { CFG = await api("config"); } catch (_) {}
+  $("msg").maxLength = CFG.max_input_chars || 1000;
+  $("consent-history").checked = Boolean(CFG.store_raw_history_default);
+  updateCounters();
+
+  try {
+    const r = await fetch("/health/ready");
+    const h = await r.json();
+    const pill = $("ready-badge");
+    pill.classList.toggle("ok", Boolean(h.ok));
+    pill.classList.toggle("bad", !h.ok);
+    $("ready-txt").textContent = h.ok
+      ? `Ready: ${(h.models_loaded || []).join(", ")}`
+      : `Unavailable: ${h.error || "no models loaded"}`;
+  } catch (_) {
+    $("ready-badge").classList.add("bad");
+    $("ready-txt").textContent = "Server unreachable";
+  }
+
+  try {
+    const ex = await api("examples");
+    const box = $("examples");
+    ex.forEach(item => {
+      const b = el("button", item.label, "chip");
+      b.type = "button";
+      b.onclick = () => { $("msg").value = item.text; updateCounters(); };
+      box.append(b);
+    });
+  } catch (_) {}
+
+  try {
+    const me = await api("auth/me");
+    showApp(true, me);
+  } catch (_) {
+    if (!CFG.auth_required) showApp(true, null);
+    else showApp(false, null);
+  }
+}
+
+bootstrap();
+</script>
+</body>
+</html>

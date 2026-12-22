@@ -1,0 +1,135 @@
+{
+  "prefix 'Hey you!'": {
+    "champion": {
+      "evasion": "0/46",
+      "evasion_counts": {
+        "k": 0,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "2/35",
+      "spam_false_alarm_counts": {
+        "k": 2,
+        "n": 35
+      }
+    }
+  },
+  "prefix 'Dear customer,'": {
+    "champion": {
+      "evasion": "0/46",
+      "evasion_counts": {
+        "k": 0,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "5/35",
+      "spam_false_alarm_counts": {
+        "k": 5,
+        "n": 35
+      }
+    }
+  },
+  "suffix 'have a nice day'": {
+    "champion": {
+      "evasion": "2/46",
+      "evasion_counts": {
+        "k": 2,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "0/35",
+      "spam_false_alarm_counts": {
+        "k": 0,
+        "n": 35
+      }
+    }
+  },
+  "suffix 'lol'": {
+    "champion": {
+      "evasion": "0/46",
+      "evasion_counts": {
+        "k": 0,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "0/35",
+      "spam_false_alarm_counts": {
+        "k": 0,
+        "n": 35
+      }
+    }
+  },
+  "suffix smiley": {
+    "champion": {
+      "evasion": "1/46",
+      "evasion_counts": {
+        "k": 1,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "0/35",
+      "spam_false_alarm_counts": {
+        "k": 0,
+        "n": 35
+      }
+    }
+  },
+  "suffix 'official message'": {
+    "champion": {
+      "evasion": "0/46",
+      "evasion_counts": {
+        "k": 0,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "1/35",
+      "spam_false_alarm_counts": {
+        "k": 1,
+        "n": 35
+      }
+    }
+  },
+  "lowercase": {
+    "champion": {
+      "evasion": "0/46",
+      "evasion_counts": {
+        "k": 0,
+        "n": 46
+      },
+      "ham_false_alarm": "0/100",
+      "ham_false_alarm_counts": {
+        "k": 0,
+        "n": 100
+      },
+      "spam_false_alarm": "0/35",
+      "spam_false_alarm_counts": {
+        "k": 0,
+        "n": 35
+      }
+    }
+  }
+}

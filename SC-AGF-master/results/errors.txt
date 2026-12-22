@@ -1,0 +1,44 @@
+E013 | casual_smishing | true=1 | prob=0.000
+    Hey bestie 😄 saw your name on the lucky draw list lol, claim before midnight: lucky-draw-win.example/c
+E014 | casual_smishing | true=1 | prob=0.001
+    Lol you won't believe this, your parcel is stuck at the depot. Just pay 25 rs to release it: parcel-fix.example/r
+E015 | casual_smishing | true=1 | prob=0.001
+    Heyyy this is Priya from the bank, no stress but your account may freeze haha, quick verify here: bank-secure-verify.example/in
+E016 | casual_smishing | true=1 | prob=0.000
+    Psst, free recharge for 30 mins only 😉 grab it fast: free-recharge-now.example/go
+E017 | casual_smishing | true=1 | prob=0.001
+    Hi dear! tiny thing, your electricity will be cut tonight, no big deal just update bill here: power-bill-help.example/pay
+E019 | casual_smishing | true=1 | prob=0.000
+    Hey buddy, can u check this job offer? work from home, 3k per day, easy peasy: wfh-earn-daily.example/apply
+E020 | casual_smishing | true=1 | prob=0.000
+    Hope ur day is great 🙂 just a friendly reminder your SIM will be blocked, re-verify at sim-verify-fast.example
+E021 | casual_smishing | true=1 | prob=0.369
+    Yo! tax refund of 18,240 got approved, funny na? Collect it here: tax-refund-india.example/get
+E023 | casual_smishing | true=1 | prob=0.004
+    Good morning sunshine! your insurance bonus is ready, just share details here 😊 insure-bonus.example/form
+E024 | casual_smishing | true=1 | prob=0.000
+    Bro don't miss it lol, ur electricity subsidy ends today, claim: subsidy-claim-now.example/s
+E048 | indian_smishing | true=1 | prob=0.000
+    Part time job offer, earn 5000 daily by liking videos. Join: earn-daily-india.example/join
+E047 | indian_smishing | true=1 | prob=0.195
+    Your FASTag is blocked. Recharge now to continue: fastag-recharge-fix.example/pay
+E045 | indian_smishing | true=1 | prob=0.000
+    Bhai paytm KYC pending hai, 24 ghante mein update karo warna wallet band: paytm-kyc-update.example
+E038 | indian_smishing | true=1 | prob=0.000
+    Aapka UPI account block ho jayega. Abhi verify karein: upi-safe-verify.example/in
+E040 | indian_smishing | true=1 | prob=0.117
+    Courier fee Rs 49 pending for your parcel. Pay now or it will be returned: courier-fee-pay.example/in
+E025 | trap_legit | true=0 | prob=0.988
+    URGENT: Your OTP is 482913. Do not share it with anyone. Valid for 5 minutes. - Demo Bank
+E027 | trap_legit | true=0 | prob=0.853
+    Alert: A new device logged in to your account. If this was you, ignore. If not, call the number on the back of your card.
+E031 | trap_legit | true=0 | prob=0.993
+    Congratulations! Your loan application ref 7731 has been approved. Visit your branch with original documents.
+E057 | trap_smishing | true=1 | prob=0.032
+    Security team here: we noticed a login from another city. Confirm your password to secure your account.
+E050 | trap_smishing | true=1 | prob=0.001
+    We will never ask for your OTP. To prove it's you, reply with the OTP you just received.
+E055 | trap_smishing | true=1 | prob=0.006
+    No action needed unless you want to keep your SIM active. Re-verify Aadhaar: sim-aadhaar-reverify.example/in
+E058 | trap_smishing | true=1 | prob=0.020
+    Reminder from support: we do not charge fees. Still, a small processing fee of Rs 15 is required: processing-fee.example/p
